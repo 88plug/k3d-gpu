@@ -1,11 +1,12 @@
 # Freshness dashboard
 
-Updated 2026-11-28 08:32 UTC by the Freshness workflow (`hack/pins report`). Every pin of class ours or eat-stock in `pins/registry.toml` against its upstream's newest stable release.
+Updated 2026-11-28 20:45 UTC by the Freshness workflow (`hack/pins report`). Every pin of class ours or eat-stock in `pins/registry.toml` against its upstream's newest stable release.
 
 ## Open alarms
 
 bot-pr-stuck
 ci-missing
+stale:watchdog.yml
 
 ## Pins behind (31)
 
@@ -21,17 +22,17 @@ ci-missing
 | examples | `examples-openai-agents` | `0.24.0` | `0.26.0` | minor | 2026-11-24 | 4d |
 | examples | `image:examples:ghcr.io/berriai/litellm:v1.109.1` | `v1.109.1` | `v1.111.0` | minor | ? | ? |
 | examples | `image:examples:redis:8.10.3` | `8.10.3` | `8.12.0` | minor | 2026-11-27 | 1d |
-| flake | `nixpkgs` | `ac588ef1c914865dad517b337ea0eb9694a4021c` | `5b31ff946309736077f0c4ee23bb85d0a0a1c181` | revision | 2026-11-24 | 4d |
-| gguf-convert-pip | `gguf-huggingface-hub` | `2.4.0` | `2.5.0` | minor | 2026-11-26 | 1d |
-| gguf-convert-pip | `gguf-transformers` | `5.23.0` | `5.24.1` | minor | 2026-11-24 | 3d |
-| host-intel | `compute-runtime` | `26.40.40196.8` | `26.44.40734.8` | minor | 2026-11-26 | 1d |
+| flake | `nixpkgs` | `ac588ef1c914865dad517b337ea0eb9694a4021c` | `2ced669bc364aaadc953d5891c0d3edb6f521a00` | revision | 2026-11-27 | 1d |
+| gguf-convert-pip | `gguf-huggingface-hub` | `2.4.0` | `2.5.0` | minor | 2026-11-26 | 2d |
+| gguf-convert-pip | `gguf-transformers` | `5.23.0` | `5.24.1` | minor | 2026-11-24 | 4d |
+| host-intel | `compute-runtime` | `26.40.40196.8` | `26.44.40734.8` | minor | 2026-11-26 | 2d |
 | host-intel | `level-zero` | `1.35.0` | `1.36.0` | minor | 2026-11-13 | 14d |
 | host-intel | `linux-tools` | `7.3.4` | `7.3.6` | patch | ? | ? |
-| host-intel | `npu-driver` | `1.38.0` | `1.39.1` | minor | 2026-11-19 | 8d |
-| images | `image:images:ollama/ollama:0.40.16` | `0.40.16` | `0.40.19` | patch | 2026-11-27 | 11h |
-| intel-plugins | `intel-device-plugins` | `0.37.1` | `0.37.2` | patch | 2026-11-26 | 1d |
+| host-intel | `npu-driver` | `1.38.0` | `1.39.1` | minor | 2026-11-19 | 9d |
+| images | `image:images:ollama/ollama:0.40.16` | `0.40.16` | `0.40.19` | patch | 2026-11-27 | 23h |
+| intel-plugins | `intel-device-plugins` | `0.37.1` | `0.37.2` | patch | 2026-11-26 | 2d |
 | nri | `nri-balloons` | `v0.15.1` | `v0.15.2` | patch | ? | ? |
-| opt-in-manifests | `open-webui` | `v0.13.4` | `v0.13.5` | patch | 2026-11-25 | 2d |
+| opt-in-manifests | `open-webui` | `v0.13.4` | `v0.13.5` | patch | 2026-11-25 | 3d |
 | packaging-images | `image:packaging-images:ghcr.io/homebrew/brew:7.0.13` | `7.0.13` | `7.0.16` | patch | ? | ? |
 | packaging-images | `image:packaging-images:nixos/nix:2.35.6` | `2.35.6` | `2.36.0` | minor | 2026-11-19 | 8d |
 | tools | `ci-chrome` | `157.0.8103.78` | `158.0.8127.88` | major | ? | ? |
@@ -40,7 +41,7 @@ ci-missing
 | tools | `ci-pyyaml` | `6.0.3` | `6.0.4` | patch | 2026-11-20 | 7d |
 | tools | `kubectl` | `v1.37.2` | `v1.37.3` | patch | ? | ? |
 | vllm-cpu | `vllm-cpu` | `v0.32.0` | `v0.34.0` | minor | 2026-11-16 | 11d |
-| vllm-recipes | `vllm-recipes` | `294a6d27809e3b6543554214a8d99116bd7d13dd` | `8a660c50f9eb1155428367dad2c470f4171027b1` | revision | ? | ? |
+| vllm-recipes | `vllm-recipes` | `294a6d27809e3b6543554214a8d99116bd7d13dd` | `53738fb7a27d34ef9af7e07e2ab95cbd66be43a7` | revision | ? | ? |
 | vllm-xpu | `vllm-xpu` | `v0.33.0` | `v0.34.0` | minor | 2026-11-16 | 11d |
 
 ### Not resolved (1)
