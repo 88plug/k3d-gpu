@@ -1,33 +1,31 @@
 # Freshness dashboard
 
-Updated 2026-11-29 21:06 UTC by the Freshness workflow (`hack/pins report`). Every pin of class ours or eat-stock in `pins/registry.toml` against its upstream's newest stable release.
+Updated 2026-11-30 09:01 UTC by the Freshness workflow (`hack/pins report`). Every pin of class ours or eat-stock in `pins/registry.toml` against its upstream's newest stable release.
 
 ## Open alarms
 
 bot-pr-stuck
 ci-missing
-stale:freshness.yml
-stale:watchdog.yml
 
 ## Pins behind (31)
 
 | Group | Pin | Pinned | Latest | Type | Published | Age |
 |---|---|---|---|---|---|---|
-| examples | `examples-crewai` | `1.15.40` | `1.15.45` | patch | 2026-11-24 | 5d |
-| examples | `examples-langchain-core` | `1.8.0` | `1.8.5` | patch | 2026-11-25 | 3d |
-| examples | `examples-langchain-openai` | `1.7.4` | `1.8.5` | minor | 2026-11-19 | 9d |
-| examples | `examples-langgraph` | `1.2.20` | `1.2.24` | patch | 2026-11-20 | 9d |
-| examples | `examples-llama-index-core` | `0.14.25` | `0.14.26` | patch | 2026-11-13 | 15d |
-| examples | `examples-llama-index-llms-openai-like` | `0.8.1` | `0.9.0` | minor | 2026-11-14 | 15d |
-| examples | `examples-openai` | `3.49.0` | `3.60.0` | minor | 2026-11-26 | 3d |
-| examples | `examples-openai-agents` | `0.24.0` | `0.26.0` | minor | 2026-11-24 | 5d |
+| examples | `examples-crewai` | `1.15.40` | `1.15.45` | patch | 2026-11-24 | 6d |
+| examples | `examples-langchain-core` | `1.8.0` | `1.8.5` | patch | 2026-11-25 | 4d |
+| examples | `examples-langchain-openai` | `1.7.4` | `1.8.5` | minor | 2026-11-19 | 10d |
+| examples | `examples-langgraph` | `1.2.20` | `1.2.24` | patch | 2026-11-20 | 10d |
+| examples | `examples-llama-index-core` | `0.14.25` | `0.14.26` | patch | 2026-11-13 | 16d |
+| examples | `examples-llama-index-llms-openai-like` | `0.8.1` | `0.9.0` | minor | 2026-11-14 | 16d |
+| examples | `examples-openai` | `3.49.0` | `3.60.0` | minor | 2026-11-26 | 4d |
+| examples | `examples-openai-agents` | `0.24.0` | `0.26.0` | minor | 2026-11-24 | 6d |
 | examples | `image:examples:ghcr.io/berriai/litellm:v1.109.1` | `v1.109.1` | `v1.111.1` | minor | ? | ? |
-| examples | `image:examples:redis:8.10.3` | `8.10.3` | `8.12.0` | minor | 2026-11-27 | 2d |
-| flake | `nixpkgs` | `ac588ef1c914865dad517b337ea0eb9694a4021c` | `2ced669bc364aaadc953d5891c0d3edb6f521a00` | revision | 2026-11-27 | 2d |
+| examples | `image:examples:redis:8.10.3` | `8.10.3` | `8.12.0` | minor | 2026-11-27 | 3d |
+| flake | `nixpkgs` | `ac588ef1c914865dad517b337ea0eb9694a4021c` | `9aa1957a97793db1ac0df0b9f6a9d1da286a24f9` | revision | 2026-11-29 | 18h |
 | gguf-convert-pip | `gguf-huggingface-hub` | `2.4.0` | `2.5.0` | minor | 2026-11-26 | 3d |
 | gguf-convert-pip | `gguf-transformers` | `5.23.0` | `5.24.1` | minor | 2026-11-24 | 5d |
 | host-intel | `compute-runtime` | `26.40.40196.8` | `26.44.40734.8` | minor | 2026-11-26 | 3d |
-| host-intel | `level-zero` | `1.35.0` | `1.36.0` | minor | 2026-11-13 | 15d |
+| host-intel | `level-zero` | `1.35.0` | `1.36.0` | minor | 2026-11-13 | 16d |
 | host-intel | `linux-tools` | `7.3.4` | `7.3.6` | patch | ? | ? |
 | host-intel | `npu-driver` | `1.38.0` | `1.39.1` | minor | 2026-11-19 | 10d |
 | images | `image:images:ollama/ollama:0.40.16` | `0.40.16` | `0.40.19` | patch | 2026-11-27 | 2d |
@@ -37,16 +35,17 @@ stale:watchdog.yml
 | packaging-images | `image:packaging-images:ghcr.io/homebrew/brew:7.0.13` | `7.0.13` | `7.0.16` | patch | ? | ? |
 | packaging-images | `image:packaging-images:nixos/nix:2.35.6` | `2.35.6` | `2.36.0` | minor | 2026-11-19 | 10d |
 | tools | `ci-chrome` | `157.0.8103.78` | `158.0.8127.88` | major | ? | ? |
-| tools | `ci-helm4` | `v4.3.1` | `v4.3.2` | patch | 2026-11-13 | 16d |
-| tools | `ci-packaging` | `26.3` | `26.4` | minor | 2026-11-23 | 5d |
-| tools | `ci-pyyaml` | `6.0.3` | `6.0.4` | patch | 2026-11-20 | 8d |
+| tools | `ci-helm4` | `v4.3.1` | `v4.3.2` | patch | 2026-11-13 | 17d |
+| tools | `ci-packaging` | `26.3` | `26.4` | minor | 2026-11-23 | 6d |
+| tools | `ci-pyyaml` | `6.0.3` | `6.0.4` | patch | 2026-11-20 | 9d |
 | tools | `kubectl` | `v1.37.2` | `v1.37.3` | patch | ? | ? |
-| vllm-cpu | `vllm-cpu` | `v0.32.0` | `v0.34.0` | minor | 2026-11-16 | 12d |
-| vllm-recipes | `vllm-recipes` | `294a6d27809e3b6543554214a8d99116bd7d13dd` | `ffff408ec6d10d7070fa7ae1b6ef0eb234bb0e39` | revision | ? | ? |
-| vllm-xpu | `vllm-xpu` | `v0.33.0` | `v0.34.0` | minor | 2026-11-16 | 12d |
+| vllm-cpu | `vllm-cpu` | `v0.32.0` | `v0.34.0` | minor | 2026-11-16 | 13d |
+| vllm-recipes | `vllm-recipes` | `294a6d27809e3b6543554214a8d99116bd7d13dd` | `8778480e33dcbbbe5353eae8490004b7c1e698ac` | revision | ? | ? |
+| vllm-xpu | `vllm-xpu` | `v0.33.0` | `v0.34.0` | minor | 2026-11-16 | 13d |
 
-### Not resolved (1)
+### Not resolved (2)
 
+- `gaudi-vllm` (gaudi-vllm): gaudi-vllm: HTTP 598 from https://vault.habana.ai/artifactory/api/storage/gaudi-docker/
 - `llama-cpp` (llama-cpp): llama-cpp: no bNNNNN release of ggml-org/llama.cpp is built from v1.1.0 (074f1f3f730c1d17f34645d62c1859c74bedbdd8)
 
 ## Open bot PRs (14)
@@ -187,7 +186,7 @@ GitHub Actions are pinned by commit SHA and only a human (or Dependabot) moves t
        # release that packages.yml publishes.
        - name: Create GitHub Release
 -        uses: softprops/action-gh-release@efb35369e0ad2afab669f228072c1b0d510eae64 # v3.0.3
-+        uses: softprops/action-gh-release@8a0cd651e5b2365bd640854a3fa5dfc70e4875f3 # v3.0.4
++        uses: softprops/action-gh-release@88b783939ccdbabad21b9a37510aed7fad5f2e60 # v3.0.5
          env:
            GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
          with:
