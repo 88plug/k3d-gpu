@@ -1,11 +1,14 @@
 # Freshness dashboard
 
-Updated 2026-11-30 09:01 UTC by the Freshness workflow (`hack/pins report`). Every pin of class ours or eat-stock in `pins/registry.toml` against its upstream's newest stable release.
+Updated 2026-11-30 09:19 UTC by the Freshness workflow (`hack/pins report`). Every pin of class ours or eat-stock in `pins/registry.toml` against its upstream's newest stable release.
 
 ## Open alarms
 
 bot-pr-stuck
 ci-missing
+red:freshness.yml
+stale:bot-sweep.yml
+stale:freshness.yml
 
 ## Pins behind (31)
 
