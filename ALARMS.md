@@ -5,7 +5,7 @@ alarms.json, rendered here. A new alarm, or a new text, notifies @88plug by a co
 on main (again every 24 h while it stays open), and the `ci-alarm` commit status on main's newest
 commit is red while any alarm is open. `hack/ci_alarm ack <key>` marks one read.
 
-Updated 2026-11-30T11:39:39Z. 5 open.
+Updated 2026-11-30T14:20:27Z. 6 open.
 
 ## `bot-pr-stuck`: bot PRs open over 72 h without green CI
 
@@ -27,6 +27,48 @@ Opened 2026-11-21T07:45:23Z, updated 2026-11-21T07:45:23Z.
 main's HEAD `4d2f2e7209f39de6fcb39e2883860d252f41ae06` (committed 2026-11-21T03:24:33Z) has no ci.yml run from a push or workflow_dispatch, 2 h after the commit.
 
 A push made with GITHUB_TOKEN starts no workflow; the watchdog dispatched ci.yml on main once when HEAD was 30 min old. Dispatch it: `gh workflow run ci.yml --ref main`.
+
+## `red:canary.yml`: scheduled run failure
+
+Opened 2026-11-30T14:20:27Z, updated 2026-11-30T14:20:27Z.
+
+The latest scheduled run of `canary.yml` failed.
+
+Run: https://github.com/88plug/k3d-gpu/actions/runs/46436450781
+Conclusion: **failure**, created 2026-11-30T14:12:50Z, commit 4d2f2e7209f39de6fcb39e2883860d252f41ae06
+Failed jobs: Surface (gaudi-vllm), Report
+Hint: no known signature matched
+
+<details><summary>Last 22 lines of the failed log</summary>
+
+```text
+Surface (gaudi-vllm) canary/run.sh --surface ﻿2026-11-30T14:13:09.1081058Z ##[group]Run canary/run.sh --surface "$ID"
+Surface (gaudi-vllm) canary/run.sh --surface 2026-11-30T14:13:09.1081467Z ^[[36;1mcanary/run.sh --surface "$ID"^[[0m
+Surface (gaudi-vllm) canary/run.sh --surface 2026-11-30T14:13:09.1115289Z shell: /usr/bin/bash -e {0}
+Surface (gaudi-vllm) canary/run.sh --surface 2026-11-30T14:13:09.1115582Z env:
+Surface (gaudi-vllm) canary/run.sh --surface 2026-11-30T14:13:09.1115793Z   ID: gaudi-vllm
+Surface (gaudi-vllm) canary/run.sh --surface 2026-11-30T14:13:09.1116034Z   CANARY_FREE_DISK: 1
+Surface (gaudi-vllm) canary/run.sh --surface 2026-11-30T14:13:09.1116361Z   CANARY_OUT_DIR: /home/runner/work/_temp/canary-out
+Surface (gaudi-vllm) canary/run.sh --surface 2026-11-30T14:13:09.1116649Z ##[endgroup]
+Surface (gaudi-vllm) canary/run.sh --surface 2026-11-30T14:13:09.4074321Z canary gaudi-vllm: surface vault.habana.ai/gaudi-docker/1.24.2/ubuntu24.04/habanalabs/vllm-0.30.0-ptupstream-2.13.0:1.24.2-481@sha256:5d064465d751a73a729e7ecdc32c0ba5de0df1d305debb60a3d9a85b4fd3a967; cpu: AMD EPYC 9V74 80-Core
+Surface (gaudi-vllm) canary/run.sh --surface 2026-11-30T14:13:10.7201979Z canary gaudi-vllm: the image's size is unreadable (see the log); pulling anyway
+Surface (gaudi-vllm) canary/run.sh --surface 2026-11-30T14:13:10.9390666Z canary gaudi-vllm: pull attempt 1 failed: Error response from daemon: failed to resolve reference "vault.habana.ai/gaudi-docker/1.24.2/ubuntu24.04/habanalabs/vllm-0.30.0-ptupstream-2.13.0@sha256:5d064465d751a73a729e7ecdc32c0ba
+Surface (gaudi-vllm) canary/run.sh --surface 2026-11-30T14:13:31.1386005Z canary gaudi-vllm: pull attempt 2 failed: Error response from daemon: failed to resolve reference "vault.habana.ai/gaudi-docker/1.24.2/ubuntu24.04/habanalabs/vllm-0.30.0-ptupstream-2.13.0@sha256:5d064465d751a73a729e7ecdc32c0ba
+Surface (gaudi-vllm) canary/run.sh --surface 2026-11-30T14:14:11.4157584Z canary gaudi-vllm: pull attempt 3 failed: Error response from daemon: failed to resolve reference "vault.habana.ai/gaudi-docker/1.24.2/ubuntu24.04/habanalabs/vllm-0.30.0-ptupstream-2.13.0@sha256:5d064465d751a73a729e7ecdc32c0ba
+Surface (gaudi-vllm) canary/run.sh --surface 2026-11-30T14:14:11.4363378Z canary gaudi-vllm: fail (hard False, exact False): pull failed after 3 attempts: Error response from daemon: failed to resolve reference "vault.habana.ai/gaudi-docker/1.24.2/ubuntu24.04/habanalabs/vllm-0.30.0-ptupstream-2.13.0
+Surface (gaudi-vllm) canary/run.sh --surface 2026-11-30T14:14:11.4602543Z ##[error]Process completed with exit code 1.
+Report Green only when every selected engine passed ﻿2026-11-30T14:19:59.3791171Z ##[group]Run exit "${RC:-1}"
+Report Green only when every selected engine passed 2026-11-30T14:19:59.3791443Z ^[[36;1mexit "${RC:-1}"^[[0m
+Report Green only when every selected engine passed 2026-11-30T14:19:59.3820061Z shell: /usr/bin/bash -e {0}
+Report Green only when every selected engine passed 2026-11-30T14:19:59.3820293Z env:
+Report Green only when every selected engine passed 2026-11-30T14:19:59.3820466Z   RC: 1
+Report Green only when every selected engine passed 2026-11-30T14:19:59.3820635Z ##[endgroup]
+Report Green only when every selected engine passed 2026-11-30T14:19:59.3876636Z ##[error]Process completed with exit code 1.
+```
+</details>
+
+Re-dispatched `canary.yml` on main once after this run; a further re-dispatch happens only after a new failed scheduled run.
+<!-- watchdog:dispatched=46436450781 -->
 
 ## `red:freshness.yml`: scheduled run failure
 
