@@ -5,15 +5,17 @@ alarms.json, rendered here. A new alarm, or a new text, notifies @88plug by a co
 on main (again every 24 h while it stays open), and the `ci-alarm` commit status on main's newest
 commit is red while any alarm is open. `hack/ci_alarm ack <key>` marks one read.
 
-Updated 2026-11-30T09:02:10Z. 5 open.
+Updated 2026-11-30T09:02:37Z. 5 open.
 
 ## `bot-pr-stuck`: bot PRs open over 72 h without green CI
 
-Opened 2026-11-22T21:49:57Z, updated 2026-11-30T02:01:01Z.
+Opened 2026-11-22T21:49:57Z, updated 2026-11-30T09:02:37Z.
 
 These autobump PRs are open over 72 h and their head SHA has no successful ci.yml run:
 
+- https://github.com/88plug/k3d-gpu/pull/441 chore(flake): nixpkgs 9aa1957a97793db1ac0df0b9f6a9d1da286a24f9 (`autobump/flake`, open since 2026-11-19T21:12:25Z): ci.yml at 0e73e32d1ca8: pull_request action_required, workflow_dispatch in_progress
 - https://github.com/88plug/k3d-gpu/pull/449 chore(vllm-cpu): vllm-cpu v0.34.0 (`autobump/vllm-cpu`, open since 2026-11-19T21:18:03Z): ci.yml at e57476f8f846: pull_request action_required, workflow_dispatch failure
+- https://github.com/88plug/k3d-gpu/pull/450 chore(vllm-recipes): vllm-recipes 8778480e33dcbbbe5353eae8490004b7c1e698ac (`autobump/vllm-recipes`, open since 2026-11-19T21:18:51Z): ci.yml at 39104836a9a2: pull_request action_required
 - https://github.com/88plug/k3d-gpu/pull/451 chore(vllm-xpu): vllm-xpu v0.34.0 (`autobump/vllm-xpu`, open since 2026-11-19T21:19:18Z): ci.yml at 969edfef1241: pull_request action_required, workflow_dispatch failure
 - https://github.com/88plug/k3d-gpu/pull/455 chore(nri): nri-balloons v0.15.2 (`autobump/nri`, open since 2026-11-24T00:22:01Z): ci.yml at e6621bce36f7: pull_request action_required, workflow_dispatch failure
 - https://github.com/88plug/k3d-gpu/pull/457 chore(intel-plugins): intel-device-plugins 0.37.2 (`autobump/intel-plugins`, open since 2026-11-26T22:06:31Z): ci.yml at 415f86d83981: pull_request action_required, workflow_dispatch failure
