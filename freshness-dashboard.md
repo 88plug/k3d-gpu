@@ -1,6 +1,6 @@
 # Freshness dashboard
 
-Updated 2026-12-01 02:58 UTC by the Freshness workflow (`hack/pins report`). Every pin of class ours or eat-stock in `pins/registry.toml` against its upstream's newest stable release.
+Updated 2026-12-01 03:20 UTC by the Freshness workflow (`hack/pins report`). Every pin of class ours or eat-stock in `pins/registry.toml` against its upstream's newest stable release.
 
 ## Open alarms
 
@@ -24,7 +24,7 @@ stale:watchdog.yml
 | examples | `examples-llama-index-core` | `0.14.25` | `0.14.26` | patch | 2026-11-13 | 17d |
 | examples | `examples-llama-index-llms-openai-like` | `0.8.1` | `0.9.0` | minor | 2026-11-14 | 17d |
 | examples | `examples-openai` | `3.49.0` | `3.61.0` | minor | 2026-11-30 | 5h |
-| examples | `examples-openai-agents` | `0.24.0` | `0.26.1` | minor | 2026-11-30 | 7h |
+| examples | `examples-openai-agents` | `0.24.0` | `0.26.1` | minor | 2026-11-30 | 8h |
 | examples | `image:examples:ghcr.io/berriai/litellm:v1.109.1` | `v1.109.1` | `v1.111.1` | minor | ? | ? |
 | examples | `image:examples:redis:8.10.3` | `8.10.3` | `8.12.0` | minor | 2026-11-27 | 4d |
 | flake | `nixpkgs` | `ac588ef1c914865dad517b337ea0eb9694a4021c` | `9aa1957a97793db1ac0df0b9f6a9d1da286a24f9` | revision | 2026-11-29 | 1d |
