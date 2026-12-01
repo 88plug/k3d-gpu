@@ -66,7 +66,7 @@ ENGINES = [
     {"name": "vllm-cpu", "container": "safetensors", "devices": ("cpu",), "tp": False,
      "formats": ("bf16", "fp16", "w4a16"), "images": ("vllm/vllm-openai-cpu:v0.32.0@sha256:ffaba3989b9b96d95a576143c872a4110ce9800f5199b6a36eb27bdff1cbbe05",)},
     {"name": "sglang-cpu", "container": "safetensors", "devices": ("cpu",), "tp": False,
-     "formats": ("bf16", "fp8", "w4a16"), "images": ("lmsysorg/sglang:v0.5.23-xeon@sha256:f22c18d175270ad1aa63ff6298a4d5a79954520863d5eab6862f94728c2d18df",)},
+     "formats": ("bf16", "fp8", "w4a16"), "images": ("lmsysorg/sglang:v1.0.0-xeon@sha256:6ff47a1a68073ab1c999099519e80d63ad776fe1b0ed4a08745152501ed33722",)},
     {"name": "llama.cpp", "container": "gguf", "devices": ("cpu", "gpu", "hybrid"), "tp": False,
      "formats": None, "images": ("ghcr.io/ggml-org/llama.cpp:server-b12110@sha256:1145e8de3111dc9358c6d8daffb755c4cf8a862d93391c26ba521b9a810bbe3e",
                 "ghcr.io/ggml-org/llama.cpp:server-intel-b12110@sha256:738f507eef7069c31fcd643852a8e1a58d2425fa745424248c55bdc523165e8f")},
