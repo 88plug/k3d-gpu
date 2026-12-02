@@ -1,6 +1,6 @@
 # Freshness dashboard
 
-Updated 2026-12-01 03:20 UTC by the Freshness workflow (`hack/pins report`). Every pin of class ours or eat-stock in `pins/registry.toml` against its upstream's newest stable release.
+Updated 2026-12-02 03:25 UTC by the Freshness workflow (`hack/pins report`). Every pin of class ours or eat-stock in `pins/registry.toml` against its upstream's newest stable release.
 
 ## Open alarms
 
@@ -17,41 +17,41 @@ stale:watchdog.yml
 | Group | Pin | Pinned | Latest | Type | Published | Age |
 |---|---|---|---|---|---|---|
 | convert-pins | `convert-pins` | `2.2.0` | `2.3.0` | minor | ? | ? |
-| examples | `examples-crewai` | `1.15.40` | `1.15.47` | patch | 2026-11-30 | 13h |
-| examples | `examples-langchain-core` | `1.8.0` | `1.8.5` | patch | 2026-11-25 | 5d |
-| examples | `examples-langchain-openai` | `1.7.4` | `1.8.5` | minor | 2026-11-19 | 11d |
-| examples | `examples-langgraph` | `1.2.20` | `1.2.24` | patch | 2026-11-20 | 11d |
-| examples | `examples-llama-index-core` | `0.14.25` | `0.14.26` | patch | 2026-11-13 | 17d |
-| examples | `examples-llama-index-llms-openai-like` | `0.8.1` | `0.9.0` | minor | 2026-11-14 | 17d |
-| examples | `examples-openai` | `3.49.0` | `3.61.0` | minor | 2026-11-30 | 5h |
-| examples | `examples-openai-agents` | `0.24.0` | `0.26.1` | minor | 2026-11-30 | 8h |
-| examples | `image:examples:ghcr.io/berriai/litellm:v1.109.1` | `v1.109.1` | `v1.111.1` | minor | ? | ? |
-| examples | `image:examples:redis:8.10.3` | `8.10.3` | `8.12.0` | minor | 2026-11-27 | 4d |
-| flake | `nixpkgs` | `ac588ef1c914865dad517b337ea0eb9694a4021c` | `9aa1957a97793db1ac0df0b9f6a9d1da286a24f9` | revision | 2026-11-29 | 1d |
-| gguf-convert-pip | `gguf-huggingface-hub` | `2.4.0` | `2.5.0` | minor | 2026-11-26 | 4d |
-| gguf-convert-pip | `gguf-transformers` | `5.23.0` | `5.24.1` | minor | 2026-11-24 | 6d |
-| host-intel | `compute-runtime` | `26.40.40196.8` | `26.44.40734.8` | minor | 2026-11-26 | 4d |
-| host-intel | `level-zero` | `1.35.0` | `1.36.0` | minor | 2026-11-13 | 17d |
+| examples | `examples-crewai` | `1.15.40` | `1.15.47` | patch | 2026-11-30 | 1d |
+| examples | `examples-langchain-core` | `1.8.0` | `1.8.5` | patch | 2026-11-25 | 6d |
+| examples | `examples-langchain-openai` | `1.7.4` | `1.8.5` | minor | 2026-11-19 | 12d |
+| examples | `examples-langgraph` | `1.2.20` | `1.2.25` | patch | 2026-12-01 | 11h |
+| examples | `examples-llama-index-core` | `0.14.25` | `0.14.26` | patch | 2026-11-13 | 18d |
+| examples | `examples-llama-index-llms-openai-like` | `0.8.1` | `0.9.0` | minor | 2026-11-14 | 18d |
+| examples | `examples-openai` | `3.49.0` | `3.62.2` | minor | 2026-12-02 | 0h |
+| examples | `examples-openai-agents` | `0.24.0` | `0.26.2` | minor | 2026-12-01 | 8h |
+| examples | `image:examples:ghcr.io/berriai/litellm:v1.109.1` | `v1.109.1` | `v1.112.0` | minor | ? | ? |
+| examples | `image:examples:redis:8.10.3` | `8.10.3` | `8.12.0` | minor | 2026-11-27 | 5d |
+| flake | `nixpkgs` | `ac588ef1c914865dad517b337ea0eb9694a4021c` | `9aa1957a97793db1ac0df0b9f6a9d1da286a24f9` | revision | 2026-11-29 | 2d |
+| gguf-convert-pip | `gguf-huggingface-hub` | `2.4.0` | `2.5.0` | minor | 2026-11-26 | 5d |
+| gguf-convert-pip | `gguf-transformers` | `5.23.0` | `5.25.0` | minor | 2026-12-01 | 9h |
+| host-intel | `compute-runtime` | `26.40.40196.8` | `26.44.40734.8` | minor | 2026-11-26 | 5d |
+| host-intel | `level-zero` | `1.35.0` | `1.36.0` | minor | 2026-11-13 | 18d |
 | host-intel | `linux-tools` | `7.3.4` | `7.3.7` | patch | ? | ? |
-| host-intel | `npu-driver` | `1.38.0` | `1.39.1` | minor | 2026-11-19 | 11d |
-| images | `image:images:ollama/ollama:0.40.16` | `0.40.16` | `0.40.19` | patch | 2026-11-27 | 3d |
-| intel-plugins | `intel-device-plugins` | `0.37.1` | `0.37.2` | patch | 2026-11-26 | 4d |
-| npu-umd | `npu-umd` | `2026.4.1` | `2026.5.0` | minor | 2026-11-30 | 10h |
+| host-intel | `npu-driver` | `1.38.0` | `1.39.1` | minor | 2026-11-19 | 12d |
+| images | `image:images:ollama/ollama:0.40.16` | `0.40.16` | `0.40.19` | patch | 2026-11-27 | 4d |
+| intel-plugins | `intel-device-plugins` | `0.37.1` | `0.37.3` | patch | 2026-12-01 | 13h |
+| npu-umd | `npu-umd` | `2026.4.1` | `2026.5.0` | minor | 2026-11-30 | 1d |
 | nri | `nri-balloons` | `v0.15.1` | `v0.15.2` | patch | ? | ? |
-| opt-in-manifests | `open-webui` | `v0.13.4` | `v0.13.5` | patch | 2026-11-25 | 5d |
-| ovms | `ovms` | `2026.4.1` | `2026.5.0` | minor | 2026-11-30 | 10h |
+| opt-in-manifests | `open-webui` | `v0.13.4` | `v0.13.5` | patch | 2026-11-25 | 6d |
+| ovms | `ovms` | `2026.4.1` | `2026.5.0` | minor | 2026-11-30 | 1d |
 | packaging-images | `image:packaging-images:ghcr.io/homebrew/brew:7.0.13` | `7.0.13` | `7.0.16` | patch | ? | ? |
-| packaging-images | `image:packaging-images:nixos/nix:2.35.6` | `2.35.6` | `2.36.0` | minor | 2026-11-19 | 11d |
-| sglang | `sglang-xeon` | `v0.5.23` | `v1.0.0` | major | 2026-12-01 | 2h |
+| packaging-images | `image:packaging-images:nixos/nix:2.35.6` | `2.35.6` | `2.36.0` | minor | 2026-11-19 | 12d |
+| sglang | `sglang-xeon` | `v0.5.23` | `v1.0.0` | major | 2026-12-01 | 1d |
 | telemetry | `dcgm-exporter` | `4.7.0-4.9.0` | `4.8.0-4.10.0` | minor | ? | ? |
-| tools | `ci-chrome` | `157.0.8103.78` | `158.0.8127.88` | major | ? | ? |
-| tools | `ci-helm4` | `v4.3.1` | `v4.3.2` | patch | 2026-11-13 | 17d |
-| tools | `ci-packaging` | `26.3` | `26.4` | minor | 2026-11-23 | 7d |
-| tools | `ci-pyyaml` | `6.0.3` | `6.0.4` | patch | 2026-11-20 | 10d |
+| tools | `ci-chrome` | `157.0.8103.78` | `158.0.8127.91` | major | ? | ? |
+| tools | `ci-helm4` | `v4.3.1` | `v4.3.2` | patch | 2026-11-13 | 18d |
+| tools | `ci-packaging` | `26.3` | `26.4` | minor | 2026-11-23 | 8d |
+| tools | `ci-pyyaml` | `6.0.3` | `6.0.4` | patch | 2026-11-20 | 11d |
 | tools | `kubectl` | `v1.37.2` | `v1.37.3` | patch | ? | ? |
-| vllm-cpu | `vllm-cpu` | `v0.32.0` | `v0.34.0` | minor | 2026-11-16 | 14d |
-| vllm-recipes | `vllm-recipes` | `294a6d27809e3b6543554214a8d99116bd7d13dd` | `f384eb2c0c079f7910c1c97546e9d7c55b325a11` | revision | ? | ? |
-| vllm-xpu | `vllm-xpu` | `v0.33.0` | `v0.34.0` | minor | 2026-11-16 | 14d |
+| vllm-cpu | `vllm-cpu` | `v0.32.0` | `v0.34.0` | minor | 2026-11-16 | 15d |
+| vllm-recipes | `vllm-recipes` | `294a6d27809e3b6543554214a8d99116bd7d13dd` | `a808be36998169d1cefbfcb49cc229ffdca0b704` | revision | ? | ? |
+| vllm-xpu | `vllm-xpu` | `v0.33.0` | `v0.34.0` | minor | 2026-11-16 | 15d |
 
 ### Not resolved (2)
 
