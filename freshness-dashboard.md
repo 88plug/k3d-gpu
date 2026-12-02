@@ -1,6 +1,6 @@
 # Freshness dashboard
 
-Updated 2026-12-02 03:25 UTC by the Freshness workflow (`hack/pins report`). Every pin of class ours or eat-stock in `pins/registry.toml` against its upstream's newest stable release.
+Updated 2026-12-02 03:46 UTC by the Freshness workflow (`hack/pins report`). Every pin of class ours or eat-stock in `pins/registry.toml` against its upstream's newest stable release.
 
 ## Open alarms
 
@@ -8,9 +8,9 @@ bot-pr-stuck
 ci-missing
 red:canary.yml
 red:freshness.yml
+stale:bot-sweep.yml
 stale:canary.yml
 stale:freshness.yml
-stale:watchdog.yml
 
 ## Pins behind (36)
 
@@ -20,10 +20,10 @@ stale:watchdog.yml
 | examples | `examples-crewai` | `1.15.40` | `1.15.47` | patch | 2026-11-30 | 1d |
 | examples | `examples-langchain-core` | `1.8.0` | `1.8.5` | patch | 2026-11-25 | 6d |
 | examples | `examples-langchain-openai` | `1.7.4` | `1.8.5` | minor | 2026-11-19 | 12d |
-| examples | `examples-langgraph` | `1.2.20` | `1.2.25` | patch | 2026-12-01 | 11h |
+| examples | `examples-langgraph` | `1.2.20` | `1.2.25` | patch | 2026-12-01 | 12h |
 | examples | `examples-llama-index-core` | `0.14.25` | `0.14.26` | patch | 2026-11-13 | 18d |
 | examples | `examples-llama-index-llms-openai-like` | `0.8.1` | `0.9.0` | minor | 2026-11-14 | 18d |
-| examples | `examples-openai` | `3.49.0` | `3.62.2` | minor | 2026-12-02 | 0h |
+| examples | `examples-openai` | `3.49.0` | `3.62.2` | minor | 2026-12-02 | 1h |
 | examples | `examples-openai-agents` | `0.24.0` | `0.26.2` | minor | 2026-12-01 | 8h |
 | examples | `image:examples:ghcr.io/berriai/litellm:v1.109.1` | `v1.109.1` | `v1.112.0` | minor | ? | ? |
 | examples | `image:examples:redis:8.10.3` | `8.10.3` | `8.12.0` | minor | 2026-11-27 | 5d |
@@ -50,7 +50,7 @@ stale:watchdog.yml
 | tools | `ci-pyyaml` | `6.0.3` | `6.0.4` | patch | 2026-11-20 | 11d |
 | tools | `kubectl` | `v1.37.2` | `v1.37.3` | patch | ? | ? |
 | vllm-cpu | `vllm-cpu` | `v0.32.0` | `v0.34.0` | minor | 2026-11-16 | 15d |
-| vllm-recipes | `vllm-recipes` | `294a6d27809e3b6543554214a8d99116bd7d13dd` | `a808be36998169d1cefbfcb49cc229ffdca0b704` | revision | ? | ? |
+| vllm-recipes | `vllm-recipes` | `294a6d27809e3b6543554214a8d99116bd7d13dd` | `68fa24cbb0d71c8ae01a3ab4b4a635d18271869b` | revision | ? | ? |
 | vllm-xpu | `vllm-xpu` | `v0.33.0` | `v0.34.0` | minor | 2026-11-16 | 15d |
 
 ### Not resolved (2)
