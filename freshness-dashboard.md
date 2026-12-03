@@ -1,6 +1,6 @@
 # Freshness dashboard
 
-Updated 2026-12-03 08:14 UTC by the Freshness workflow (`hack/pins report`). Every pin of class ours or eat-stock in `pins/registry.toml` against its upstream's newest stable release.
+Updated 2026-12-03 08:35 UTC by the Freshness workflow (`hack/pins report`). Every pin of class ours or eat-stock in `pins/registry.toml` against its upstream's newest stable release.
 
 ## Open alarms
 
@@ -11,6 +11,7 @@ red:freshness.yml
 stale:bot-sweep.yml
 stale:canary.yml
 stale:freshness.yml
+stale:watchdog.yml
 
 ## Pins behind (39)
 
@@ -18,7 +19,7 @@ stale:freshness.yml
 |---|---|---|---|---|---|---|
 | convert-pins | `convert-pins` | `2.2.0` | `2.3.0` | minor | ? | ? |
 | devcontainer | `dev-shellcheck` | `0.11.0` | `0.12.0` | minor | 2026-12-03 | 3h |
-| examples | `examples-crewai` | `1.15.40` | `1.15.48` | patch | 2026-12-02 | 14h |
+| examples | `examples-crewai` | `1.15.40` | `1.15.48` | patch | 2026-12-02 | 15h |
 | examples | `examples-langchain-core` | `1.8.0` | `1.8.5` | patch | 2026-11-25 | 7d |
 | examples | `examples-langchain-openai` | `1.7.4` | `1.8.5` | minor | 2026-11-19 | 13d |
 | examples | `examples-langgraph` | `1.2.20` | `1.2.25` | patch | 2026-12-01 | 1d |
@@ -28,9 +29,9 @@ stale:freshness.yml
 | examples | `examples-openai-agents` | `0.24.0` | `0.26.2` | minor | 2026-12-01 | 1d |
 | examples | `image:examples:ghcr.io/berriai/litellm:v1.109.1` | `v1.109.1` | `v1.112.1` | minor | ? | ? |
 | examples | `image:examples:redis:8.10.3` | `8.10.3` | `8.12.0` | minor | 2026-11-27 | 6d |
-| flake | `nixpkgs` | `ac588ef1c914865dad517b337ea0eb9694a4021c` | `02c2b5b48355961ddce5bb2b7d5dd1a56449ed65` | revision | 2026-12-02 | 19h |
+| flake | `nixpkgs` | `ac588ef1c914865dad517b337ea0eb9694a4021c` | `02c2b5b48355961ddce5bb2b7d5dd1a56449ed65` | revision | 2026-12-02 | 20h |
 | gguf-convert-pip | `gguf-huggingface-hub` | `2.4.0` | `2.5.0` | minor | 2026-11-26 | 6d |
-| gguf-convert-pip | `gguf-transformers` | `5.23.0` | `5.25.1` | minor | 2026-12-02 | 14h |
+| gguf-convert-pip | `gguf-transformers` | `5.23.0` | `5.25.1` | minor | 2026-12-02 | 15h |
 | host-intel | `compute-runtime` | `26.40.40196.8` | `26.44.40734.8` | minor | 2026-11-26 | 6d |
 | host-intel | `level-zero` | `1.35.0` | `1.36.0` | minor | 2026-11-13 | 19d |
 | host-intel | `linux-tools` | `7.3.4` | `7.3.7` | patch | ? | ? |
