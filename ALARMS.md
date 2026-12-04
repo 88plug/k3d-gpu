@@ -5,13 +5,13 @@ alarms.json, rendered here. A new alarm, or a new text, notifies @88plug by a co
 on main (again every 24 h while it stays open), and the `ci-alarm` commit status on main's newest
 commit is red while any alarm is open. `hack/ci_alarm ack <key>` marks one read.
 
-Updated 2026-12-04T19:09:52Z. 8 open.
+Updated 2026-12-04T21:28:15Z. 8 open.
 
-## `blind-spot:ovms`: ovms is 3d behind upstream with no open PR
+## `blind-spot:ovms`: ovms is 4d behind upstream with no open PR
 
-Opened 2026-12-04T08:23:37Z, updated 2026-12-04T08:23:37Z.
+Opened 2026-12-04T08:23:37Z, updated 2026-12-04T21:28:15Z.
 
-Pin `ovms` (group ovms) is at 2026.4.1; upstream 2026.5.0 was published 2026-11-30T16:57:50Z (3d ago, limit 72 h). No autobump/ovms PR is open: the bumper is not moving it. Check the Freshness run's bump job for this group.
+Pin `ovms` (group ovms) is at 2026.4.1; upstream 2026.5.0 was published 2026-11-30T16:57:50Z (4d ago, limit 72 h). No autobump/ovms PR is open: the bumper is not moving it. Check the Freshness run's bump job for this group.
 
 ## `bot-pr-stuck`: bot PRs open over 72 h without green CI
 
