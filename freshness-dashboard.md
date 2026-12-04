@@ -1,9 +1,10 @@
 # Freshness dashboard
 
-Updated 2026-12-04 08:23 UTC by the Freshness workflow (`hack/pins report`). Every pin of class ours or eat-stock in `pins/registry.toml` against its upstream's newest stable release.
+Updated 2026-12-04 08:44 UTC by the Freshness workflow (`hack/pins report`). Every pin of class ours or eat-stock in `pins/registry.toml` against its upstream's newest stable release.
 
 ## Open alarms
 
+blind-spot:ovms
 bot-pr-stuck
 ci-missing
 red:canary.yml
@@ -13,14 +14,14 @@ stale:canary.yml
 stale:freshness.yml
 stale:watchdog.yml
 
-## Pins behind (41)
+## Pins behind (42)
 
 | Group | Pin | Pinned | Latest | Type | Published | Age |
 |---|---|---|---|---|---|---|
 | convert-pins | `convert-pins` | `2.2.0` | `2.3.0` | minor | ? | ? |
 | devcontainer | `dev-shellcheck` | `0.11.0` | `0.12.0` | minor | 2026-12-03 | 1d |
 | examples | `examples-crewai` | `1.15.40` | `1.15.49` | patch | 2026-12-03 | 9h |
-| examples | `examples-langchain-core` | `1.8.0` | `1.9.0` | minor | 2026-12-03 | 15h |
+| examples | `examples-langchain-core` | `1.8.0` | `1.9.0` | minor | 2026-12-03 | 16h |
 | examples | `examples-langchain-openai` | `1.7.4` | `1.8.6` | minor | 2026-12-03 | 15h |
 | examples | `examples-langgraph` | `1.2.20` | `1.2.25` | patch | 2026-12-01 | 2d |
 | examples | `examples-llama-index-core` | `0.14.25` | `0.14.26` | patch | 2026-11-13 | 20d |
@@ -36,13 +37,14 @@ stale:watchdog.yml
 | host-intel | `level-zero` | `1.35.0` | `1.36.0` | minor | 2026-11-13 | 20d |
 | host-intel | `linux-tools` | `7.3.4` | `7.3.7` | patch | ? | ? |
 | host-intel | `npu-driver` | `1.38.0` | `1.39.1` | minor | 2026-11-19 | 14d |
-| images | `image:images:ollama/ollama:0.40.16` | `0.40.16` | `0.40.21` | patch | 2026-12-04 | 3h |
+| images | `image:images:ollama/ollama:0.40.16` | `0.40.16` | `0.40.21` | patch | 2026-12-04 | 4h |
 | images | `ubuntu-node-base` | `26.04` | `27.04` | line | 2026-12-03 | 1d |
 | intel-plugins | `intel-device-plugins` | `0.37.1` | `0.37.3` | patch | 2026-12-01 | 2d |
 | k3s | `k3s` | `v1.37.2-k3s1` | `v1.37.3-k3s1` | patch | 2026-12-02 | 1d |
+| llama-cpp | `llama-cpp` | `v0.9.0` | `v1.1.1` | major | 2026-12-04 | 0h |
 | npu-umd | `npu-umd` | `2026.4.1` | `2026.5.0` | minor | 2026-11-30 | 3d |
 | nri | `nri-balloons` | `v0.15.1` | `v0.15.2` | patch | ? | ? |
-| opt-in-manifests | `agent-sandbox` | `v1.0.12` | `v1.0.13` | patch | 2026-12-03 | 9h |
+| opt-in-manifests | `agent-sandbox` | `v1.0.12` | `v1.0.13` | patch | 2026-12-03 | 10h |
 | opt-in-manifests | `open-webui` | `v0.13.4` | `v0.13.5` | patch | 2026-11-25 | 8d |
 | ovms | `ovms` | `2026.4.1` | `2026.5.0` | minor | 2026-11-30 | 3d |
 | packaging-images | `image:packaging-images:ghcr.io/homebrew/brew:7.0.13` | `7.0.13` | `7.0.19` | patch | ? | ? |
@@ -59,10 +61,9 @@ stale:watchdog.yml
 | vllm-recipes | `vllm-recipes` | `294a6d27809e3b6543554214a8d99116bd7d13dd` | `21cc5519bf1a9ad9796cc6487f97e4470a0eb877` | revision | ? | ? |
 | vllm-xpu | `vllm-xpu` | `v0.33.0` | `v0.34.0` | minor | 2026-11-16 | 17d |
 
-### Not resolved (2)
+### Not resolved (1)
 
 - `gaudi-vllm` (gaudi-vllm): gaudi-vllm: HTTP 598 from https://vault.habana.ai/artifactory/api/storage/gaudi-docker/
-- `llama-cpp` (llama-cpp): llama-cpp: no bNNNNN release of ggml-org/llama.cpp is built from v1.1.0 (074f1f3f730c1d17f34645d62c1859c74bedbdd8)
 
 ## Open bot PRs (18)
 
