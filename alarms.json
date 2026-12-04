@@ -44,7 +44,7 @@
     "body": "`canary.yml` (cron `29 3 * * *`, every 24 h) has no successful scheduled run within 30 h (period + 6 h).\n\nLast successful scheduled run: https://github.com/88plug/k3d-gpu/actions/runs/46261951991 at 2026-11-29T12:22:45Z\n\nA scheduled run that never starts leaves no red run: check the workflow is enabled and that its last runs were not skipped.",
     "opened_at": "2026-12-01T02:03:59Z",
     "updated_at": "2026-12-01T02:03:59Z",
-    "notified_at": "2026-12-03T08:15:27Z",
+    "notified_at": "2026-12-04T08:23:59Z",
     "acked": false
   },
   "stale:watchdog.yml": {
