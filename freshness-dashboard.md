@@ -1,6 +1,6 @@
 # Freshness dashboard
 
-Updated 2026-12-04 21:28 UTC by the Freshness workflow (`hack/pins report`). Every pin of class ours or eat-stock in `pins/registry.toml` against its upstream's newest stable release.
+Updated 2026-12-04 21:56 UTC by the Freshness workflow (`hack/pins report`). Every pin of class ours or eat-stock in `pins/registry.toml` against its upstream's newest stable release.
 
 ## Open alarms
 
@@ -11,7 +11,6 @@ red:canary.yml
 red:freshness.yml
 stale:canary.yml
 stale:freshness.yml
-stale:watchdog.yml
 
 ## Pins behind (43)
 
@@ -20,31 +19,31 @@ stale:watchdog.yml
 | convert-pins | `convert-pins` | `2.2.0` | `2.3.0` | minor | ? | ? |
 | devcontainer | `dev-shellcheck` | `0.11.0` | `0.12.0` | minor | 2026-12-03 | 1d |
 | examples | `examples-crewai` | `1.15.40` | `1.15.49` | patch | 2026-12-03 | 22h |
-| examples | `examples-langchain-core` | `1.8.0` | `1.9.0` | minor | 2026-12-03 | 1d |
-| examples | `examples-langchain-openai` | `1.7.4` | `1.8.6` | minor | 2026-12-03 | 1d |
+| examples | `examples-langchain-core` | `1.8.0` | `1.9.1` | minor | 2026-12-04 | 0h |
+| examples | `examples-langchain-openai` | `1.7.4` | `1.8.7` | minor | 2026-12-04 | 0h |
 | examples | `examples-langgraph` | `1.2.20` | `1.2.25` | patch | 2026-12-01 | 3d |
 | examples | `examples-llama-index-core` | `0.14.25` | `0.14.26` | patch | 2026-11-13 | 20d |
 | examples | `examples-llama-index-llms-openai-like` | `0.8.1` | `0.9.0` | minor | 2026-11-14 | 20d |
 | examples | `examples-openai` | `3.49.0` | `3.63.0` | minor | 2026-12-03 | 1d |
 | examples | `examples-openai-agents` | `0.24.0` | `0.26.2` | minor | 2026-12-01 | 3d |
 | examples | `image:examples:ghcr.io/berriai/litellm:v1.109.1` | `v1.109.1` | `v1.112.1` | minor | ? | ? |
-| examples | `image:examples:redis:8.10.3` | `8.10.3` | `8.12.0` | minor | 2026-11-27 | 7d |
+| examples | `image:examples:redis:8.10.3` | `8.10.3` | `8.12.1` | minor | 2026-12-04 | 0h |
 | flake | `nixpkgs` | `ac588ef1c914865dad517b337ea0eb9694a4021c` | `02c2b5b48355961ddce5bb2b7d5dd1a56449ed65` | revision | 2026-12-02 | 2d |
 | gaudi-plugin | `gaudi-device-plugin` | `1.24.2-481` | `1.24.3-270` | patch | 2026-12-04 | 9h |
-| gguf-convert-pip | `gguf-huggingface-hub` | `2.4.0` | `2.6.0` | minor | 2026-12-04 | 7h |
+| gguf-convert-pip | `gguf-huggingface-hub` | `2.4.0` | `2.6.0` | minor | 2026-12-04 | 8h |
 | gguf-convert-pip | `gguf-transformers` | `5.23.0` | `5.26.0` | minor | 2026-12-04 | 19h |
 | host-intel | `compute-runtime` | `26.40.40196.8` | `26.44.40734.8` | minor | 2026-11-26 | 8d |
 | host-intel | `level-zero` | `1.35.0` | `1.36.0` | minor | 2026-11-13 | 20d |
 | host-intel | `linux-tools` | `7.3.4` | `7.3.7` | patch | ? | ? |
 | host-intel | `npu-driver` | `1.38.0` | `1.39.1` | minor | 2026-11-19 | 15d |
-| images | `image:images:ollama/ollama:0.40.16` | `0.40.16` | `0.40.21` | patch | 2026-12-04 | 16h |
+| images | `image:images:ollama/ollama:0.40.16` | `0.40.16` | `0.40.21` | patch | 2026-12-04 | 17h |
 | images | `ubuntu-node-base` | `26.04` | `27.04` | line | 2026-12-03 | 1d |
 | intel-plugins | `intel-device-plugins` | `0.37.1` | `0.37.3` | patch | 2026-12-01 | 3d |
 | k3s | `k3s` | `v1.37.2-k3s1` | `v1.37.3-k3s1` | patch | 2026-12-02 | 2d |
 | llama-cpp | `llama-cpp` | `v0.9.0` | `v1.1.1` | major | 2026-12-04 | 13h |
 | npu-umd | `npu-umd` | `2026.4.1` | `2026.5.0` | minor | 2026-11-30 | 4d |
 | nri | `nri-balloons` | `v0.15.1` | `v0.15.2` | patch | ? | ? |
-| opt-in-manifests | `agent-sandbox` | `v1.0.12` | `v1.0.13` | patch | 2026-12-03 | 22h |
+| opt-in-manifests | `agent-sandbox` | `v1.0.12` | `v1.0.13` | patch | 2026-12-03 | 23h |
 | opt-in-manifests | `open-webui` | `v0.13.4` | `v0.13.5` | patch | 2026-11-25 | 9d |
 | ovms | `ovms` | `2026.4.1` | `2026.5.0` | minor | 2026-11-30 | 4d |
 | packaging-images | `image:packaging-images:ghcr.io/homebrew/brew:7.0.13` | `7.0.13` | `7.0.19` | patch | ? | ? |
@@ -53,7 +52,7 @@ stale:watchdog.yml
 | telemetry | `dcgm-exporter` | `4.7.0-4.9.0` | `4.8.0-4.10.0` | minor | ? | ? |
 | tools | `ci-chrome` | `157.0.8103.78` | `158.0.8127.107` | major | ? | ? |
 | tools | `ci-helm4` | `v4.3.1` | `v4.3.2` | patch | 2026-11-13 | 21d |
-| tools | `ci-packaging` | `26.3` | `26.4` | minor | 2026-11-23 | 10d |
+| tools | `ci-packaging` | `26.3` | `26.4` | minor | 2026-11-23 | 11d |
 | tools | `ci-pyyaml` | `6.0.3` | `6.0.4` | patch | 2026-11-20 | 13d |
 | tools | `ci-shellcheck` | `v0.11.0` | `v0.12.0` | minor | 2026-12-03 | 1d |
 | tools | `kubectl` | `v1.37.2` | `v1.37.3` | patch | ? | ? |
