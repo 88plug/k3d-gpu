@@ -55,14 +55,6 @@
     "notified_at": "2026-12-04T04:52:41Z",
     "acked": false
   },
-  "stale:bot-sweep.yml": {
-    "title": "no successful scheduled run within 7 h",
-    "body": "`bot-sweep.yml` (cron `13 * * * *`, every 1 h) has no successful scheduled run within 7 h (period + 6 h).\n\nLast successful scheduled run: https://github.com/88plug/k3d-gpu/actions/runs/47170461355 at 2026-12-03T18:08:51Z\n\nA scheduled run that never starts leaves no red run: check the workflow is enabled and that its last runs were not skipped.",
-    "opened_at": "2026-12-04T04:52:01Z",
-    "updated_at": "2026-12-04T04:52:01Z",
-    "notified_at": "2026-12-04T04:52:01Z",
-    "acked": false
-  },
   "blind-spot:ovms": {
     "title": "ovms is 3d behind upstream with no open PR",
     "body": "Pin `ovms` (group ovms) is at 2026.4.1; upstream 2026.5.0 was published 2026-11-30T16:57:50Z (3d ago, limit 72 h). No autobump/ovms PR is open: the bumper is not moving it. Check the Freshness run's bump job for this group.",
