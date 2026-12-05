@@ -48,11 +48,11 @@
     "acked": false
   },
   "blind-spot:ovms": {
-    "title": "ovms is 4d behind upstream with no open PR",
-    "body": "Pin `ovms` (group ovms) is at 2026.4.1; upstream 2026.5.0 was published 2026-11-30T16:57:50Z (4d ago, limit 72 h). No autobump/ovms PR is open: the bumper is not moving it. Check the Freshness run's bump job for this group.",
+    "title": "ovms is 5d behind upstream with no open PR",
+    "body": "Pin `ovms` (group ovms) is at 2026.4.1; upstream 2026.5.0 was published 2026-11-30T16:57:50Z (5d ago, limit 72 h). No autobump/ovms PR is open: the bumper is not moving it. Check the Freshness run's bump job for this group.",
     "opened_at": "2026-12-04T08:23:37Z",
-    "updated_at": "2026-12-04T21:28:15Z",
-    "notified_at": "2026-12-04T21:28:15Z",
+    "updated_at": "2026-12-05T21:10:17Z",
+    "notified_at": "2026-12-05T21:10:17Z",
     "acked": false
   },
   "stale:watchdog.yml": {
