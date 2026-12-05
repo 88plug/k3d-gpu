@@ -1,9 +1,10 @@
 # Freshness dashboard
 
-Updated 2026-12-05 21:09 UTC by the Freshness workflow (`hack/pins report`). Every pin of class ours or eat-stock in `pins/registry.toml` against its upstream's newest stable release.
+Updated 2026-12-05 21:37 UTC by the Freshness workflow (`hack/pins report`). Every pin of class ours or eat-stock in `pins/registry.toml` against its upstream's newest stable release.
 
 ## Open alarms
 
+blind-spot:k3s
 blind-spot:ovms
 bot-pr-stuck
 ci-missing
@@ -11,7 +12,6 @@ red:canary.yml
 red:freshness.yml
 stale:canary.yml
 stale:freshness.yml
-stale:watchdog.yml
 
 ## Pins behind (43)
 
@@ -21,11 +21,11 @@ stale:watchdog.yml
 | devcontainer | `dev-shellcheck` | `0.11.0` | `0.12.0` | minor | 2026-12-03 | 2d |
 | examples | `examples-crewai` | `1.15.40` | `1.15.50` | patch | 2026-12-04 | 23h |
 | examples | `examples-langchain-core` | `1.8.0` | `1.9.1` | minor | 2026-12-04 | 1d |
-| examples | `examples-langchain-openai` | `1.7.4` | `1.8.7` | minor | 2026-12-04 | 23h |
+| examples | `examples-langchain-openai` | `1.7.4` | `1.8.7` | minor | 2026-12-04 | 1d |
 | examples | `examples-langgraph` | `1.2.20` | `1.2.25` | patch | 2026-12-01 | 4d |
 | examples | `examples-llama-index-core` | `0.14.25` | `0.14.26` | patch | 2026-11-13 | 21d |
 | examples | `examples-llama-index-llms-openai-like` | `0.8.1` | `0.9.0` | minor | 2026-11-14 | 21d |
-| examples | `examples-openai` | `3.49.0` | `3.65.0` | minor | 2026-12-05 | 16h |
+| examples | `examples-openai` | `3.49.0` | `3.65.0` | minor | 2026-12-05 | 17h |
 | examples | `examples-openai-agents` | `0.24.0` | `0.26.2` | minor | 2026-12-01 | 4d |
 | examples | `image:examples:ghcr.io/berriai/litellm:v1.109.1` | `v1.109.1` | `v1.112.2` | minor | ? | ? |
 | examples | `image:examples:redis:8.10.3` | `8.10.3` | `8.12.1` | minor | 2026-12-05 | 12h |
