@@ -1,6 +1,6 @@
 # Freshness dashboard
 
-Updated 2026-12-05 08:31 UTC by the Freshness workflow (`hack/pins report`). Every pin of class ours or eat-stock in `pins/registry.toml` against its upstream's newest stable release.
+Updated 2026-12-05 08:59 UTC by the Freshness workflow (`hack/pins report`). Every pin of class ours or eat-stock in `pins/registry.toml` against its upstream's newest stable release.
 
 ## Open alarms
 
@@ -30,7 +30,7 @@ stale:freshness.yml
 | examples | `image:examples:redis:8.10.3` | `8.10.3` | `8.12.1` | minor | 2026-12-05 | 8h |
 | flake | `nixpkgs` | `ac588ef1c914865dad517b337ea0eb9694a4021c` | `02c2b5b48355961ddce5bb2b7d5dd1a56449ed65` | revision | 2026-12-02 | 2d |
 | gaudi-plugin | `gaudi-device-plugin` | `1.24.2-481` | `1.24.3-270` | patch | 2026-12-04 | 20h |
-| gguf-convert-pip | `gguf-huggingface-hub` | `2.4.0` | `2.6.0` | minor | 2026-12-04 | 18h |
+| gguf-convert-pip | `gguf-huggingface-hub` | `2.4.0` | `2.6.0` | minor | 2026-12-04 | 19h |
 | gguf-convert-pip | `gguf-transformers` | `5.23.0` | `5.26.0` | minor | 2026-12-04 | 1d |
 | host-intel | `compute-runtime` | `26.40.40196.8` | `26.44.40734.8` | minor | 2026-11-26 | 8d |
 | host-intel | `level-zero` | `1.35.0` | `1.36.0` | minor | 2026-11-13 | 21d |
