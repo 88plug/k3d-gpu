@@ -1,6 +1,6 @@
 # Freshness dashboard
 
-Updated 2026-12-06 08:16 UTC by the Freshness workflow (`hack/pins report`). Every pin of class ours or eat-stock in `pins/registry.toml` against its upstream's newest stable release.
+Updated 2026-12-06 08:45 UTC by the Freshness workflow (`hack/pins report`). Every pin of class ours or eat-stock in `pins/registry.toml` against its upstream's newest stable release.
 
 ## Open alarms
 
@@ -12,6 +12,7 @@ red:canary.yml
 red:freshness.yml
 stale:canary.yml
 stale:freshness.yml
+stale:watchdog.yml
 
 ## Pins behind (43)
 
@@ -41,7 +42,7 @@ stale:freshness.yml
 | images | `ubuntu-node-base` | `26.04` | `27.04` | line | 2026-12-03 | 3d |
 | intel-plugins | `intel-device-plugins` | `0.37.1` | `0.37.3` | patch | 2026-12-01 | 4d |
 | k3s | `k3s` | `v1.37.2-k3s1` | `v1.37.3-k3s1` | patch | 2026-12-02 | 3d |
-| llama-cpp | `llama-cpp` | `v0.9.0` | `v1.1.1` | major | 2026-12-04 | 1d |
+| llama-cpp | `llama-cpp` | `v0.9.0` | `v1.1.1` | major | 2026-12-04 | 2d |
 | npu-umd | `npu-umd` | `2026.4.1` | `2026.5.0` | minor | 2026-11-30 | 5d |
 | nri | `nri-balloons` | `v0.15.1` | `v0.15.2` | patch | ? | ? |
 | opt-in-manifests | `agent-sandbox` | `v1.0.12` | `v1.0.13` | patch | 2026-12-03 | 2d |
