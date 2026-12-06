@@ -1,6 +1,6 @@
 # Freshness dashboard
 
-Updated 2026-12-06 21:10 UTC by the Freshness workflow (`hack/pins report`). Every pin of class ours or eat-stock in `pins/registry.toml` against its upstream's newest stable release.
+Updated 2026-12-06 21:38 UTC by the Freshness workflow (`hack/pins report`). Every pin of class ours or eat-stock in `pins/registry.toml` against its upstream's newest stable release.
 
 ## Open alarms
 
@@ -21,7 +21,7 @@ stale:freshness.yml
 | devcontainer | `dev-shellcheck` | `0.11.0` | `0.12.0` | minor | 2026-12-03 | 3d |
 | examples | `examples-crewai` | `1.15.40` | `1.15.50` | patch | 2026-12-04 | 1d |
 | examples | `examples-langchain-core` | `1.8.0` | `1.9.1` | minor | 2026-12-04 | 2d |
-| examples | `examples-langchain-openai` | `1.7.4` | `1.8.7` | minor | 2026-12-04 | 1d |
+| examples | `examples-langchain-openai` | `1.7.4` | `1.8.7` | minor | 2026-12-04 | 2d |
 | examples | `examples-langgraph` | `1.2.20` | `1.2.25` | patch | 2026-12-01 | 5d |
 | examples | `examples-llama-index-core` | `0.14.25` | `0.14.26` | patch | 2026-11-13 | 22d |
 | examples | `examples-llama-index-llms-openai-like` | `0.8.1` | `0.9.0` | minor | 2026-11-14 | 22d |
