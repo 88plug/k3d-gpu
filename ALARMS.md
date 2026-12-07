@@ -5,7 +5,7 @@ alarms.json, rendered here. A new alarm, or a new text, notifies @88plug by a co
 on main (again every 24 h while it stays open), and the `ci-alarm` commit status on main's newest
 commit is red while any alarm is open. `hack/ci_alarm ack <key>` marks one read.
 
-Updated 2026-12-07T11:39:57Z. 8 open.
+Updated 2026-12-07T11:40:06Z. 8 open.
 
 ## `blind-spot:k3s`: k3s is 4d behind upstream with no open PR
 
