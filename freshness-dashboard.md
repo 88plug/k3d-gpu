@@ -1,6 +1,6 @@
 # Freshness dashboard
 
-Updated 2026-12-07 09:05 UTC by the Freshness workflow (`hack/pins report`). Every pin of class ours or eat-stock in `pins/registry.toml` against its upstream's newest stable release.
+Updated 2026-12-07 09:35 UTC by the Freshness workflow (`hack/pins report`). Every pin of class ours or eat-stock in `pins/registry.toml` against its upstream's newest stable release.
 
 ## Open alarms
 
@@ -13,7 +13,6 @@ red:freshness.yml
 stale:bot-sweep.yml
 stale:canary.yml
 stale:freshness.yml
-stale:watchdog.yml
 
 ## Pins behind (45)
 
@@ -31,7 +30,7 @@ stale:watchdog.yml
 | examples | `examples-openai` | `3.49.0` | `3.65.0` | minor | 2026-12-05 | 2d |
 | examples | `examples-openai-agents` | `0.24.0` | `0.26.2` | minor | 2026-12-01 | 5d |
 | examples | `image:examples:ghcr.io/berriai/litellm:v1.109.1` | `v1.109.1` | `v1.112.2` | minor | ? | ? |
-| examples | `image:examples:redis:8.10.3` | `8.10.3` | `8.12.1` | minor | 2026-12-05 | 1d |
+| examples | `image:examples:redis:8.10.3` | `8.10.3` | `8.12.1` | minor | 2026-12-05 | 2d |
 | flake | `nixpkgs` | `ac588ef1c914865dad517b337ea0eb9694a4021c` | `3c1b4aef12b6d7161428c0a4caf721a9ebc69277` | revision | 2026-12-05 | 1d |
 | gaudi-plugin | `gaudi-device-plugin` | `1.24.2-481` | `1.24.3-270` | patch | 2026-12-04 | 2d |
 | gguf-convert-pip | `gguf-huggingface-hub` | `2.4.0` | `2.6.0` | minor | 2026-12-04 | 2d |
@@ -62,7 +61,7 @@ stale:watchdog.yml
 | tools | `helm` | `v3.22.1` | `v3.22.2` | patch | 2026-12-06 | 10h |
 | tools | `kubectl` | `v1.37.2` | `v1.37.3` | patch | ? | ? |
 | vllm-cpu | `vllm-cpu` | `v0.32.0` | `v0.34.0` | minor | 2026-11-16 | 20d |
-| vllm-recipes | `vllm-recipes` | `294a6d27809e3b6543554214a8d99116bd7d13dd` | `669e226b7f5fbf54adc8ccf8b214d5426bdb98cd` | revision | ? | ? |
+| vllm-recipes | `vllm-recipes` | `294a6d27809e3b6543554214a8d99116bd7d13dd` | `aafbac5054e5c3096b40deb5ef930fc78401559f` | revision | ? | ? |
 | vllm-xpu | `vllm-xpu` | `v0.33.0` | `v0.34.0` | minor | 2026-11-16 | 20d |
 
 ### Not resolved (1)
