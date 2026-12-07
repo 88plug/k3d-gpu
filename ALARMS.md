@@ -5,7 +5,7 @@ alarms.json, rendered here. A new alarm, or a new text, notifies @88plug by a co
 on main (again every 24 h while it stays open), and the `ci-alarm` commit status on main's newest
 commit is red while any alarm is open. `hack/ci_alarm ack <key>` marks one read.
 
-Updated 2026-12-07T09:07:07Z. 9 open.
+Updated 2026-12-07T09:07:32Z. 9 open.
 
 ## `blind-spot:k3s`: k3s is 4d behind upstream with no open PR
 
@@ -21,17 +21,20 @@ Pin `ovms` (group ovms) is at 2026.4.1; upstream 2026.5.0 was published 2026-11-
 
 ## `bot-pr-stuck`: bot PRs open over 72 h without green CI
 
-Opened 2026-11-22T21:49:57Z, updated 2026-12-07T08:59:33Z.
+Opened 2026-11-22T21:49:57Z, updated 2026-12-07T09:07:32Z.
 
 These autobump PRs are open over 72 h and their head SHA has no successful ci.yml run:
 
-- https://github.com/88plug/k3d-gpu/pull/448 chore(tools): ci-chrome 158.0.8127.107, ci-helm4 v4.3.2, ci-shellcheck v0.12.0 and 3 more (`autobump/tools`, open since 2026-11-19T21:17:32Z): ci.yml at f18398706919: pull_request action_required, workflow_dispatch failure
+- https://github.com/88plug/k3d-gpu/pull/440 chore(examples): examples-crewai 1.15.50, examples-langgraph 1.2.25, examples-langchain-openai 1.8.7 and 8 more (`autobump/examples`, open since 2026-11-19T21:11:34Z): ci.yml at 5582f78c09da: pull_request action_required
+- https://github.com/88plug/k3d-gpu/pull/441 chore(flake): nixpkgs 3c1b4aef12b6d7161428c0a4caf721a9ebc69277 (`autobump/flake`, open since 2026-11-19T21:12:25Z): ci.yml at 3846077f0461: pull_request action_required
+- https://github.com/88plug/k3d-gpu/pull/448 chore(tools): helm v3.22.2, ci-chrome 158.0.8127.107, ci-helm4 v4.3.3 and 4 more (`autobump/tools`, open since 2026-11-19T21:17:32Z): ci.yml at 2670697ae639: pull_request action_required
 - https://github.com/88plug/k3d-gpu/pull/449 chore(vllm-cpu): vllm-cpu v0.34.0 (`autobump/vllm-cpu`, open since 2026-11-19T21:18:03Z): ci.yml at e57476f8f846: pull_request action_required, workflow_dispatch failure
+- https://github.com/88plug/k3d-gpu/pull/450 chore(vllm-recipes): vllm-recipes aafbac5054e5c3096b40deb5ef930fc78401559f (`autobump/vllm-recipes`, open since 2026-11-19T21:18:51Z): ci.yml at a7a14bba6533: pull_request action_required
 - https://github.com/88plug/k3d-gpu/pull/451 chore(vllm-xpu): vllm-xpu v0.34.0 (`autobump/vllm-xpu`, open since 2026-11-19T21:19:18Z): ci.yml at 969edfef1241: pull_request action_required, workflow_dispatch failure
 - https://github.com/88plug/k3d-gpu/pull/455 chore(nri): nri-balloons v0.15.2 (`autobump/nri`, open since 2026-11-24T00:22:01Z): ci.yml at e6621bce36f7: pull_request action_required, workflow_dispatch failure
 - https://github.com/88plug/k3d-gpu/pull/457 chore(intel-plugins): intel-device-plugins 0.37.2 (`autobump/intel-plugins`, open since 2026-11-26T22:06:31Z): ci.yml at 415f86d83981: pull_request action_required, workflow_dispatch failure
 - https://github.com/88plug/k3d-gpu/pull/458 chore(convert-pins): convert-pins 2.3.0 (`autobump/convert-pins`, open since 2026-12-01T02:53:06Z): ci.yml at fcef077e9447: pull_request action_required, workflow_dispatch queued
-- https://github.com/88plug/k3d-gpu/pull/461 chore(devcontainer): dev-shellcheck 0.12.0, dev-helm 4.3.3 (`autobump/devcontainer`, open since 2026-12-03T08:07:06Z): ci.yml at a605c7439821: pull_request action_required, workflow_dispatch queued
+- https://github.com/88plug/k3d-gpu/pull/461 chore(devcontainer): dev-shellcheck 0.12.0, dev-helm 4.3.3 (`autobump/devcontainer`, open since 2026-12-03T08:07:06Z): ci.yml at a605c7439821: pull_request action_required, workflow_dispatch in_progress
 
 A PR that GITHUB_TOKEN opened or updated gets approval-held CI runs (action_required): approve them, or dispatch ci.yml on the branch.
 
