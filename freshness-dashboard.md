@@ -1,10 +1,11 @@
 # Freshness dashboard
 
-Updated 2026-12-08 02:48 UTC by the Freshness workflow (`hack/pins report`). Every pin of class ours or eat-stock in `pins/registry.toml` against its upstream's newest stable release.
+Updated 2026-12-08 03:17 UTC by the Freshness workflow (`hack/pins report`). Every pin of class ours or eat-stock in `pins/registry.toml` against its upstream's newest stable release.
 
 ## Open alarms
 
 blind-spot:k3s
+blind-spot:npu-umd
 blind-spot:ovms
 bot-pr-stuck
 ci-missing
@@ -18,7 +19,7 @@ stale:freshness.yml
 | Group | Pin | Pinned | Latest | Type | Published | Age |
 |---|---|---|---|---|---|---|
 | convert-pins | `convert-pins` | `2.2.0` | `2.3.0` | minor | ? | ? |
-| devcontainer | `dev-hadolint` | `2.15.1` | `2.16.1` | minor | 2026-12-07 | 13h |
+| devcontainer | `dev-hadolint` | `2.15.1` | `2.16.1` | minor | 2026-12-07 | 14h |
 | devcontainer | `dev-helm` | `4.3.2` | `4.3.3` | patch | 2026-12-06 | 1d |
 | devcontainer | `dev-shellcheck` | `0.11.0` | `0.12.0` | minor | 2026-12-03 | 4d |
 | dlstreamer | `dlstreamer` | `2026.2.0` | `2026.3.0` | minor | 2026-12-07 | 13h |
@@ -28,14 +29,14 @@ stale:freshness.yml
 | examples | `examples-langgraph` | `1.2.20` | `1.2.25` | patch | 2026-12-01 | 6d |
 | examples | `examples-llama-index-core` | `0.14.25` | `0.14.26` | patch | 2026-11-13 | 24d |
 | examples | `examples-llama-index-llms-openai-like` | `0.8.1` | `0.9.0` | minor | 2026-11-14 | 24d |
-| examples | `examples-openai` | `3.49.0` | `3.66.0` | minor | 2026-12-07 | 6h |
+| examples | `examples-openai` | `3.49.0` | `3.66.0` | minor | 2026-12-07 | 7h |
 | examples | `examples-openai-agents` | `0.24.0` | `0.26.2` | minor | 2026-12-01 | 6d |
 | examples | `image:examples:ghcr.io/berriai/litellm:v1.109.1` | `v1.109.1` | `v1.112.3` | minor | ? | ? |
 | examples | `image:examples:redis:8.10.3` | `8.10.3` | `8.12.1` | minor | 2026-12-05 | 2d |
 | flake | `nixpkgs` | `ac588ef1c914865dad517b337ea0eb9694a4021c` | `3c1b4aef12b6d7161428c0a4caf721a9ebc69277` | revision | 2026-12-05 | 2d |
 | gaudi-plugin | `gaudi-device-plugin` | `1.24.2-481` | `1.24.3-270` | patch | 2026-12-04 | 3d |
 | gguf-convert-pip | `gguf-huggingface-hub` | `2.4.0` | `2.6.0` | minor | 2026-12-04 | 3d |
-| gguf-convert-pip | `gguf-transformers` | `5.23.0` | `5.27.0` | minor | 2026-12-07 | 9h |
+| gguf-convert-pip | `gguf-transformers` | `5.23.0` | `5.27.0` | minor | 2026-12-07 | 10h |
 | host-intel | `compute-runtime` | `26.40.40196.8` | `26.44.40734.8` | minor | 2026-11-26 | 11d |
 | host-intel | `level-zero` | `1.35.0` | `1.36.0` | minor | 2026-11-13 | 24d |
 | host-intel | `linux-tools` | `7.3.4` | `7.3.8` | patch | ? | ? |
@@ -62,7 +63,7 @@ stale:freshness.yml
 | tools | `helm` | `v3.22.1` | `v3.22.2` | patch | 2026-12-06 | 1d |
 | tools | `kubectl` | `v1.37.2` | `v1.37.3` | patch | ? | ? |
 | vllm-cpu | `vllm-cpu` | `v0.32.0` | `v0.34.0` | minor | 2026-11-16 | 21d |
-| vllm-recipes | `vllm-recipes` | `294a6d27809e3b6543554214a8d99116bd7d13dd` | `c0244b6ce94770a944e944d2b195d2dd0fddc046` | revision | ? | ? |
+| vllm-recipes | `vllm-recipes` | `294a6d27809e3b6543554214a8d99116bd7d13dd` | `068d1ea14ddb63cd7ba1852702e1beef0ea74e13` | revision | ? | ? |
 | vllm-xpu | `vllm-xpu` | `v0.33.0` | `v0.34.0` | minor | 2026-11-16 | 21d |
 
 ### Not resolved (1)
