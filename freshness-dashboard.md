@@ -1,6 +1,6 @@
 # Freshness dashboard
 
-Updated 2026-12-08 19:17 UTC by the Freshness workflow (`hack/pins report`). Every pin of class ours or eat-stock in `pins/registry.toml` against its upstream's newest stable release.
+Updated 2026-12-08 19:46 UTC by the Freshness workflow (`hack/pins report`). Every pin of class ours or eat-stock in `pins/registry.toml` against its upstream's newest stable release.
 
 ## Open alarms
 
@@ -13,6 +13,7 @@ red:canary.yml
 red:freshness.yml
 stale:canary.yml
 stale:freshness.yml
+stale:watchdog.yml
 
 ## Pins behind (48)
 
@@ -50,7 +51,7 @@ stale:freshness.yml
 | npu-umd | `npu-umd` | `2026.4.1` | `2026.5.0` | minor | 2026-11-30 | 8d |
 | nri | `nri-balloons` | `v0.15.1` | `v0.15.2` | patch | ? | ? |
 | opt-in-manifests | `agent-sandbox` | `v1.0.12` | `v1.0.13` | patch | 2026-12-03 | 4d |
-| opt-in-manifests | `open-webui` | `v0.13.4` | `v0.14.0` | minor | 2026-12-07 | 19h |
+| opt-in-manifests | `open-webui` | `v0.13.4` | `v0.14.0` | minor | 2026-12-07 | 20h |
 | ovms | `ovms` | `2026.4.1` | `2026.5.0` | minor | 2026-11-30 | 8d |
 | packaging-images | `image:packaging-images:ghcr.io/homebrew/brew:7.0.13` | `7.0.13` | `7.0.20` | patch | ? | ? |
 | packaging-images | `image:packaging-images:nixos/nix:2.35.6` | `2.35.6` | `2.36.0` | minor | 2026-11-19 | 18d |
