@@ -64,11 +64,11 @@
     "acked": false
   },
   "blind-spot:npu-umd": {
-    "title": "npu-umd is 7d behind upstream with no open PR",
-    "body": "Pin `npu-umd` (group npu-umd) is at 2026.4.1; upstream 2026.5.0 was published 2026-11-30T16:57:50Z (7d ago, limit 7 days). No autobump/npu-umd PR is open: the bumper is not moving it. Check the Freshness run's bump job for this group.",
+    "title": "npu-umd is 8d behind upstream with no open PR",
+    "body": "Pin `npu-umd` (group npu-umd) is at 2026.4.1; upstream 2026.5.0 was published 2026-11-30T16:57:50Z (8d ago, limit 7 days). No autobump/npu-umd PR is open: the bumper is not moving it. Check the Freshness run's bump job for this group.",
     "opened_at": "2026-12-08T02:49:20Z",
-    "updated_at": "2026-12-08T02:49:20Z",
-    "notified_at": "2026-12-08T02:49:20Z",
+    "updated_at": "2026-12-08T19:17:38Z",
+    "notified_at": "2026-12-08T19:17:38Z",
     "acked": false
   }
 }
