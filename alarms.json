@@ -70,5 +70,13 @@
     "updated_at": "2026-12-08T19:17:38Z",
     "notified_at": "2026-12-08T19:17:38Z",
     "acked": false
+  },
+  "stale:watchdog.yml": {
+    "title": "no successful scheduled run within 7 h",
+    "body": "`watchdog.yml` (cron `47 * * * *`, every 1 h) has no successful scheduled run within 7 h (period + 6 h).\n\nLast successful scheduled run: https://github.com/88plug/k3d-gpu/actions/runs/48241678353 at 2026-12-09T06:10:45Z\n\nA scheduled run that never starts leaves no red run: check the workflow is enabled and that its last runs were not skipped.",
+    "opened_at": "2026-12-09T17:22:00Z",
+    "updated_at": "2026-12-09T17:22:00Z",
+    "notified_at": "2026-12-09T17:22:00Z",
+    "acked": false
   }
 }
