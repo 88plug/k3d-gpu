@@ -1,12 +1,10 @@
 # Freshness dashboard
 
-Updated 2026-12-10 03:49 UTC by the Freshness workflow (`hack/pins report`). Every pin of class ours or eat-stock in `pins/registry.toml` against its upstream's newest stable release.
+Updated 2026-12-10 04:20 UTC by the Freshness workflow (`hack/pins report`). Every pin of class ours or eat-stock in `pins/registry.toml` against its upstream's newest stable release.
 
 ## Open alarms
 
 blind-spot:k3s
-blind-spot:npu-umd
-blind-spot:ovms
 bot-pr-stuck
 ci-missing
 red:canary.yml
@@ -19,7 +17,7 @@ stale:freshness.yml
 | Group | Pin | Pinned | Latest | Type | Published | Age |
 |---|---|---|---|---|---|---|
 | convert-pins | `convert-pins` | `2.2.0` | `2.4.0` | minor | ? | ? |
-| cuda-test | `cuda-test-image` | `13.5.0` | `13.5.1` | patch | 2026-12-09 | 8h |
+| cuda-test | `cuda-test-image` | `13.5.0` | `13.5.1` | patch | 2026-12-09 | 9h |
 | devcontainer | `dev-hadolint` | `2.15.1` | `2.16.1` | minor | 2026-12-07 | 2d |
 | devcontainer | `dev-helm` | `4.3.2` | `4.3.3` | patch | 2026-12-06 | 3d |
 | devcontainer | `dev-shellcheck` | `0.11.0` | `0.12.0` | minor | 2026-12-03 | 6d |
@@ -54,7 +52,7 @@ stale:freshness.yml
 | opt-in-manifests | `agent-sandbox` | `v1.0.12` | `v1.0.13` | patch | 2026-12-03 | 6d |
 | opt-in-manifests | `open-webui` | `v0.13.4` | `v0.14.0` | minor | 2026-12-07 | 2d |
 | packaging-images | `image:packaging-images:ghcr.io/homebrew/brew:7.0.13` | `7.0.13` | `7.0.20` | patch | ? | ? |
-| packaging-images | `image:packaging-images:goreleaser/nfpm:v2.49.0` | `v2.49.0` | `v2.49.1` | patch | 2026-12-09 | 6h |
+| packaging-images | `image:packaging-images:goreleaser/nfpm:v2.49.0` | `v2.49.0` | `v2.49.1` | patch | 2026-12-09 | 7h |
 | packaging-images | `image:packaging-images:nixos/nix:2.35.6` | `2.35.6` | `2.36.0` | minor | 2026-11-19 | 20d |
 | sglang | `sglang-xeon` | `v0.5.23` | `v1.0.0` | major | 2026-12-01 | 9d |
 | telemetry | `dcgm-exporter` | `4.7.0-4.9.0` | `4.8.0-4.10.0` | minor | ? | ? |
@@ -66,7 +64,7 @@ stale:freshness.yml
 | tools | `helm` | `v3.22.1` | `v3.22.2` | patch | 2026-12-06 | 3d |
 | tools | `kubectl` | `v1.37.2` | `v1.37.4` | patch | ? | ? |
 | vllm-cpu | `vllm-cpu` | `v0.32.0` | `v0.35.0` | minor | 2026-12-08 | 1d |
-| vllm-recipes | `vllm-recipes` | `294a6d27809e3b6543554214a8d99116bd7d13dd` | `c40a15f5324616d6d4149ab5e548da7a523d2ac6` | revision | ? | ? |
+| vllm-recipes | `vllm-recipes` | `294a6d27809e3b6543554214a8d99116bd7d13dd` | `8a78345687ca2b235abe7631c7b6d466a996a1ad` | revision | ? | ? |
 | vllm-xpu | `vllm-xpu` | `v0.33.0` | `v0.35.0` | minor | 2026-12-08 | 1d |
 
 ### Not resolved (2)
