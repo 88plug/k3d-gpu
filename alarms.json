@@ -57,10 +57,10 @@
   },
   "stale:watchdog.yml": {
     "title": "no successful scheduled run within 7 h",
-    "body": "`watchdog.yml` (cron `47 * * * *`, every 1 h) has no successful scheduled run within 7 h (period + 6 h).\n\nLast successful scheduled run: https://github.com/88plug/k3d-gpu/actions/runs/48412565490 at 2026-12-09T21:44:42Z\n\nA scheduled run that never starts leaves no red run: check the workflow is enabled and that its last runs were not skipped.",
+    "body": "`watchdog.yml` (cron `47 * * * *`, every 1 h) has no successful scheduled run within 7 h (period + 6 h).\n\nLast successful scheduled run: https://github.com/88plug/k3d-gpu/actions/runs/48520107532 at 2026-12-10T09:58:32Z\n\nA scheduled run that never starts leaves no red run: check the workflow is enabled and that its last runs were not skipped.",
     "opened_at": "2026-12-10T09:59:15Z",
-    "updated_at": "2026-12-10T09:59:15Z",
-    "notified_at": "2026-12-10T09:59:15Z",
+    "updated_at": "2026-12-10T18:14:15Z",
+    "notified_at": "2026-12-10T18:14:15Z",
     "acked": false
   }
 }
