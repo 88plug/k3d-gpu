@@ -1,6 +1,6 @@
 # Freshness dashboard
 
-Updated 2026-12-09 12:41 UTC by the Freshness workflow (`hack/pins report`). Every pin of class ours or eat-stock in `pins/registry.toml` against its upstream's newest stable release.
+Updated 2026-12-10 03:49 UTC by the Freshness workflow (`hack/pins report`). Every pin of class ours or eat-stock in `pins/registry.toml` against its upstream's newest stable release.
 
 ## Open alarms
 
@@ -14,63 +14,65 @@ red:freshness.yml
 stale:canary.yml
 stale:freshness.yml
 
-## Pins behind (49)
+## Pins behind (50)
 
 | Group | Pin | Pinned | Latest | Type | Published | Age |
 |---|---|---|---|---|---|---|
-| convert-pins | `convert-pins` | `2.2.0` | `2.3.0` | minor | ? | ? |
-| devcontainer | `dev-hadolint` | `2.15.1` | `2.16.1` | minor | 2026-12-07 | 1d |
-| devcontainer | `dev-helm` | `4.3.2` | `4.3.3` | patch | 2026-12-06 | 2d |
+| convert-pins | `convert-pins` | `2.2.0` | `2.4.0` | minor | ? | ? |
+| cuda-test | `cuda-test-image` | `13.5.0` | `13.5.1` | patch | 2026-12-09 | 8h |
+| devcontainer | `dev-hadolint` | `2.15.1` | `2.16.1` | minor | 2026-12-07 | 2d |
+| devcontainer | `dev-helm` | `4.3.2` | `4.3.3` | patch | 2026-12-06 | 3d |
 | devcontainer | `dev-shellcheck` | `0.11.0` | `0.12.0` | minor | 2026-12-03 | 6d |
-| dlstreamer | `dlstreamer` | `2026.2.0` | `2026.3.0` | minor | 2026-12-07 | 1d |
-| docs-build | `image:docs-build:python:3.15.2-slim` | `3.15.2-slim` | `3.15.3-slim` | patch | 2026-12-08 | 13h |
-| examples | `examples-crewai` | `1.15.40` | `1.15.51` | patch | 2026-12-08 | 14h |
-| examples | `examples-langchain-core` | `1.8.0` | `1.9.2` | minor | 2026-12-07 | 2d |
-| examples | `examples-langchain-openai` | `1.7.4` | `1.8.8` | minor | 2026-12-07 | 1d |
-| examples | `examples-langgraph` | `1.2.20` | `1.3.0` | minor | 2026-12-08 | 14h |
-| examples | `examples-llama-index-core` | `0.14.25` | `0.14.26` | patch | 2026-11-13 | 25d |
-| examples | `examples-llama-index-llms-openai-like` | `0.8.1` | `0.9.0` | minor | 2026-11-14 | 25d |
-| examples | `examples-openai` | `3.49.0` | `3.66.0` | minor | 2026-12-07 | 1d |
-| examples | `examples-openai-agents` | `0.24.0` | `0.26.2` | minor | 2026-12-01 | 7d |
-| examples | `image:examples:ghcr.io/berriai/litellm:v1.109.1` | `v1.109.1` | `v1.113.0` | minor | ? | ? |
+| dlstreamer | `dlstreamer` | `2026.2.0` | `2026.3.0` | minor | 2026-12-07 | 2d |
+| docs-build | `image:docs-build:python:3.15.2-slim` | `3.15.2-slim` | `3.15.3-slim` | patch | 2026-12-08 | 1d |
+| examples | `examples-crewai` | `1.15.40` | `1.15.51` | patch | 2026-12-08 | 1d |
+| examples | `examples-langchain-core` | `1.8.0` | `1.9.3` | minor | 2026-12-09 | 8h |
+| examples | `examples-langchain-openai` | `1.7.4` | `1.8.8` | minor | 2026-12-07 | 2d |
+| examples | `examples-langgraph` | `1.2.20` | `1.3.1` | minor | 2026-12-10 | 2h |
+| examples | `examples-llama-index-core` | `0.14.25` | `0.14.26` | patch | 2026-11-13 | 26d |
+| examples | `examples-llama-index-llms-openai-like` | `0.8.1` | `0.9.0` | minor | 2026-11-14 | 26d |
+| examples | `examples-openai` | `3.49.0` | `3.66.0` | minor | 2026-12-07 | 2d |
+| examples | `examples-openai-agents` | `0.24.0` | `0.27.0` | minor | 2026-12-09 | 9h |
+| examples | `image:examples:ghcr.io/berriai/litellm:v1.109.1` | `v1.109.1` | `v1.113.1` | minor | ? | ? |
 | examples | `image:examples:pgvector/pgvector:0.8.7-pg18-trixie` | `0.8.7-pg18-trixie` | `1.0.0-pg18-trixie` | major | 2026-12-08 | 1d |
-| examples | `image:examples:redis:8.10.3` | `8.10.3` | `8.12.2` | minor | 2026-12-08 | 15h |
-| flake | `nixpkgs` | `ac588ef1c914865dad517b337ea0eb9694a4021c` | `3c1b4aef12b6d7161428c0a4caf721a9ebc69277` | revision | 2026-12-05 | 3d |
+| examples | `image:examples:redis:8.10.3` | `8.10.3` | `8.12.2` | minor | 2026-12-08 | 1d |
+| flake | `nixpkgs` | `ac588ef1c914865dad517b337ea0eb9694a4021c` | `3c1b4aef12b6d7161428c0a4caf721a9ebc69277` | revision | 2026-12-05 | 4d |
 | gaudi-plugin | `gaudi-device-plugin` | `1.24.2-481` | `1.24.3-270` | patch | 2026-12-04 | 5d |
-| gguf-convert-pip | `gguf-huggingface-hub` | `2.4.0` | `2.6.0` | minor | 2026-12-04 | 4d |
-| gguf-convert-pip | `gguf-transformers` | `5.23.0` | `5.27.0` | minor | 2026-12-07 | 1d |
+| gguf-convert-pip | `gguf-huggingface-hub` | `2.4.0` | `2.6.0` | minor | 2026-12-04 | 5d |
+| gguf-convert-pip | `gguf-transformers` | `5.23.0` | `5.27.0` | minor | 2026-12-07 | 2d |
 | host-intel | `compute-runtime` | `26.40.40196.8` | `26.44.40734.8` | minor | 2026-11-26 | 13d |
-| host-intel | `level-zero` | `1.35.0` | `1.36.0` | minor | 2026-11-13 | 25d |
+| host-intel | `level-zero` | `1.35.0` | `1.36.0` | minor | 2026-11-13 | 26d |
 | host-intel | `linux-tools` | `7.3.4` | `7.3.8` | patch | ? | ? |
-| host-intel | `npu-driver` | `1.38.0` | `1.39.1` | minor | 2026-11-19 | 19d |
+| host-intel | `npu-driver` | `1.38.0` | `1.39.1` | minor | 2026-11-19 | 20d |
 | images | `image:images:ollama/ollama:0.40.16` | `0.40.16` | `0.40.21` | patch | 2026-12-04 | 5d |
 | images | `ubuntu-node-base` | `26.04` | `27.04` | line | 2026-12-03 | 6d |
-| intel-plugins | `intel-device-plugins` | `0.37.1` | `0.37.3` | patch | 2026-12-01 | 7d |
-| k3s | `k3s` | `v1.37.2-k3s1` | `v1.37.3-k3s1` | patch | 2026-12-02 | 6d |
+| intel-plugins | `intel-device-plugins` | `0.37.1` | `0.37.3` | patch | 2026-12-01 | 8d |
+| k3s | `k3s` | `v1.37.2-k3s1` | `v1.37.3-k3s1` | patch | 2026-12-02 | 7d |
 | llama-cpp | `llama-cpp` | `v0.9.0` | `v1.1.1` | major | 2026-12-04 | 5d |
-| npu-umd | `npu-umd` | `2026.4.1` | `2026.5.0` | minor | 2026-11-30 | 8d |
+| npu-umd | `npu-umd` | `2026.4.1` | `2026.5.1` | minor | 2026-12-09 | 13h |
 | nri | `nri-balloons` | `v0.15.1` | `v0.15.2` | patch | ? | ? |
-| opt-in-manifests | `agent-sandbox` | `v1.0.12` | `v1.0.13` | patch | 2026-12-03 | 5d |
-| opt-in-manifests | `open-webui` | `v0.13.4` | `v0.14.0` | minor | 2026-12-07 | 1d |
-| ovms | `ovms` | `2026.4.1` | `2026.5.0` | minor | 2026-11-30 | 8d |
+| opt-in-manifests | `agent-sandbox` | `v1.0.12` | `v1.0.13` | patch | 2026-12-03 | 6d |
+| opt-in-manifests | `open-webui` | `v0.13.4` | `v0.14.0` | minor | 2026-12-07 | 2d |
 | packaging-images | `image:packaging-images:ghcr.io/homebrew/brew:7.0.13` | `7.0.13` | `7.0.20` | patch | ? | ? |
-| packaging-images | `image:packaging-images:nixos/nix:2.35.6` | `2.35.6` | `2.36.0` | minor | 2026-11-19 | 19d |
-| sglang | `sglang-xeon` | `v0.5.23` | `v1.0.0` | major | 2026-12-01 | 8d |
+| packaging-images | `image:packaging-images:goreleaser/nfpm:v2.49.0` | `v2.49.0` | `v2.49.1` | patch | 2026-12-09 | 6h |
+| packaging-images | `image:packaging-images:nixos/nix:2.35.6` | `2.35.6` | `2.36.0` | minor | 2026-11-19 | 20d |
+| sglang | `sglang-xeon` | `v0.5.23` | `v1.0.0` | major | 2026-12-01 | 9d |
 | telemetry | `dcgm-exporter` | `4.7.0-4.9.0` | `4.8.0-4.10.0` | minor | ? | ? |
-| tools | `ci-chrome` | `157.0.8103.78` | `159.0.8154.59` | major | ? | ? |
-| tools | `ci-helm4` | `v4.3.1` | `v4.3.3` | patch | 2026-12-06 | 2d |
-| tools | `ci-packaging` | `26.3` | `26.4` | minor | 2026-11-23 | 15d |
-| tools | `ci-pyyaml` | `6.0.3` | `6.0.4` | patch | 2026-11-20 | 18d |
+| tools | `ci-chrome` | `157.0.8103.78` | `160.0.8195.19` | major | ? | ? |
+| tools | `ci-helm4` | `v4.3.1` | `v4.3.3` | patch | 2026-12-06 | 3d |
+| tools | `ci-packaging` | `26.3` | `26.4` | minor | 2026-11-23 | 16d |
+| tools | `ci-pyyaml` | `6.0.3` | `6.0.4` | patch | 2026-11-20 | 19d |
 | tools | `ci-shellcheck` | `v0.11.0` | `v0.12.0` | minor | 2026-12-03 | 6d |
-| tools | `helm` | `v3.22.1` | `v3.22.2` | patch | 2026-12-06 | 2d |
+| tools | `helm` | `v3.22.1` | `v3.22.2` | patch | 2026-12-06 | 3d |
 | tools | `kubectl` | `v1.37.2` | `v1.37.4` | patch | ? | ? |
 | vllm-cpu | `vllm-cpu` | `v0.32.0` | `v0.35.0` | minor | 2026-12-08 | 1d |
-| vllm-recipes | `vllm-recipes` | `294a6d27809e3b6543554214a8d99116bd7d13dd` | `2c2787baeebe1a93ec52639d236def0de806d26a` | revision | ? | ? |
+| vllm-recipes | `vllm-recipes` | `294a6d27809e3b6543554214a8d99116bd7d13dd` | `c40a15f5324616d6d4149ab5e548da7a523d2ac6` | revision | ? | ? |
 | vllm-xpu | `vllm-xpu` | `v0.33.0` | `v0.35.0` | minor | 2026-12-08 | 1d |
 
-### Not resolved (1)
+### Not resolved (2)
 
 - `gaudi-vllm` (gaudi-vllm): gaudi-vllm: HTTP 598 from https://vault.habana.ai/artifactory/api/storage/gaudi-docker/
+- `ovms` (ovms): unconfirmed: github-release says v=2026.5.1, oci says 2026.5.0
 
 ## Open bot PRs (20)
 
@@ -264,6 +266,4 @@ GitHub Actions are pinned by commit SHA and only a human (or Dependabot) moves t
 
 ## Lag tripwire
 
-- blind-spot:k3s: k3s is 6d behind upstream with no open PR
-- blind-spot:npu-umd: npu-umd is 8d behind upstream with no open PR
-- blind-spot:ovms: ovms is 8d behind upstream with no open PR
+- blind-spot:k3s: k3s is 7d behind upstream with no open PR
