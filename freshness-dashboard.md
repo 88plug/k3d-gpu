@@ -1,6 +1,6 @@
 # Freshness dashboard
 
-Updated 2026-12-10 23:36 UTC by the Freshness workflow (`hack/pins report`). Every pin of class ours or eat-stock in `pins/registry.toml` against its upstream's newest stable release.
+Updated 2026-12-11 00:06 UTC by the Freshness workflow (`hack/pins report`). Every pin of class ours or eat-stock in `pins/registry.toml` against its upstream's newest stable release.
 
 ## Open alarms
 
@@ -25,9 +25,9 @@ stale:watchdog.yml
 | dlstreamer | `dlstreamer` | `2026.2.0` | `2026.3.0` | minor | 2026-12-07 | 3d |
 | docs-build | `image:docs-build:python:3.15.2-slim` | `3.15.2-slim` | `3.15.3-slim` | patch | 2026-12-08 | 2d |
 | examples | `examples-crewai` | `1.15.40` | `1.15.51` | patch | 2026-12-08 | 2d |
-| examples | `examples-langchain-core` | `1.8.0` | `1.9.4` | minor | 2026-12-10 | 2h |
+| examples | `examples-langchain-core` | `1.8.0` | `1.9.4` | minor | 2026-12-10 | 3h |
 | examples | `examples-langchain-openai` | `1.7.4` | `1.8.8` | minor | 2026-12-07 | 3d |
-| examples | `examples-langgraph` | `1.2.20` | `1.3.2` | minor | 2026-12-10 | 5h |
+| examples | `examples-langgraph` | `1.2.20` | `1.3.2` | minor | 2026-12-10 | 6h |
 | examples | `examples-llama-index-core` | `0.14.25` | `0.14.26` | patch | 2026-11-13 | 27d |
 | examples | `examples-llama-index-llms-openai-like` | `0.8.1` | `0.9.0` | minor | 2026-11-14 | 26d |
 | examples | `examples-openai` | `3.49.0` | `3.66.0` | minor | 2026-12-07 | 3d |
@@ -40,7 +40,7 @@ stale:watchdog.yml
 | gguf-convert-pip | `gguf-huggingface-hub` | `2.4.0` | `2.7.0` | minor | 2026-12-10 | 9h |
 | gguf-convert-pip | `gguf-transformers` | `5.23.0` | `5.27.0` | minor | 2026-12-07 | 3d |
 | host-intel | `compute-runtime` | `26.40.40196.8` | `26.44.40734.8` | minor | 2026-11-26 | 14d |
-| host-intel | `level-zero` | `1.35.0` | `1.36.0` | minor | 2026-11-13 | 26d |
+| host-intel | `level-zero` | `1.35.0` | `1.36.0` | minor | 2026-11-13 | 27d |
 | host-intel | `linux-tools` | `7.3.4` | `7.3.8` | patch | ? | ? |
 | host-intel | `npu-driver` | `1.38.0` | `1.39.1` | minor | 2026-11-19 | 21d |
 | images | `image:images:ollama/ollama:0.40.16` | `0.40.16` | `0.40.21` | patch | 2026-12-04 | 6d |
