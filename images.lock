@@ -390,12 +390,12 @@
       "tag": "v0.20.2"
     },
     {
-      "digest": "sha256:2490e1dfb5baaee6765ef2841813af7d978bb459a566c22c326a8fc27c64eea9",
+      "digest": "sha256:6cb85cec88759cd5c71565db2dc9b77588ab3a43981bdc87ac5258589bdee1ed",
       "name": "nvcr.io/nvidia/k8s/dcgm-exporter",
       "sources": [
         "share/telemetry/dcgm-exporter.yml"
       ],
-      "tag": "4.7.0-4.9.0-distroless"
+      "tag": "4.8.0-4.10.0-distroless"
     },
     {
       "digest": "sha256:011e2d12c5bff759b90804bda642664775d7b4b127bf5148539bb82d3f590bb7",
@@ -406,12 +406,12 @@
       "tag": "v1.13.1"
     },
     {
-      "digest": "sha256:9332054523223e2ddc18d8101799d54a4a8d823b030c53216f063a6c117773cd",
+      "digest": "sha256:6f3b8b7ead4fb2d146b89503b5d244ee51dfa58316badee0fabbbca78c141438",
       "name": "quay.io/prometheus/prometheus",
       "sources": [
         "share/telemetry/prometheus.yml"
       ],
-      "tag": "v3.16.0"
+      "tag": "v3.17.0"
     },
     {
       "digest": "sha256:b0ee91a42129919179baf5f429979fee3ab1a3dac6855110b4648a6ff4b44103",
