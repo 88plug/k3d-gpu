@@ -5,7 +5,7 @@ alarms.json, rendered here. A new alarm, or a new text, notifies @88plug by a co
 on main (again every 24 h while it stays open), and the `ci-alarm` commit status on main's newest
 commit is red while any alarm is open. `hack/ci_alarm ack <key>` marks one read.
 
-Updated 2026-12-11T15:54:39Z. 8 open.
+Updated 2026-12-11T15:55:35Z. 8 open.
 
 ## `blind-spot:k3s`: k3s is 8d behind upstream with no open PR
 
@@ -124,83 +124,83 @@ Re-dispatched `canary.yml` on main once after this run; a further re-dispatch ha
 
 ## `red:freshness.yml`: scheduled run failure
 
-Opened 2026-11-30T09:02:10Z, updated 2026-12-11T03:54:08Z.
+Opened 2026-11-30T09:02:10Z, updated 2026-12-11T15:55:35Z.
 
 The latest scheduled run of `freshness.yml` failed.
 
-Run: https://github.com/88plug/k3d-gpu/actions/runs/48669464675
-Conclusion: **failure**, created 2026-12-10T23:08:37Z, commit 4d2f2e7209f39de6fcb39e2883860d252f41ae06
-Failed jobs: Bump cuda-test, Bump dlstreamer, Bump images, Bump npu-umd, Bump intel-plugins, Bump llama-cpp, Bump k3s, Bump opt-in-manifests, Bump vllm-cpu, Bump vllm-xpu, Bump digests
+Run: https://github.com/88plug/k3d-gpu/actions/runs/48813213246
+Conclusion: **failure**, created 2026-12-11T15:24:45Z, commit 4d2f2e7209f39de6fcb39e2883860d252f41ae06
+Failed jobs: Bump dlstreamer, Bump cuda-test, Bump images, Bump digests, Bump intel-plugins, Bump npu-umd, Bump k3s, Bump llama-cpp, Bump opt-in-manifests, Bump vllm-cpu, Bump vllm-xpu
 Hint: An upstream tag was re-pushed (the registry serves a new digest for a pinned tag): repin with scripts/images-lock repin, then update and check.
 
 <details><summary>Last 60 lines of the failed log</summary>
 
 ```text
-Bump digests UNKNOWN STEP 2026-12-10T23:14:51.7866656Z     ~~~~~~~~~~~~~~~^^
-Bump digests UNKNOWN STEP 2026-12-10T23:14:51.7866878Z   File "/usr/lib/python3.14/http/client.py", line 1032, in connect
-Bump digests UNKNOWN STEP 2026-12-10T23:14:51.7867310Z     self.sock = self._create_connection(
-Bump digests UNKNOWN STEP 2026-12-10T23:14:51.7867519Z                 ~~~~~~~~~~~~~~~~~~~~~~~^
-Bump digests UNKNOWN STEP 2026-12-10T23:14:51.7867933Z         (self.host,self.port), self.timeout, self.source_address)
-Bump digests UNKNOWN STEP 2026-12-10T23:14:51.7868360Z         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-Bump digests UNKNOWN STEP 2026-12-10T23:14:51.7868816Z   File "/usr/lib/python3.14/socket.py", line 846, in create_connection
-Bump digests UNKNOWN STEP 2026-12-10T23:14:51.7869210Z     for res in getaddrinfo(host, port, 0, SOCK_STREAM):
-Bump digests UNKNOWN STEP 2026-12-10T23:14:51.7869466Z                ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-Bump digests UNKNOWN STEP 2026-12-10T23:14:51.7869732Z   File "/usr/lib/python3.14/socket.py", line 983, in getaddrinfo
-Bump digests UNKNOWN STEP 2026-12-10T23:14:51.7870067Z     for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
-Bump digests UNKNOWN STEP 2026-12-10T23:14:51.7870383Z                ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-Bump digests UNKNOWN STEP 2026-12-10T23:14:51.7870681Z socket.gaierror: [Errno -2] Name or service not known
-Bump digests UNKNOWN STEP 2026-12-10T23:14:51.7870867Z 
-Bump digests UNKNOWN STEP 2026-12-10T23:14:51.7871008Z During handling of the above exception, another exception occurred:
-Bump digests UNKNOWN STEP 2026-12-10T23:14:51.7871220Z 
-Bump digests UNKNOWN STEP 2026-12-10T23:14:51.7871304Z Traceback (most recent call last):
-Bump digests UNKNOWN STEP 2026-12-10T23:14:51.7871614Z   File "/home/runner/work/k3d-gpu/k3d-gpu/hack/bump", line 785, in <module>
-Bump digests UNKNOWN STEP 2026-12-10T23:14:51.7871911Z     sys.exit(main(sys.argv))
-Bump digests UNKNOWN STEP 2026-12-10T23:14:51.7872099Z              ~~~~^^^^^^^^^^
-Bump digests UNKNOWN STEP 2026-12-10T23:14:51.7872347Z   File "/home/runner/work/k3d-gpu/k3d-gpu/hack/bump", line 757, in main
-Bump digests UNKNOWN STEP 2026-12-10T23:14:51.7872722Z     out = bump(root, a.group, a.reason, a.dry_run, resolved, not a.no_tests, a.fixed_in)
-Bump digests UNKNOWN STEP 2026-12-10T23:14:51.7873094Z   File "/home/runner/work/k3d-gpu/k3d-gpu/hack/bump", line 667, in bump
-Bump digests UNKNOWN STEP 2026-12-10T23:14:51.7873369Z     HOOK_FNS[h](root, ctx)
-Bump digests UNKNOWN STEP 2026-12-10T23:14:51.7873549Z     ~~~~~~~~~~~^^^^^^^^^^^
-Bump digests UNKNOWN STEP 2026-12-10T23:14:51.7873807Z   File "/home/runner/work/k3d-gpu/k3d-gpu/hack/bump", line 312, in hook_repin
-Bump digests UNKNOWN STEP 2026-12-10T23:14:51.7874133Z     changes = il.repin(root, files, digest_of=oci.digest)
-Bump digests UNKNOWN STEP 2026-12-10T23:14:51.7874468Z   File "/home/runner/work/k3d-gpu/k3d-gpu/scripts/images-lock", line 529, in repin
-Bump digests UNKNOWN STEP 2026-12-10T23:14:51.7874941Z     d = resolved(m.group("ref"))
-Bump digests UNKNOWN STEP 2026-12-10T23:14:51.7875241Z   File "/home/runner/work/k3d-gpu/k3d-gpu/scripts/images-lock", line 517, in resolved
-Bump digests UNKNOWN STEP 2026-12-10T23:14:51.7875574Z     digests[(name, tag)] = digest_of(name, tag)
-Bump digests UNKNOWN STEP 2026-12-10T23:14:51.7875798Z                            ~~~~~~~~~^^^^^^^^^^^
-Bump digests UNKNOWN STEP 2026-12-10T23:14:51.7876097Z   File "/home/runner/work/k3d-gpu/k3d-gpu/hack/pinlib/oci.py", line 103, in digest
-Bump digests UNKNOWN STEP 2026-12-10T23:14:51.7876423Z     return images_lock().registry_digest(name, tag)
-Bump digests UNKNOWN STEP 2026-12-10T23:14:51.7876663Z            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
-Bump digests UNKNOWN STEP 2026-12-10T23:14:51.7876981Z   File "/home/runner/work/k3d-gpu/k3d-gpu/scripts/images-lock", line 597, in registry_digest
-Bump digests UNKNOWN STEP 2026-12-10T23:14:51.7877307Z     with http(req) as r:
-Bump digests UNKNOWN STEP 2026-12-10T23:14:51.7877478Z          ~~~~^^^^^
-Bump digests UNKNOWN STEP 2026-12-10T23:14:51.7877727Z   File "/home/runner/work/k3d-gpu/k3d-gpu/scripts/images-lock", line 577, in http
-Bump digests UNKNOWN STEP 2026-12-10T23:14:51.7878051Z     return urllib.request.urlopen(req, timeout=60)
-Bump digests UNKNOWN STEP 2026-12-10T23:14:51.7878278Z            ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
-Bump digests UNKNOWN STEP 2026-12-10T23:14:51.7878545Z   File "/usr/lib/python3.14/urllib/request.py", line 187, in urlopen
-Bump digests UNKNOWN STEP 2026-12-10T23:14:51.7878823Z     return opener.open(url, data, timeout)
-Bump digests UNKNOWN STEP 2026-12-10T23:14:51.7879037Z            ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
-Bump digests UNKNOWN STEP 2026-12-10T23:14:51.7879296Z   File "/usr/lib/python3.14/urllib/request.py", line 487, in open
-Bump digests UNKNOWN STEP 2026-12-10T23:14:51.7879817Z     response = self._open(req, data)
-Bump digests UNKNOWN STEP 2026-12-10T23:14:51.7880070Z   File "/usr/lib/python3.14/urllib/request.py", line 504, in _open
-Bump digests UNKNOWN STEP 2026-12-10T23:14:51.7880385Z     result = self._call_chain(self.handle_open, protocol, protocol +
-Bump digests UNKNOWN STEP 2026-12-10T23:14:51.7880649Z                               '_open', req)
-Bump digests UNKNOWN STEP 2026-12-10T23:14:51.7880921Z   File "/usr/lib/python3.14/urllib/request.py", line 464, in _call_chain
-Bump digests UNKNOWN STEP 2026-12-10T23:14:51.7881198Z     result = func(*args)
-Bump digests UNKNOWN STEP 2026-12-10T23:14:51.7881540Z   File "/usr/lib/python3.14/urllib/request.py", line 1369, in https_open
-Bump digests UNKNOWN STEP 2026-12-10T23:14:51.7881863Z     return self.do_open(http.client.HTTPSConnection, req,
-Bump digests UNKNOWN STEP 2026-12-10T23:14:51.7882130Z            ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-Bump digests UNKNOWN STEP 2026-12-10T23:14:51.7882359Z                         context=self._context)
-Bump digests UNKNOWN STEP 2026-12-10T23:14:51.7882573Z                         ^^^^^^^^^^^^^^^^^^^^^^
-Bump digests UNKNOWN STEP 2026-12-10T23:14:51.7882834Z   File "/usr/lib/python3.14/urllib/request.py", line 1324, in do_open
-Bump digests UNKNOWN STEP 2026-12-10T23:14:51.7883110Z     raise URLError(err)
-Bump digests UNKNOWN STEP 2026-12-10T23:14:51.7883383Z urllib.error.URLError: <urlopen error [Errno -2] Name or service not known>
-Bump digests UNKNOWN STEP 2026-12-10T23:14:51.8049945Z ##[error]Process completed with exit code 1.
+Bump vllm-cpu Bump 2026-12-11T15:45:23.4683181Z   REASON: 
+Bump vllm-cpu Bump 2026-12-11T15:45:23.4683396Z   PROMETHEUS_VERSION: 3.16.0
+Bump vllm-cpu Bump 2026-12-11T15:45:23.4683812Z   PROMETHEUS_SHA256: 68727009472a2c02e1ff7f062fd5b3e637285bffc8fc2d340c76fb449d6e0f34
+Bump vllm-cpu Bump 2026-12-11T15:45:23.4684270Z   KUBECONFORM_VERSION: v0.8.0
+Bump vllm-cpu Bump 2026-12-11T15:45:23.4684679Z   KUBECONFORM_SHA256: 9bc2bffbf71f261128533edaf912153948b7ff238f9a531ae6d34466ec287883
+Bump vllm-cpu Bump 2026-12-11T15:45:23.4685408Z   KUBECONFORM_IMAGE: ghcr.io/yannh/kubeconform:v0.8.0@sha256:faffaf43f95aa6425306e1ab8d6fcad72acb9049158f38e574c085ea1ec0f64e
+Bump vllm-cpu Bump 2026-12-11T15:45:23.4685975Z   CHROME_VERSION: 157.0.8103.78
+Bump vllm-cpu Bump 2026-12-11T15:45:23.4686436Z   JSONSCHEMA_VERSION: 4.26.0
+Bump vllm-cpu Bump 2026-12-11T15:45:23.4686707Z   HELM4_VERSION: v4.3.1
+Bump vllm-cpu Bump 2026-12-11T15:45:23.4686936Z   SHELLCHECK_VERSION: v0.11.0
+Bump vllm-cpu Bump 2026-12-11T15:45:23.4687182Z   PACKAGING_VERSION: 26.3
+Bump vllm-cpu Bump 2026-12-11T15:45:23.4687416Z   PYYAML_VERSION: 6.0.3
+Bump vllm-cpu Bump 2026-12-11T15:45:23.4690114Z   GH_TOKEN: ***
+Bump vllm-cpu Bump 2026-12-11T15:45:23.4690435Z   VLLM_RECIPES_PYTHON: /home/runner/work/_temp/venv/bin/python
+Bump vllm-cpu Bump 2026-12-11T15:45:23.4690787Z ##[endgroup]
+Bump vllm-cpu Bump 2026-12-11T15:45:59.6994210Z hack/bump: scripts/images-lock update --only: .io/agent-sandbox/python-runtime-sandbox:v0.5.0 sha256:bbacb1409a2ec436ee8cecdfb50f626fe66eae35adbf2886df255cbf5a2b10df
+Bump vllm-cpu Bump 2026-12-11T15:45:59.6995421Z registry.k8s.io/agent-sandbox/python-runtime-sandbox:v1.0.12 sha256:a28cf5b846f35f3391977fe6886009d1089875c1cca1ff802be3c3ff87264c47
+Bump vllm-cpu Bump 2026-12-11T15:45:59.6996595Z registry.k8s.io/nfd/node-feature-discovery:v0.20.1 sha256:6fc5c9af9176e1acb5ce57a4a1d0c0d3eb25cd34f5bdd0efefebf0efe45a8379
+Bump vllm-cpu Bump 2026-12-11T15:45:59.6997621Z us-central1-docker.pkg.dev/k8s-staging-images/agent-sandbox/sandbox-router:latest-main sha256:9cebf7d97f98c0ce008aec8524f23637e60b61485db18ad426897eefac156968
+Bump vllm-cpu Bump 2026-12-11T15:45:59.6998455Z images-lock: <urlopen error [Errno -2] Name or service not known>
+Bump vllm-cpu Bump 2026-12-11T15:45:59.7169509Z ##[error]Process completed with exit code 1.
+Bump vllm-xpu Bump ﻿2026-12-11T15:46:18.2259356Z ##[group]Run out="$RUNNER_TEMP/out"
+Bump vllm-xpu Bump 2026-12-11T15:46:18.2259717Z ^[[36;1mout="$RUNNER_TEMP/out"^[[0m
+Bump vllm-xpu Bump 2026-12-11T15:46:18.2260118Z ^[[36;1mmkdir -p "$out"^[[0m
+Bump vllm-xpu Bump 2026-12-11T15:46:18.2260572Z ^[[36;1mcase "$REASON" in ''|known-issue:*) ;; *) echo "::error::reason must be empty or known-issue:<id>"; exit 2;; esac^[[0m
+Bump vllm-xpu Bump 2026-12-11T15:46:18.2261136Z ^[[36;1m"$RUNNER_TEMP/venv/bin/python" hack/bump "$GROUP" ${REASON:+--reason "$REASON"} \^[[0m
+Bump vllm-xpu Bump 2026-12-11T15:46:18.2261660Z ^[[36;1m  --summary "$out/summary.json" --body "$out/body.md"^[[0m
+Bump vllm-xpu Bump 2026-12-11T15:46:18.2261966Z ^[[36;1mgit add -A^[[0m
+Bump vllm-xpu Bump 2026-12-11T15:46:18.2262264Z ^[[36;1mgit diff --cached --binary > "$out/bump.patch"^[[0m
+Bump vllm-xpu Bump 2026-12-11T15:46:18.2262612Z ^[[36;1mki=$(jq -r '.followup // empty' "$out/summary.json")^[[0m
+Bump vllm-xpu Bump 2026-12-11T15:46:18.2263154Z ^[[36;1mif [ -n "$ki" ]; then^[[0m
+Bump vllm-xpu Bump 2026-12-11T15:46:18.2263511Z ^[[36;1m  git -c user.name=freshness -c user.email=freshness@localhost commit -qm bump^[[0m
+Bump vllm-xpu Bump 2026-12-11T15:46:18.2264048Z ^[[36;1m  "$RUNNER_TEMP/venv/bin/python" hack/bump --remove-workaround "$ki" --body "$out/followup.md"^[[0m
+Bump vllm-xpu Bump 2026-12-11T15:46:18.2264528Z ^[[36;1m  git add -A^[[0m
+Bump vllm-xpu Bump 2026-12-11T15:46:18.2264830Z ^[[36;1m  git diff --cached --binary > "$out/followup.patch"^[[0m
+Bump vllm-xpu Bump 2026-12-11T15:46:18.2265135Z ^[[36;1mfi^[[0m
+Bump vllm-xpu Bump 2026-12-11T15:46:18.2286209Z shell: /usr/bin/bash -e {0}
+Bump vllm-xpu Bump 2026-12-11T15:46:18.2286541Z env:
+Bump vllm-xpu Bump 2026-12-11T15:46:18.2286787Z   GROUP: vllm-xpu
+Bump vllm-xpu Bump 2026-12-11T15:46:18.2287032Z   REASON: 
+Bump vllm-xpu Bump 2026-12-11T15:46:18.2287286Z   PROMETHEUS_VERSION: 3.16.0
+Bump vllm-xpu Bump 2026-12-11T15:46:18.2287947Z   PROMETHEUS_SHA256: 68727009472a2c02e1ff7f062fd5b3e637285bffc8fc2d340c76fb449d6e0f34
+Bump vllm-xpu Bump 2026-12-11T15:46:18.2288356Z   KUBECONFORM_VERSION: v0.8.0
+Bump vllm-xpu Bump 2026-12-11T15:46:18.2288755Z   KUBECONFORM_SHA256: 9bc2bffbf71f261128533edaf912153948b7ff238f9a531ae6d34466ec287883
+Bump vllm-xpu Bump 2026-12-11T15:46:18.2289355Z   KUBECONFORM_IMAGE: ghcr.io/yannh/kubeconform:v0.8.0@sha256:faffaf43f95aa6425306e1ab8d6fcad72acb9049158f38e574c085ea1ec0f64e
+Bump vllm-xpu Bump 2026-12-11T15:46:18.2289838Z   CHROME_VERSION: 157.0.8103.78
+Bump vllm-xpu Bump 2026-12-11T15:46:18.2290133Z   JSONSCHEMA_VERSION: 4.26.0
+Bump vllm-xpu Bump 2026-12-11T15:46:18.2290413Z   HELM4_VERSION: v4.3.1
+Bump vllm-xpu Bump 2026-12-11T15:46:18.2290650Z   SHELLCHECK_VERSION: v0.11.0
+Bump vllm-xpu Bump 2026-12-11T15:46:18.2290931Z   PACKAGING_VERSION: 26.3
+Bump vllm-xpu Bump 2026-12-11T15:46:18.2291177Z   PYYAML_VERSION: 6.0.3
+Bump vllm-xpu Bump 2026-12-11T15:46:18.2293658Z   GH_TOKEN: ***
+Bump vllm-xpu Bump 2026-12-11T15:46:18.2293959Z   VLLM_RECIPES_PYTHON: /home/runner/work/_temp/venv/bin/python
+Bump vllm-xpu Bump 2026-12-11T15:46:18.2294262Z ##[endgroup]
+Bump vllm-xpu Bump 2026-12-11T15:46:56.3091972Z hack/bump: scripts/images-lock update --only: .io/agent-sandbox/python-runtime-sandbox:v0.5.0 sha256:bbacb1409a2ec436ee8cecdfb50f626fe66eae35adbf2886df255cbf5a2b10df
+Bump vllm-xpu Bump 2026-12-11T15:46:56.3093578Z registry.k8s.io/agent-sandbox/python-runtime-sandbox:v1.0.12 sha256:a28cf5b846f35f3391977fe6886009d1089875c1cca1ff802be3c3ff87264c47
+Bump vllm-xpu Bump 2026-12-11T15:46:56.3094650Z registry.k8s.io/nfd/node-feature-discovery:v0.20.1 sha256:6fc5c9af9176e1acb5ce57a4a1d0c0d3eb25cd34f5bdd0efefebf0efe45a8379
+Bump vllm-xpu Bump 2026-12-11T15:46:56.3096361Z us-central1-docker.pkg.dev/k8s-staging-images/agent-sandbox/sandbox-router:latest-main sha256:9cebf7d97f98c0ce008aec8524f23637e60b61485db18ad426897eefac156968
+Bump vllm-xpu Bump 2026-12-11T15:46:56.3098036Z images-lock: <urlopen error [Errno -2] Name or service not known>
+Bump vllm-xpu Bump 2026-12-11T15:46:56.3269486Z ##[error]Process completed with exit code 1.
 ```
 </details>
 
 Re-dispatched `freshness.yml` on main once after this run; a further re-dispatch happens only after a new failed scheduled run.
-<!-- watchdog:dispatched=48669464675 -->
+<!-- watchdog:dispatched=48813213246 -->
 
 ## `stale:canary.yml`: no successful scheduled run within 30 h
 
