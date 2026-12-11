@@ -5,7 +5,7 @@ alarms.json, rendered here. A new alarm, or a new text, notifies @88plug by a co
 on main (again every 24 h while it stays open), and the `ci-alarm` commit status on main's newest
 commit is red while any alarm is open. `hack/ci_alarm ack <key>` marks one read.
 
-Updated 2026-12-11T03:53:38Z. 9 open.
+Updated 2026-12-11T03:54:08Z. 9 open.
 
 ## `blind-spot:k3s`: k3s is 8d behind upstream with no open PR
 
@@ -122,7 +122,7 @@ Re-dispatched `canary.yml` on main once after this run; a further re-dispatch ha
 
 ## `red:freshness.yml`: scheduled run failure
 
-Opened 2026-11-30T09:02:10Z, updated 2026-12-10T23:37:21Z.
+Opened 2026-11-30T09:02:10Z, updated 2026-12-11T03:54:08Z.
 
 The latest scheduled run of `freshness.yml` failed.
 
@@ -134,66 +134,66 @@ Hint: An upstream tag was re-pushed (the registry serves a new digest for a pinn
 <details><summary>Last 60 lines of the failed log</summary>
 
 ```text
-Bump digests Bump 2026-12-10T23:14:51.7866654Z     ~~~~~~~~~~~~~~~^^
-Bump digests Bump 2026-12-10T23:14:51.7866877Z   File "/usr/lib/python3.14/http/client.py", line 1032, in connect
-Bump digests Bump 2026-12-10T23:14:51.7867308Z     self.sock = self._create_connection(
-Bump digests Bump 2026-12-10T23:14:51.7867518Z                 ~~~~~~~~~~~~~~~~~~~~~~~^
-Bump digests Bump 2026-12-10T23:14:51.7867931Z         (self.host,self.port), self.timeout, self.source_address)
-Bump digests Bump 2026-12-10T23:14:51.7868357Z         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-Bump digests Bump 2026-12-10T23:14:51.7868813Z   File "/usr/lib/python3.14/socket.py", line 846, in create_connection
-Bump digests Bump 2026-12-10T23:14:51.7869199Z     for res in getaddrinfo(host, port, 0, SOCK_STREAM):
-Bump digests Bump 2026-12-10T23:14:51.7869458Z                ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-Bump digests Bump 2026-12-10T23:14:51.7869730Z   File "/usr/lib/python3.14/socket.py", line 983, in getaddrinfo
-Bump digests Bump 2026-12-10T23:14:51.7870065Z     for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
-Bump digests Bump 2026-12-10T23:14:51.7870382Z                ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-Bump digests Bump 2026-12-10T23:14:51.7870679Z socket.gaierror: [Errno -2] Name or service not known
-Bump digests Bump 2026-12-10T23:14:51.7870863Z 
-Bump digests Bump 2026-12-10T23:14:51.7871007Z During handling of the above exception, another exception occurred:
-Bump digests Bump 2026-12-10T23:14:51.7871218Z 
-Bump digests Bump 2026-12-10T23:14:51.7871301Z Traceback (most recent call last):
-Bump digests Bump 2026-12-10T23:14:51.7871612Z   File "/home/runner/work/k3d-gpu/k3d-gpu/hack/bump", line 785, in <module>
-Bump digests Bump 2026-12-10T23:14:51.7871909Z     sys.exit(main(sys.argv))
-Bump digests Bump 2026-12-10T23:14:51.7872097Z              ~~~~^^^^^^^^^^
-Bump digests Bump 2026-12-10T23:14:51.7872346Z   File "/home/runner/work/k3d-gpu/k3d-gpu/hack/bump", line 757, in main
-Bump digests Bump 2026-12-10T23:14:51.7872713Z     out = bump(root, a.group, a.reason, a.dry_run, resolved, not a.no_tests, a.fixed_in)
-Bump digests Bump 2026-12-10T23:14:51.7873093Z   File "/home/runner/work/k3d-gpu/k3d-gpu/hack/bump", line 667, in bump
-Bump digests Bump 2026-12-10T23:14:51.7873368Z     HOOK_FNS[h](root, ctx)
-Bump digests Bump 2026-12-10T23:14:51.7873548Z     ~~~~~~~~~~~^^^^^^^^^^^
-Bump digests Bump 2026-12-10T23:14:51.7873797Z   File "/home/runner/work/k3d-gpu/k3d-gpu/hack/bump", line 312, in hook_repin
-Bump digests Bump 2026-12-10T23:14:51.7874131Z     changes = il.repin(root, files, digest_of=oci.digest)
-Bump digests Bump 2026-12-10T23:14:51.7874466Z   File "/home/runner/work/k3d-gpu/k3d-gpu/scripts/images-lock", line 529, in repin
-Bump digests Bump 2026-12-10T23:14:51.7874938Z     d = resolved(m.group("ref"))
-Bump digests Bump 2026-12-10T23:14:51.7875239Z   File "/home/runner/work/k3d-gpu/k3d-gpu/scripts/images-lock", line 517, in resolved
-Bump digests Bump 2026-12-10T23:14:51.7875572Z     digests[(name, tag)] = digest_of(name, tag)
-Bump digests Bump 2026-12-10T23:14:51.7875797Z                            ~~~~~~~~~^^^^^^^^^^^
-Bump digests Bump 2026-12-10T23:14:51.7876086Z   File "/home/runner/work/k3d-gpu/k3d-gpu/hack/pinlib/oci.py", line 103, in digest
-Bump digests Bump 2026-12-10T23:14:51.7876421Z     return images_lock().registry_digest(name, tag)
-Bump digests Bump 2026-12-10T23:14:51.7876662Z            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
-Bump digests Bump 2026-12-10T23:14:51.7876979Z   File "/home/runner/work/k3d-gpu/k3d-gpu/scripts/images-lock", line 597, in registry_digest
-Bump digests Bump 2026-12-10T23:14:51.7877305Z     with http(req) as r:
-Bump digests Bump 2026-12-10T23:14:51.7877476Z          ~~~~^^^^^
-Bump digests Bump 2026-12-10T23:14:51.7877724Z   File "/home/runner/work/k3d-gpu/k3d-gpu/scripts/images-lock", line 577, in http
-Bump digests Bump 2026-12-10T23:14:51.7878050Z     return urllib.request.urlopen(req, timeout=60)
-Bump digests Bump 2026-12-10T23:14:51.7878277Z            ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
-Bump digests Bump 2026-12-10T23:14:51.7878543Z   File "/usr/lib/python3.14/urllib/request.py", line 187, in urlopen
-Bump digests Bump 2026-12-10T23:14:51.7878822Z     return opener.open(url, data, timeout)
-Bump digests Bump 2026-12-10T23:14:51.7879034Z            ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
-Bump digests Bump 2026-12-10T23:14:51.7879293Z   File "/usr/lib/python3.14/urllib/request.py", line 487, in open
-Bump digests Bump 2026-12-10T23:14:51.7879674Z     response = self._open(req, data)
-Bump digests Bump 2026-12-10T23:14:51.7880069Z   File "/usr/lib/python3.14/urllib/request.py", line 504, in _open
-Bump digests Bump 2026-12-10T23:14:51.7880384Z     result = self._call_chain(self.handle_open, protocol, protocol +
-Bump digests Bump 2026-12-10T23:14:51.7880648Z                               '_open', req)
-Bump digests Bump 2026-12-10T23:14:51.7880919Z   File "/usr/lib/python3.14/urllib/request.py", line 464, in _call_chain
-Bump digests Bump 2026-12-10T23:14:51.7881196Z     result = func(*args)
-Bump digests Bump 2026-12-10T23:14:51.7881538Z   File "/usr/lib/python3.14/urllib/request.py", line 1369, in https_open
-Bump digests Bump 2026-12-10T23:14:51.7881861Z     return self.do_open(http.client.HTTPSConnection, req,
-Bump digests Bump 2026-12-10T23:14:51.7882128Z            ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-Bump digests Bump 2026-12-10T23:14:51.7882357Z                         context=self._context)
-Bump digests Bump 2026-12-10T23:14:51.7882572Z                         ^^^^^^^^^^^^^^^^^^^^^^
-Bump digests Bump 2026-12-10T23:14:51.7882832Z   File "/usr/lib/python3.14/urllib/request.py", line 1324, in do_open
-Bump digests Bump 2026-12-10T23:14:51.7883103Z     raise URLError(err)
-Bump digests Bump 2026-12-10T23:14:51.7883381Z urllib.error.URLError: <urlopen error [Errno -2] Name or service not known>
-Bump digests Bump 2026-12-10T23:14:51.8049921Z ##[error]Process completed with exit code 1.
+Bump digests UNKNOWN STEP 2026-12-10T23:14:51.7866656Z     ~~~~~~~~~~~~~~~^^
+Bump digests UNKNOWN STEP 2026-12-10T23:14:51.7866878Z   File "/usr/lib/python3.14/http/client.py", line 1032, in connect
+Bump digests UNKNOWN STEP 2026-12-10T23:14:51.7867310Z     self.sock = self._create_connection(
+Bump digests UNKNOWN STEP 2026-12-10T23:14:51.7867519Z                 ~~~~~~~~~~~~~~~~~~~~~~~^
+Bump digests UNKNOWN STEP 2026-12-10T23:14:51.7867933Z         (self.host,self.port), self.timeout, self.source_address)
+Bump digests UNKNOWN STEP 2026-12-10T23:14:51.7868360Z         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Bump digests UNKNOWN STEP 2026-12-10T23:14:51.7868816Z   File "/usr/lib/python3.14/socket.py", line 846, in create_connection
+Bump digests UNKNOWN STEP 2026-12-10T23:14:51.7869210Z     for res in getaddrinfo(host, port, 0, SOCK_STREAM):
+Bump digests UNKNOWN STEP 2026-12-10T23:14:51.7869466Z                ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Bump digests UNKNOWN STEP 2026-12-10T23:14:51.7869732Z   File "/usr/lib/python3.14/socket.py", line 983, in getaddrinfo
+Bump digests UNKNOWN STEP 2026-12-10T23:14:51.7870067Z     for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+Bump digests UNKNOWN STEP 2026-12-10T23:14:51.7870383Z                ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Bump digests UNKNOWN STEP 2026-12-10T23:14:51.7870681Z socket.gaierror: [Errno -2] Name or service not known
+Bump digests UNKNOWN STEP 2026-12-10T23:14:51.7870867Z 
+Bump digests UNKNOWN STEP 2026-12-10T23:14:51.7871008Z During handling of the above exception, another exception occurred:
+Bump digests UNKNOWN STEP 2026-12-10T23:14:51.7871220Z 
+Bump digests UNKNOWN STEP 2026-12-10T23:14:51.7871304Z Traceback (most recent call last):
+Bump digests UNKNOWN STEP 2026-12-10T23:14:51.7871614Z   File "/home/runner/work/k3d-gpu/k3d-gpu/hack/bump", line 785, in <module>
+Bump digests UNKNOWN STEP 2026-12-10T23:14:51.7871911Z     sys.exit(main(sys.argv))
+Bump digests UNKNOWN STEP 2026-12-10T23:14:51.7872099Z              ~~~~^^^^^^^^^^
+Bump digests UNKNOWN STEP 2026-12-10T23:14:51.7872347Z   File "/home/runner/work/k3d-gpu/k3d-gpu/hack/bump", line 757, in main
+Bump digests UNKNOWN STEP 2026-12-10T23:14:51.7872722Z     out = bump(root, a.group, a.reason, a.dry_run, resolved, not a.no_tests, a.fixed_in)
+Bump digests UNKNOWN STEP 2026-12-10T23:14:51.7873094Z   File "/home/runner/work/k3d-gpu/k3d-gpu/hack/bump", line 667, in bump
+Bump digests UNKNOWN STEP 2026-12-10T23:14:51.7873369Z     HOOK_FNS[h](root, ctx)
+Bump digests UNKNOWN STEP 2026-12-10T23:14:51.7873549Z     ~~~~~~~~~~~^^^^^^^^^^^
+Bump digests UNKNOWN STEP 2026-12-10T23:14:51.7873807Z   File "/home/runner/work/k3d-gpu/k3d-gpu/hack/bump", line 312, in hook_repin
+Bump digests UNKNOWN STEP 2026-12-10T23:14:51.7874133Z     changes = il.repin(root, files, digest_of=oci.digest)
+Bump digests UNKNOWN STEP 2026-12-10T23:14:51.7874468Z   File "/home/runner/work/k3d-gpu/k3d-gpu/scripts/images-lock", line 529, in repin
+Bump digests UNKNOWN STEP 2026-12-10T23:14:51.7874941Z     d = resolved(m.group("ref"))
+Bump digests UNKNOWN STEP 2026-12-10T23:14:51.7875241Z   File "/home/runner/work/k3d-gpu/k3d-gpu/scripts/images-lock", line 517, in resolved
+Bump digests UNKNOWN STEP 2026-12-10T23:14:51.7875574Z     digests[(name, tag)] = digest_of(name, tag)
+Bump digests UNKNOWN STEP 2026-12-10T23:14:51.7875798Z                            ~~~~~~~~~^^^^^^^^^^^
+Bump digests UNKNOWN STEP 2026-12-10T23:14:51.7876097Z   File "/home/runner/work/k3d-gpu/k3d-gpu/hack/pinlib/oci.py", line 103, in digest
+Bump digests UNKNOWN STEP 2026-12-10T23:14:51.7876423Z     return images_lock().registry_digest(name, tag)
+Bump digests UNKNOWN STEP 2026-12-10T23:14:51.7876663Z            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+Bump digests UNKNOWN STEP 2026-12-10T23:14:51.7876981Z   File "/home/runner/work/k3d-gpu/k3d-gpu/scripts/images-lock", line 597, in registry_digest
+Bump digests UNKNOWN STEP 2026-12-10T23:14:51.7877307Z     with http(req) as r:
+Bump digests UNKNOWN STEP 2026-12-10T23:14:51.7877478Z          ~~~~^^^^^
+Bump digests UNKNOWN STEP 2026-12-10T23:14:51.7877727Z   File "/home/runner/work/k3d-gpu/k3d-gpu/scripts/images-lock", line 577, in http
+Bump digests UNKNOWN STEP 2026-12-10T23:14:51.7878051Z     return urllib.request.urlopen(req, timeout=60)
+Bump digests UNKNOWN STEP 2026-12-10T23:14:51.7878278Z            ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+Bump digests UNKNOWN STEP 2026-12-10T23:14:51.7878545Z   File "/usr/lib/python3.14/urllib/request.py", line 187, in urlopen
+Bump digests UNKNOWN STEP 2026-12-10T23:14:51.7878823Z     return opener.open(url, data, timeout)
+Bump digests UNKNOWN STEP 2026-12-10T23:14:51.7879037Z            ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+Bump digests UNKNOWN STEP 2026-12-10T23:14:51.7879296Z   File "/usr/lib/python3.14/urllib/request.py", line 487, in open
+Bump digests UNKNOWN STEP 2026-12-10T23:14:51.7879817Z     response = self._open(req, data)
+Bump digests UNKNOWN STEP 2026-12-10T23:14:51.7880070Z   File "/usr/lib/python3.14/urllib/request.py", line 504, in _open
+Bump digests UNKNOWN STEP 2026-12-10T23:14:51.7880385Z     result = self._call_chain(self.handle_open, protocol, protocol +
+Bump digests UNKNOWN STEP 2026-12-10T23:14:51.7880649Z                               '_open', req)
+Bump digests UNKNOWN STEP 2026-12-10T23:14:51.7880921Z   File "/usr/lib/python3.14/urllib/request.py", line 464, in _call_chain
+Bump digests UNKNOWN STEP 2026-12-10T23:14:51.7881198Z     result = func(*args)
+Bump digests UNKNOWN STEP 2026-12-10T23:14:51.7881540Z   File "/usr/lib/python3.14/urllib/request.py", line 1369, in https_open
+Bump digests UNKNOWN STEP 2026-12-10T23:14:51.7881863Z     return self.do_open(http.client.HTTPSConnection, req,
+Bump digests UNKNOWN STEP 2026-12-10T23:14:51.7882130Z            ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Bump digests UNKNOWN STEP 2026-12-10T23:14:51.7882359Z                         context=self._context)
+Bump digests UNKNOWN STEP 2026-12-10T23:14:51.7882573Z                         ^^^^^^^^^^^^^^^^^^^^^^
+Bump digests UNKNOWN STEP 2026-12-10T23:14:51.7882834Z   File "/usr/lib/python3.14/urllib/request.py", line 1324, in do_open
+Bump digests UNKNOWN STEP 2026-12-10T23:14:51.7883110Z     raise URLError(err)
+Bump digests UNKNOWN STEP 2026-12-10T23:14:51.7883383Z urllib.error.URLError: <urlopen error [Errno -2] Name or service not known>
+Bump digests UNKNOWN STEP 2026-12-10T23:14:51.8049945Z ##[error]Process completed with exit code 1.
 ```
 </details>
 
