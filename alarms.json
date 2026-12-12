@@ -56,11 +56,11 @@
     "acked": false
   },
   "blind-spot:llama-cpp": {
-    "title": "llama-cpp is 7d behind upstream with no open PR",
-    "body": "Pin `llama-cpp` (group llama-cpp) is at v0.9.0; upstream v1.1.1 was published 2026-12-04T08:21:49Z (7d ago, limit 7 days). No autobump/llama-cpp PR is open: the bumper is not moving it. Check the Freshness run's bump job for this group.",
+    "title": "llama-cpp is 8d behind upstream with no open PR",
+    "body": "Pin `llama-cpp` (group llama-cpp) is at v0.9.0; upstream v1.1.1 was published 2026-12-04T08:21:49Z (8d ago, limit 7 days). No autobump/llama-cpp PR is open: the bumper is not moving it. Check the Freshness run's bump job for this group.",
     "opened_at": "2026-12-11T15:54:39Z",
-    "updated_at": "2026-12-11T15:54:39Z",
-    "notified_at": "2026-12-11T15:54:39Z",
+    "updated_at": "2026-12-12T10:14:30Z",
+    "notified_at": "2026-12-12T10:14:30Z",
     "acked": false
   }
 }
