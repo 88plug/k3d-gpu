@@ -65,12 +65,12 @@
       "tag": "2026.2.0-ubuntu24"
     },
     {
-      "digest": "sha256:386e6bec28b3f25a0e4e1c0fb726f026e8ed199bd74e4aa0fb226631359f7daf",
+      "digest": "sha256:ad95565fdea9c426a3e0ecfbd839ad2b9aba7cb99ece3eb8ba1452722068a4c9",
       "name": "docker.io/intel/gaudi-device-plugin",
       "sources": [
         "share/gaudi-device-plugin.yml"
       ],
-      "tag": "1.24.2-481"
+      "tag": "1.24.3-270"
     },
     {
       "digest": "sha256:e7673d0b4fa60d846b7be037953c81bb0c9805ab75a6f790cb68c486b99d3c93",
