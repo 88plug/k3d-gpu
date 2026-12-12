@@ -1,6 +1,6 @@
 # Freshness dashboard
 
-Updated 2026-12-12 10:14 UTC by the Freshness workflow (`hack/pins report`). Every pin of class ours or eat-stock in `pins/registry.toml` against its upstream's newest stable release.
+Updated 2026-12-12 10:41 UTC by the Freshness workflow (`hack/pins report`). Every pin of class ours or eat-stock in `pins/registry.toml` against its upstream's newest stable release.
 
 ## Open alarms
 
@@ -12,6 +12,7 @@ red:canary.yml
 red:freshness.yml
 stale:canary.yml
 stale:freshness.yml
+stale:watchdog.yml
 
 ## Pins behind (51)
 
@@ -27,10 +28,10 @@ stale:freshness.yml
 | examples | `examples-crewai` | `1.15.40` | `1.15.52` | patch | 2026-12-11 | 15h |
 | examples | `examples-langchain-core` | `1.8.0` | `1.9.4` | minor | 2026-12-10 | 1d |
 | examples | `examples-langchain-openai` | `1.7.4` | `1.8.9` | minor | 2026-12-12 | 9h |
-| examples | `examples-langgraph` | `1.2.20` | `1.3.3` | minor | 2026-12-12 | 9h |
+| examples | `examples-langgraph` | `1.2.20` | `1.3.3` | minor | 2026-12-12 | 10h |
 | examples | `examples-llama-index-core` | `0.14.25` | `0.14.26` | patch | 2026-11-13 | 28d |
 | examples | `examples-llama-index-llms-openai-like` | `0.8.1` | `0.9.0` | minor | 2026-11-14 | 28d |
-| examples | `examples-openai` | `3.49.0` | `3.68.0` | minor | 2026-12-12 | 5h |
+| examples | `examples-openai` | `3.49.0` | `3.68.0` | minor | 2026-12-12 | 6h |
 | examples | `examples-openai-agents` | `0.24.0` | `0.27.0` | minor | 2026-12-09 | 2d |
 | examples | `image:examples:ghcr.io/berriai/litellm:v1.109.1` | `v1.109.1` | `v1.113.3` | minor | ? | ? |
 | examples | `image:examples:pgvector/pgvector:0.8.7-pg18-trixie` | `0.8.7-pg18-trixie` | `1.0.0-pg18-trixie` | major | 2026-12-08 | 4d |
@@ -38,7 +39,7 @@ stale:freshness.yml
 | flake | `nixpkgs` | `ac588ef1c914865dad517b337ea0eb9694a4021c` | `1a679097240bd2402722c2ee3340320ee9b770c5` | revision | 2026-12-09 | 3d |
 | gaudi-plugin | `gaudi-device-plugin` | `1.24.2-481` | `1.24.3-270` | patch | 2026-12-04 | 7d |
 | gguf-convert-pip | `gguf-huggingface-hub` | `2.4.0` | `2.7.0` | minor | 2026-12-10 | 1d |
-| gguf-convert-pip | `gguf-transformers` | `5.23.0` | `5.27.1` | minor | 2026-12-11 | 18h |
+| gguf-convert-pip | `gguf-transformers` | `5.23.0` | `5.27.1` | minor | 2026-12-11 | 19h |
 | host-intel | `compute-runtime` | `26.40.40196.8` | `26.44.40734.8` | minor | 2026-11-26 | 15d |
 | host-intel | `level-zero` | `1.35.0` | `1.36.0` | minor | 2026-11-13 | 28d |
 | host-intel | `linux-tools` | `7.3.4` | `7.3.8` | patch | ? | ? |
