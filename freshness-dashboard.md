@@ -1,11 +1,13 @@
 # Freshness dashboard
 
-Updated 2026-12-13 05:08 UTC by the Freshness workflow (`hack/pins report`). Every pin of class ours or eat-stock in `pins/registry.toml` against its upstream's newest stable release.
+Updated 2026-12-13 05:36 UTC by the Freshness workflow (`hack/pins report`). Every pin of class ours or eat-stock in `pins/registry.toml` against its upstream's newest stable release.
 
 ## Open alarms
 
+blind-spot:cuda-test-image
 blind-spot:k3s
 blind-spot:llama-cpp
+blind-spot:ovms
 bot-pr-stuck
 ci-missing
 red:canary.yml
@@ -13,7 +15,6 @@ red:freshness.yml
 stale:bot-sweep.yml
 stale:canary.yml
 stale:freshness.yml
-stale:watchdog.yml
 
 ## Pins behind (51)
 
@@ -45,7 +46,7 @@ stale:watchdog.yml
 | host-intel | `level-zero` | `1.35.0` | `1.36.0` | minor | 2026-11-13 | 29d |
 | host-intel | `linux-tools` | `7.3.4` | `7.3.8` | patch | ? | ? |
 | host-intel | `npu-driver` | `1.38.0` | `1.39.1` | minor | 2026-11-19 | 23d |
-| images | `image:images:ollama/ollama:0.40.16` | `0.40.16` | `0.40.22` | patch | 2026-12-11 | 1d |
+| images | `image:images:ollama/ollama:0.40.16` | `0.40.16` | `0.40.22` | patch | 2026-12-11 | 2d |
 | images | `ubuntu-node-base` | `26.04` | `27.04` | line | 2026-12-03 | 9d |
 | intel-plugins | `intel-device-plugins` | `0.37.1` | `0.37.3` | patch | 2026-12-01 | 11d |
 | k3s | `k3s` | `v1.37.2-k3s1` | `v1.37.3-k3s1` | patch | 2026-12-02 | 10d |
