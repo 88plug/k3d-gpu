@@ -1,6 +1,6 @@
 # Freshness dashboard
 
-Updated 2026-12-13 22:56 UTC by the Freshness workflow (`hack/pins report`). Every pin of class ours or eat-stock in `pins/registry.toml` against its upstream's newest stable release.
+Updated 2026-12-13 23:25 UTC by the Freshness workflow (`hack/pins report`). Every pin of class ours or eat-stock in `pins/registry.toml` against its upstream's newest stable release.
 
 ## Open alarms
 
@@ -15,7 +15,6 @@ red:freshness.yml
 stale:bot-sweep.yml
 stale:canary.yml
 stale:freshness.yml
-stale:watchdog.yml
 
 ## Pins behind (52)
 
@@ -27,7 +26,7 @@ stale:watchdog.yml
 | devcontainer | `dev-helm` | `4.3.2` | `4.3.3` | patch | 2026-12-06 | 7d |
 | devcontainer | `dev-shellcheck` | `0.11.0` | `0.12.0` | minor | 2026-12-03 | 10d |
 | dlstreamer | `dlstreamer` | `2026.2.0` | `2026.3.0` | minor | 2026-12-07 | 6d |
-| docs-build | `docs-pymdown-extensions` | `13.1.2` | `14.0` | major | 2026-12-13 | 1h |
+| docs-build | `docs-pymdown-extensions` | `13.1.2` | `14.0` | major | 2026-12-13 | 2h |
 | docs-build | `image:docs-build:python:3.15.2-slim` | `3.15.2-slim` | `3.15.3-slim` | patch | 2026-12-11 | 2d |
 | examples | `examples-crewai` | `1.15.40` | `1.15.52` | patch | 2026-12-11 | 2d |
 | examples | `examples-langchain-core` | `1.8.0` | `1.9.4` | minor | 2026-12-10 | 3d |
@@ -56,7 +55,7 @@ stale:watchdog.yml
 | npu-umd | `npu-umd` | `2026.4.1` | `2026.5.1` | minor | 2026-12-09 | 4d |
 | nri | `nri-balloons` | `v0.15.1` | `v0.15.2` | patch | ? | ? |
 | opt-in-manifests | `agent-sandbox` | `v1.0.12` | `v1.0.14` | patch | 2026-12-10 | 3d |
-| opt-in-manifests | `open-webui` | `v0.13.4` | `v0.14.0` | minor | 2026-12-07 | 5d |
+| opt-in-manifests | `open-webui` | `v0.13.4` | `v0.14.0` | minor | 2026-12-07 | 6d |
 | packaging-images | `image:packaging-images:ghcr.io/homebrew/brew:7.0.13` | `7.0.13` | `7.0.21` | patch | ? | ? |
 | packaging-images | `image:packaging-images:goreleaser/nfpm:v2.49.0` | `v2.49.0` | `v2.49.2` | patch | 2026-12-12 | 1d |
 | packaging-images | `image:packaging-images:nixos/nix:2.35.6` | `2.35.6` | `2.36.1` | minor | 2026-12-13 | 2h |
