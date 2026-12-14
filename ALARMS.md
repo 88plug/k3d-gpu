@@ -5,7 +5,7 @@ alarms.json, rendered here. A new alarm, or a new text, notifies @88plug by a co
 on main (again every 24 h while it stays open), and the `ci-alarm` commit status on main's newest
 commit is red while any alarm is open. `hack/ci_alarm ack <key>` marks one read.
 
-Updated 2026-12-14T15:06:44Z. 12 open.
+Updated 2026-12-14T15:52:26Z. 11 open.
 
 ## `blind-spot:cuda-test-image`: cuda-test-image is 4d behind upstream with no open PR
 
@@ -222,16 +222,6 @@ Bump vllm-xpu Bump 2026-12-14T14:56:21.7043185Z ##[error]Process completed with 
 
 Re-dispatched `freshness.yml` on main once after this run; a further re-dispatch happens only after a new failed scheduled run.
 <!-- watchdog:dispatched=49310076065 -->
-
-## `stale:bot-sweep.yml`: no successful scheduled run within 7 h
-
-Opened 2026-12-14T08:17:46Z, updated 2026-12-14T08:17:46Z.
-
-`bot-sweep.yml` (cron `13 * * * *`, every 1 h) has no successful scheduled run within 7 h (period + 6 h).
-
-Last successful scheduled run: https://github.com/88plug/k3d-gpu/actions/runs/49187952730 at 2026-12-14T00:53:07Z
-
-A scheduled run that never starts leaves no red run: check the workflow is enabled and that its last runs were not skipped.
 
 ## `stale:canary.yml`: no successful scheduled run within 30 h
 
