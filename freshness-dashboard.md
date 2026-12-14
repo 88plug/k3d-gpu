@@ -1,10 +1,11 @@
 # Freshness dashboard
 
-Updated 2026-12-14 15:04 UTC by the Freshness workflow (`hack/pins report`). Every pin of class ours or eat-stock in `pins/registry.toml` against its upstream's newest stable release.
+Updated 2026-12-14 15:35 UTC by the Freshness workflow (`hack/pins report`). Every pin of class ours or eat-stock in `pins/registry.toml` against its upstream's newest stable release.
 
 ## Open alarms
 
 blind-spot:cuda-test-image
+blind-spot:dlstreamer
 blind-spot:k3s
 blind-spot:llama-cpp
 blind-spot:ovms
@@ -15,7 +16,6 @@ red:freshness.yml
 stale:bot-sweep.yml
 stale:canary.yml
 stale:freshness.yml
-stale:watchdog.yml
 
 ## Pins behind (53)
 
@@ -48,7 +48,7 @@ stale:watchdog.yml
 | host-intel | `compute-runtime` | `26.40.40196.8` | `26.44.40734.8` | minor | 2026-11-26 | 18d |
 | host-intel | `level-zero` | `1.35.0` | `1.36.0` | minor | 2026-11-13 | 30d |
 | host-intel | `linux-tools` | `7.3.4` | `7.3.8` | patch | ? | ? |
-| host-intel | `npu-driver` | `1.38.0` | `1.39.1` | minor | 2026-11-19 | 24d |
+| host-intel | `npu-driver` | `1.38.0` | `1.39.1` | minor | 2026-11-19 | 25d |
 | images | `image:images:ollama/ollama:0.40.16` | `0.40.16` | `0.40.22` | patch | 2026-12-11 | 3d |
 | images | `ubuntu-node-base` | `26.04` | `27.04` | line | 2026-12-03 | 11d |
 | intel-plugins | `intel-device-plugins` | `0.37.1` | `0.37.3` | patch | 2026-12-01 | 13d |
@@ -72,7 +72,7 @@ stale:watchdog.yml
 | tools | `helm` | `v3.22.1` | `v3.22.2` | patch | 2026-12-06 | 7d |
 | tools | `kubectl` | `v1.37.2` | `v1.37.4` | patch | ? | ? |
 | vllm-cpu | `vllm-cpu` | `v0.32.0` | `v0.35.0` | minor | 2026-12-08 | 6d |
-| vllm-recipes | `vllm-recipes` | `294a6d27809e3b6543554214a8d99116bd7d13dd` | `807615998c104c3241b4149b17bd296835441894` | revision | ? | ? |
+| vllm-recipes | `vllm-recipes` | `294a6d27809e3b6543554214a8d99116bd7d13dd` | `fb445ecf8ec9b26ccc6da0b706609a9ba3967e2f` | revision | ? | ? |
 | vllm-xpu | `vllm-xpu` | `v0.33.0` | `v0.35.0` | minor | 2026-12-08 | 6d |
 
 ### Not resolved (4)
