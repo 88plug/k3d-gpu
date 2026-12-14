@@ -87,14 +87,6 @@
     "notified_at": "2026-12-14T08:17:46Z",
     "acked": false
   },
-  "stale:watchdog.yml": {
-    "title": "no successful scheduled run within 7 h",
-    "body": "`watchdog.yml` (cron `47 * * * *`, every 1 h) has no successful scheduled run within 7 h (period + 6 h).\n\nLast successful scheduled run: https://github.com/88plug/k3d-gpu/actions/runs/49147173172 at 2026-12-13T18:30:01Z\n\nA scheduled run that never starts leaves no red run: check the workflow is enabled and that its last runs were not skipped.",
-    "opened_at": "2026-12-14T08:18:21Z",
-    "updated_at": "2026-12-14T08:18:21Z",
-    "notified_at": "2026-12-14T08:18:21Z",
-    "acked": false
-  },
   "blind-spot:dlstreamer": {
     "title": "dlstreamer is 7d behind upstream with no open PR",
     "body": "Pin `dlstreamer` (group dlstreamer) is at 2026.2.0; upstream 2026.3.0 was published 2026-12-07T13:20:25.343483Z (7d ago, limit 7 days). No autobump/dlstreamer PR is open: the bumper is not moving it. Check the Freshness run's bump job for this group.",
