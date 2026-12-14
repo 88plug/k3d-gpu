@@ -591,7 +591,7 @@
    },
    "params_total": null,
    "pipeline_tag": "image-text-to-text",
-   "sha": "7b3cbc98e24a9946e561f82c752ae26cd53fc660",
+   "sha": "839507750c8389163331802323ab0d7d5e8a3d27",
    "tags": [
     "base_model:google/gemma-4-26B-A4B-it",
     "base_model:quantized:google/gemma-4-26B-A4B-it",
@@ -603,7 +603,7 @@
     "region:us"
    ],
    "tokenizer_max_length": 1000000000000000019884624838656,
-   "url": "https://huggingface.co/OpenVINO/gemma-4-26b-a4b-it-int4-ov/tree/7b3cbc98e24a9946e561f82c752ae26cd53fc660"
+   "url": "https://huggingface.co/OpenVINO/gemma-4-26b-a4b-it-int4-ov/tree/839507750c8389163331802323ab0d7d5e8a3d27"
   },
   "RedHatAI/gemma-4-26B-A4B-it": {
    "card": {

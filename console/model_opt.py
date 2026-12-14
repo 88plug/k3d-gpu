@@ -162,7 +162,7 @@ FALLBACK = {
         "revision": "4d7ae4984b7db7de8f8457170b3f1a419ee76d52",
         "model_type": "gemma4", "multimodal": True, "thinking_default": False,
         "variants": {
-            "OpenVINO/gemma-4-26b-a4b-it-int4-ov": {"revision": "7b3cbc98e24a9946e561f82c752ae26cd53fc660", "format": "openvino-ir", "precision": "int4"},
+            "OpenVINO/gemma-4-26b-a4b-it-int4-ov": {"revision": "839507750c8389163331802323ab0d7d5e8a3d27", "format": "openvino-ir", "precision": "int4"},
             "google/gemma-4-26B-A4B-it-qat-q4_0-unquantized": {"revision": "f1e06dc520982d9b9edd76859fdb7ab209449949", "format": "safetensors", "precision": "bf16", "qat": True},
             "google/gemma-4-26B-A4B-it-assistant": {"revision": "6e5aaaf4c42b98394530b8fda2e95cadd65c151c", "format": "safetensors", "precision": "bf16", "drafter": "assistant"},
         },
