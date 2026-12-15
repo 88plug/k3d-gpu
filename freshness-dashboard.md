@@ -1,6 +1,6 @@
 # Freshness dashboard
 
-Updated 2026-12-15 14:39 UTC by the Freshness workflow (`hack/pins report`). Every pin of class ours or eat-stock in `pins/registry.toml` against its upstream's newest stable release.
+Updated 2026-12-15 15:09 UTC by the Freshness workflow (`hack/pins report`). Every pin of class ours or eat-stock in `pins/registry.toml` against its upstream's newest stable release.
 
 ## Open alarms
 
@@ -35,7 +35,7 @@ stale:watchdog.yml
 | examples | `examples-langgraph` | `1.2.20` | `1.3.3` | minor | 2026-12-12 | 3d |
 | examples | `examples-llama-index-core` | `0.14.25` | `0.14.26` | patch | 2026-11-13 | 31d |
 | examples | `examples-llama-index-llms-openai-like` | `0.8.1` | `0.9.0` | minor | 2026-11-14 | 31d |
-| examples | `examples-openai` | `3.49.0` | `3.69.1` | minor | 2026-12-14 | 16h |
+| examples | `examples-openai` | `3.49.0` | `3.69.1` | minor | 2026-12-14 | 17h |
 | examples | `examples-openai-agents` | `0.24.0` | `0.27.0` | minor | 2026-12-09 | 5d |
 | examples | `image:examples:ghcr.io/berriai/litellm:v1.109.1` | `v1.109.1` | `v1.113.5` | minor | ? | ? |
 | examples | `image:examples:pgvector/pgvector:0.8.7-pg18-trixie` | `0.8.7-pg18-trixie` | `1.0.0-pg18-trixie` | major | 2026-12-08 | 7d |
@@ -54,7 +54,7 @@ stale:watchdog.yml
 | intel-plugins | `intel-device-plugins` | `0.37.1` | `0.37.3` | patch | 2026-12-01 | 14d |
 | k3s | `k3s` | `v1.37.2-k3s1` | `v1.37.3-k3s1` | patch | 2026-12-02 | 12d |
 | llama-cpp | `llama-cpp` | `v0.9.0` | `v1.1.1` | major | 2026-12-04 | 11d |
-| npu-umd | `npu-umd` | `2026.4.1` | `2026.5.1` | minor | 2026-12-09 | 5d |
+| npu-umd | `npu-umd` | `2026.4.1` | `2026.5.1` | minor | 2026-12-09 | 6d |
 | nri | `nri-balloons` | `v0.15.1` | `v0.15.2` | patch | ? | ? |
 | nvctk | `nvctk` | `1.20.2-1` | `1.20.3-1` | patch | ? | ? |
 | opt-in-manifests | `agent-sandbox` | `v1.0.12` | `v1.0.14` | patch | 2026-12-10 | 4d |
@@ -281,4 +281,4 @@ GitHub Actions are pinned by commit SHA and only a human (or Dependabot) moves t
 - blind-spot:dlstreamer: dlstreamer is 8d behind upstream with no open PR
 - blind-spot:k3s: k3s is 12d behind upstream with no open PR
 - blind-spot:llama-cpp: llama-cpp is 11d behind upstream with no open PR
-- blind-spot:ovms: ovms is 5d behind upstream with no open PR
+- blind-spot:ovms: ovms is 6d behind upstream with no open PR
