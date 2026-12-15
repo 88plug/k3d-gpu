@@ -5,7 +5,7 @@ alarms.json, rendered here. A new alarm, or a new text, notifies @88plug by a co
 on main (again every 24 h while it stays open), and the `ci-alarm` commit status on main's newest
 commit is red while any alarm is open. `hack/ci_alarm ack <key>` marks one read.
 
-Updated 2026-12-15T23:43:58Z. 13 open.
+Updated 2026-12-15T23:44:20Z. 13 open.
 
 ## `blind-spot:cuda-test-image`: cuda-test-image is 5d behind upstream with no open PR
 
@@ -109,7 +109,7 @@ Re-dispatched `canary.yml` on main once after this run; a further re-dispatch ha
 
 ## `red:freshness.yml`: scheduled run failure
 
-Opened 2026-11-30T09:02:10Z, updated 2026-12-15T14:41:28Z.
+Opened 2026-11-30T09:02:10Z, updated 2026-12-15T23:44:20Z.
 
 The latest scheduled run of `freshness.yml` failed.
 
@@ -121,66 +121,66 @@ Hint: An upstream tag was re-pushed (the registry serves a new digest for a pinn
 <details><summary>Last 60 lines of the failed log</summary>
 
 ```text
-Bump vllm-xpu Bump 2026-12-15T14:31:50.3635689Z ##[endgroup]
-Bump vllm-xpu Bump 2026-12-15T14:31:54.0260091Z hack/bump: scripts/images-lock update --only: 6d4c090c83c2bd8c5b02423c63aa4dabd41837fe641fe3b
-Bump vllm-xpu Bump 2026-12-15T14:31:54.0260723Z docker.io/langfuse/langfuse:3.173.0 sha256:dd9874fb6a29aa6b3070754760876b42d0e440bb34537d7196d51bc15abb0068
-Bump vllm-xpu Bump 2026-12-15T14:31:54.0261122Z docker.io/langfuse/langfuse-worker:3.173.0 sha256:5e7a487540a61b2c419e869684915839b412fa46aaaf0fd43022f25f8875ba4f
-Bump vllm-xpu Bump 2026-12-15T14:31:54.0261547Z docker.io/library/busybox:1.36 sha256:73aaf090f3d85aa34ee199857f03fa3a95c8ede2ffd4cc2cdb5b94e566b11662
-Bump vllm-xpu Bump 2026-12-15T14:31:54.0262202Z images-lock: docker.io/library/busybox:1.38: the repo pins sha256:a46257e06c82ad85242d0d38077d0a52d9896389ca60a1a59d3463db586e5fa4 but the registry serves sha256:850f8d5ddea5167d5818f023fbbf809d9dcffc9d3c844e597e26b27b401ab7d5
-Bump vllm-xpu Bump 2026-12-15T14:31:54.0408544Z ##[error]Process completed with exit code 1.
-Bump k3s Bump ﻿2026-12-15T14:26:23.0429762Z ##[group]Run out="$RUNNER_TEMP/out"
-Bump k3s Bump 2026-12-15T14:26:23.0430161Z ^[[36;1mout="$RUNNER_TEMP/out"^[[0m
-Bump k3s Bump 2026-12-15T14:26:23.0430438Z ^[[36;1mmkdir -p "$out"^[[0m
-Bump k3s Bump 2026-12-15T14:26:23.0430933Z ^[[36;1mcase "$REASON" in ''|known-issue:*) ;; *) echo "::error::reason must be empty or known-issue:<id>"; exit 2;; esac^[[0m
-Bump k3s Bump 2026-12-15T14:26:23.0431613Z ^[[36;1m"$RUNNER_TEMP/venv/bin/python" hack/bump "$GROUP" ${REASON:+--reason "$REASON"} \^[[0m
-Bump k3s Bump 2026-12-15T14:26:23.0432339Z ^[[36;1m  --summary "$out/summary.json" --body "$out/body.md"^[[0m
-Bump k3s Bump 2026-12-15T14:26:23.0432676Z ^[[36;1mgit add -A^[[0m
-Bump k3s Bump 2026-12-15T14:26:23.0432955Z ^[[36;1mgit diff --cached --binary > "$out/bump.patch"^[[0m
-Bump k3s Bump 2026-12-15T14:26:23.0433378Z ^[[36;1mki=$(jq -r '.followup // empty' "$out/summary.json")^[[0m
-Bump k3s Bump 2026-12-15T14:26:23.0433727Z ^[[36;1mif [ -n "$ki" ]; then^[[0m
-Bump k3s Bump 2026-12-15T14:26:23.0434141Z ^[[36;1m  git -c user.name=freshness -c user.email=freshness@localhost commit -qm bump^[[0m
-Bump k3s Bump 2026-12-15T14:26:23.0434777Z ^[[36;1m  "$RUNNER_TEMP/venv/bin/python" hack/bump --remove-workaround "$ki" --body "$out/followup.md"^[[0m
-Bump k3s Bump 2026-12-15T14:26:23.0435440Z ^[[36;1m  git add -A^[[0m
-Bump k3s Bump 2026-12-15T14:26:23.0435735Z ^[[36;1m  git diff --cached --binary > "$out/followup.patch"^[[0m
-Bump k3s Bump 2026-12-15T14:26:23.0436057Z ^[[36;1mfi^[[0m
-Bump k3s Bump 2026-12-15T14:26:23.0471343Z shell: /usr/bin/bash -e {0}
-Bump k3s Bump 2026-12-15T14:26:23.0471632Z env:
-Bump k3s Bump 2026-12-15T14:26:23.0471834Z   GROUP: k3s
-Bump k3s Bump 2026-12-15T14:26:23.0472038Z   REASON: 
-Bump k3s Bump 2026-12-15T14:26:23.0472270Z   PROMETHEUS_VERSION: 3.16.0
-Bump k3s Bump 2026-12-15T14:26:23.0472695Z   PROMETHEUS_SHA256: 68727009472a2c02e1ff7f062fd5b3e637285bffc8fc2d340c76fb449d6e0f34
-Bump k3s Bump 2026-12-15T14:26:23.0473155Z   KUBECONFORM_VERSION: v0.8.0
-Bump k3s Bump 2026-12-15T14:26:23.0473593Z   KUBECONFORM_SHA256: 9bc2bffbf71f261128533edaf912153948b7ff238f9a531ae6d34466ec287883
-Bump k3s Bump 2026-12-15T14:26:23.0474341Z   KUBECONFORM_IMAGE: ghcr.io/yannh/kubeconform:v0.8.0@sha256:faffaf43f95aa6425306e1ab8d6fcad72acb9049158f38e574c085ea1ec0f64e
-Bump k3s Bump 2026-12-15T14:26:23.0474944Z   CHROME_VERSION: 157.0.8103.78
-Bump k3s Bump 2026-12-15T14:26:23.0475432Z   JSONSCHEMA_VERSION: 4.26.0
-Bump k3s Bump 2026-12-15T14:26:23.0475740Z   HELM4_VERSION: v4.3.1
-Bump k3s Bump 2026-12-15T14:26:23.0476101Z   SHELLCHECK_VERSION: v0.11.0
-Bump k3s Bump 2026-12-15T14:26:23.0476449Z   PACKAGING_VERSION: 26.3
-Bump k3s Bump 2026-12-15T14:26:23.0476689Z   PYYAML_VERSION: 6.0.3
-Bump k3s Bump 2026-12-15T14:26:23.0479509Z   GH_TOKEN: ***
-Bump k3s Bump 2026-12-15T14:26:23.0479832Z   VLLM_RECIPES_PYTHON: /home/runner/work/_temp/venv/bin/python
-Bump k3s Bump 2026-12-15T14:26:23.0480183Z ##[endgroup]
-Bump k3s Bump 2026-12-15T14:26:29.5804622Z hack/bump: scripts/images-lock update --only: aa6b3070754760876b42d0e440bb34537d7196d51bc15abb0068
-Bump k3s Bump 2026-12-15T14:26:29.5806004Z docker.io/langfuse/langfuse-worker:3.173.0 sha256:5e7a487540a61b2c419e869684915839b412fa46aaaf0fd43022f25f8875ba4f
-Bump k3s Bump 2026-12-15T14:26:29.5806792Z docker.io/library/busybox:1.36 sha256:73aaf090f3d85aa34ee199857f03fa3a95c8ede2ffd4cc2cdb5b94e566b11662
-Bump k3s Bump 2026-12-15T14:26:29.5807477Z docker.io/library/busybox:1.38 sha256:a46257e06c82ad85242d0d38077d0a52d9896389ca60a1a59d3463db586e5fa4
-Bump k3s Bump 2026-12-15T14:26:29.5808596Z images-lock: docker.io/library/ubuntu:24.04: the repo pins sha256:2198e4c65076e9cb0b3d695219df667c0e3b0072da64ca3c2648aca17dcecaf5 but the registry serves sha256:168a88cc61bdd95c8f871e3903d4e0a525e340c2b28a70dadd6d1503ecc7c391
-Bump k3s Bump 2026-12-15T14:26:29.5984280Z ##[error]Process completed with exit code 1.
-PR convert-pins Dispatch CI (and the Canary) on the bump PR's branch ﻿2026-12-15T14:33:14.9268669Z ##[group]Run hack/bot-ci-dispatch --branch "autobump/${GROUP}"
-PR convert-pins Dispatch CI (and the Canary) on the bump PR's branch 2026-12-15T14:33:14.9268952Z ^[[36;1mhack/bot-ci-dispatch --branch "autobump/${GROUP}"^[[0m
-PR convert-pins Dispatch CI (and the Canary) on the bump PR's branch 2026-12-15T14:33:14.9269161Z ^[[36;1mif [ -f .github/workflows/canary.yml ]; then^[[0m
-PR convert-pins Dispatch CI (and the Canary) on the bump PR's branch 2026-12-15T14:33:14.9269411Z ^[[36;1m  hack/bot-ci-dispatch --branch "autobump/${GROUP}" --workflow canary.yml^[[0m
-PR convert-pins Dispatch CI (and the Canary) on the bump PR's branch 2026-12-15T14:33:14.9269635Z ^[[36;1melse^[[0m
-PR convert-pins Dispatch CI (and the Canary) on the bump PR's branch 2026-12-15T14:33:14.9269811Z ^[[36;1m  echo "no .github/workflows/canary.yml: no canary to dispatch"^[[0m
-PR convert-pins Dispatch CI (and the Canary) on the bump PR's branch 2026-12-15T14:33:14.9270005Z ^[[36;1mfi^[[0m
-PR convert-pins Dispatch CI (and the Canary) on the bump PR's branch 2026-12-15T14:33:14.9297131Z shell: /usr/bin/bash -e {0}
-PR convert-pins Dispatch CI (and the Canary) on the bump PR's branch 2026-12-15T14:33:14.9297274Z env:
-PR convert-pins Dispatch CI (and the Canary) on the bump PR's branch 2026-12-15T14:33:14.9297389Z   GROUP: convert-pins
-PR convert-pins Dispatch CI (and the Canary) on the bump PR's branch 2026-12-15T14:33:14.9298688Z   GH_TOKEN: ***
-PR convert-pins Dispatch CI (and the Canary) on the bump PR's branch 2026-12-15T14:33:14.9298813Z ##[endgroup]
-PR convert-pins Dispatch CI (and the Canary) on the bump PR's branch 2026-12-15T14:33:54.2605955Z #458 autobump/convert-pins 4fb55e6: error: dispatched ci.yml, but no ci.yml run at 4fb55e6 is listed on autobump/convert-pins after 30 s, so the merge job reads no CI there; the next call looks again
-PR convert-pins Dispatch CI (and the Canary) on the bump PR's branch 2026-12-15T14:33:54.2621340Z ##[error]Process completed with exit code 1.
+PR convert-pins UNKNOWN STEP 2026-12-15T14:33:10.7222732Z 1
+PR convert-pins UNKNOWN STEP 2026-12-15T14:33:10.7230353Z [command]/usr/bin/git rev-parse main
+PR convert-pins UNKNOWN STEP 2026-12-15T14:33:10.7253223Z 4d2f2e7209f39de6fcb39e2883860d252f41ae06
+PR convert-pins UNKNOWN STEP 2026-12-15T14:33:10.7263005Z [command]/usr/bin/git -c core.quotePath=false show --raw --cc --no-renames --no-abbrev --format=%H%n%T%n%P%n%G?%n%s%n%b%n###EOB### 4d2f2e7209f39de6fcb39e2883860d252f41ae06
+PR convert-pins UNKNOWN STEP 2026-12-15T14:33:10.7296864Z [command]/usr/bin/git rev-parse autobump/convert-pins
+PR convert-pins UNKNOWN STEP 2026-12-15T14:33:10.7318701Z 4fb55e68b643aeb061bce92ec6e52599dc58637a
+PR convert-pins UNKNOWN STEP 2026-12-15T14:33:10.7326719Z [command]/usr/bin/git log --format=%H main..autobump/convert-pins
+PR convert-pins UNKNOWN STEP 2026-12-15T14:33:10.7357052Z 4fb55e68b643aeb061bce92ec6e52599dc58637a
+PR convert-pins UNKNOWN STEP 2026-12-15T14:33:10.7363729Z [command]/usr/bin/git -c core.quotePath=false show --raw --cc --no-renames --no-abbrev --format=%H%n%T%n%P%n%G?%n%s%n%b%n###EOB### 4fb55e68b643aeb061bce92ec6e52599dc58637a
+PR convert-pins UNKNOWN STEP 2026-12-15T14:33:10.7396438Z [command]/usr/bin/git branch --delete --force 33d726b4-ac5e-49f3-a098-6b21003ca64a
+PR convert-pins UNKNOWN STEP 2026-12-15T14:33:10.7428091Z Deleted branch 33d726b4-ac5e-49f3-a098-6b21003ca64a (was 4fb55e6).
+PR convert-pins UNKNOWN STEP 2026-12-15T14:33:10.7434457Z [command]/usr/bin/git checkout --progress main --
+PR convert-pins UNKNOWN STEP 2026-12-15T14:33:10.7748407Z Switched to branch 'main'
+PR convert-pins UNKNOWN STEP 2026-12-15T14:33:10.7750233Z Your branch is up to date with 'origin/main'.
+PR convert-pins UNKNOWN STEP 2026-12-15T14:33:10.7759385Z ##[endgroup]
+PR convert-pins UNKNOWN STEP 2026-12-15T14:33:10.7759816Z ##[group]Pushing pull request branch to 'origin/autobump/convert-pins'
+PR convert-pins UNKNOWN STEP 2026-12-15T14:33:10.7764783Z [command]/usr/bin/git push --force-with-lease origin autobump/convert-pins:refs/heads/autobump/convert-pins
+PR convert-pins UNKNOWN STEP 2026-12-15T14:33:12.4382101Z To https://github.com/88plug/k3d-gpu
+PR convert-pins UNKNOWN STEP 2026-12-15T14:33:12.4382594Z  + a14491c...4fb55e6 autobump/convert-pins -> autobump/convert-pins (forced update)
+PR convert-pins UNKNOWN STEP 2026-12-15T14:33:12.4425342Z ##[endgroup]
+PR convert-pins UNKNOWN STEP 2026-12-15T14:33:12.4425727Z ##[group]Create or update the pull request
+PR convert-pins UNKNOWN STEP 2026-12-15T14:33:12.4428812Z Attempting creation of pull request
+PR convert-pins UNKNOWN STEP 2026-12-15T14:33:13.0143386Z A pull request already exists for 88plug:autobump/convert-pins
+PR convert-pins UNKNOWN STEP 2026-12-15T14:33:13.0143906Z Fetching existing pull request
+PR convert-pins UNKNOWN STEP 2026-12-15T14:33:13.2465646Z Attempting update of pull request
+PR convert-pins UNKNOWN STEP 2026-12-15T14:33:14.0811793Z Updated pull request #458 (88plug:autobump/convert-pins => main)
+PR convert-pins UNKNOWN STEP 2026-12-15T14:33:14.0812121Z Applying labels 'autobump,dependencies,verdict:auto'
+PR convert-pins UNKNOWN STEP 2026-12-15T14:33:14.9001209Z ##[endgroup]
+PR convert-pins UNKNOWN STEP 2026-12-15T14:33:14.9001576Z ##[group]Setting outputs
+PR convert-pins UNKNOWN STEP 2026-12-15T14:33:14.9001768Z pull-request-branch = autobump/convert-pins
+PR convert-pins UNKNOWN STEP 2026-12-15T14:33:14.9003330Z pull-request-operation = updated
+PR convert-pins UNKNOWN STEP 2026-12-15T14:33:14.9003780Z pull-request-head-sha = 4fb55e68b643aeb061bce92ec6e52599dc58637a
+PR convert-pins UNKNOWN STEP 2026-12-15T14:33:14.9004217Z pull-request-number = 458
+PR convert-pins UNKNOWN STEP 2026-12-15T14:33:14.9004529Z pull-request-url = https://github.com/88plug/k3d-gpu/pull/458
+PR convert-pins UNKNOWN STEP 2026-12-15T14:33:14.9004935Z pull-request-commits-verified = false
+PR convert-pins UNKNOWN STEP 2026-12-15T14:33:14.9008027Z ##[endgroup]
+PR convert-pins UNKNOWN STEP 2026-12-15T14:33:14.9008387Z ##[group]Restore git configuration
+PR convert-pins UNKNOWN STEP 2026-12-15T14:33:14.9009484Z [command]/usr/bin/git config --local --name-only --get-regexp http.https://github.com/.extraheader ^AUTHORIZATION:
+PR convert-pins UNKNOWN STEP 2026-12-15T14:33:14.9043046Z http.https://github.com/.extraheader
+PR convert-pins UNKNOWN STEP 2026-12-15T14:33:14.9049457Z [command]/usr/bin/git config --local --get-regexp http.https://github.com/.extraheader ^AUTHORIZATION:
+PR convert-pins UNKNOWN STEP 2026-12-15T14:33:14.9080083Z http.https://github.com/.extraheader AUTHORIZATION: basic ***
+PR convert-pins UNKNOWN STEP 2026-12-15T14:33:14.9082588Z [command]/usr/bin/git config --local --unset http.https://github.com/.extraheader ^AUTHORIZATION:
+PR convert-pins UNKNOWN STEP 2026-12-15T14:33:14.9112554Z Unset config key 'http.https://github.com/.extraheader'
+PR convert-pins UNKNOWN STEP 2026-12-15T14:33:14.9115529Z Restored checkout credential file: git-credentials-c3f534e2-6644-4f86-9691-57b3fd96cd09.config
+PR convert-pins UNKNOWN STEP 2026-12-15T14:33:14.9118643Z [command]/usr/bin/git config --global --unset safe.directory /home/runner/work/k3d-gpu/k3d-gpu
+PR convert-pins UNKNOWN STEP 2026-12-15T14:33:14.9146533Z ##[endgroup]
+PR convert-pins UNKNOWN STEP 2026-12-15T14:33:14.9268676Z ##[group]Run hack/bot-ci-dispatch --branch "autobump/${GROUP}"
+PR convert-pins UNKNOWN STEP 2026-12-15T14:33:14.9268953Z ^[[36;1mhack/bot-ci-dispatch --branch "autobump/${GROUP}"^[[0m
+PR convert-pins UNKNOWN STEP 2026-12-15T14:33:14.9269162Z ^[[36;1mif [ -f .github/workflows/canary.yml ]; then^[[0m
+PR convert-pins UNKNOWN STEP 2026-12-15T14:33:14.9269413Z ^[[36;1m  hack/bot-ci-dispatch --branch "autobump/${GROUP}" --workflow canary.yml^[[0m
+PR convert-pins UNKNOWN STEP 2026-12-15T14:33:14.9269637Z ^[[36;1melse^[[0m
+PR convert-pins UNKNOWN STEP 2026-12-15T14:33:14.9269812Z ^[[36;1m  echo "no .github/workflows/canary.yml: no canary to dispatch"^[[0m
+PR convert-pins UNKNOWN STEP 2026-12-15T14:33:14.9270007Z ^[[36;1mfi^[[0m
+PR convert-pins UNKNOWN STEP 2026-12-15T14:33:14.9297135Z shell: /usr/bin/bash -e {0}
+PR convert-pins UNKNOWN STEP 2026-12-15T14:33:14.9297275Z env:
+PR convert-pins UNKNOWN STEP 2026-12-15T14:33:14.9297391Z   GROUP: convert-pins
+PR convert-pins UNKNOWN STEP 2026-12-15T14:33:14.9298690Z   GH_TOKEN: ***
+PR convert-pins UNKNOWN STEP 2026-12-15T14:33:14.9298815Z ##[endgroup]
+PR convert-pins UNKNOWN STEP 2026-12-15T14:33:54.2606094Z #458 autobump/convert-pins 4fb55e6: error: dispatched ci.yml, but no ci.yml run at 4fb55e6 is listed on autobump/convert-pins after 30 s, so the merge job reads no CI there; the next call looks again
+PR convert-pins UNKNOWN STEP 2026-12-15T14:33:54.2621352Z ##[error]Process completed with exit code 1.
 ```
 </details>
 
