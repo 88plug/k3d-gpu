@@ -5,7 +5,7 @@ alarms.json, rendered here. A new alarm, or a new text, notifies @88plug by a co
 on main (again every 24 h while it stays open), and the `ci-alarm` commit status on main's newest
 commit is red while any alarm is open. `hack/ci_alarm ack <key>` marks one read.
 
-Updated 2026-12-15T14:41:57Z. 12 open.
+Updated 2026-12-15T15:09:55Z. 12 open.
 
 ## `blind-spot:cuda-test-image`: cuda-test-image is 5d behind upstream with no open PR
 
@@ -31,11 +31,11 @@ Opened 2026-12-11T15:54:39Z, updated 2026-12-15T14:40:34Z.
 
 Pin `llama-cpp` (group llama-cpp) is at v0.9.0; upstream v1.1.1 was published 2026-12-04T08:21:49Z (11d ago, limit 7 days). No autobump/llama-cpp PR is open: the bumper is not moving it. Check the Freshness run's bump job for this group.
 
-## `blind-spot:ovms`: ovms is 5d behind upstream with no open PR
+## `blind-spot:ovms`: ovms is 6d behind upstream with no open PR
 
-Opened 2026-12-13T05:08:54Z, updated 2026-12-14T15:05:00Z.
+Opened 2026-12-13T05:08:54Z, updated 2026-12-15T15:09:55Z.
 
-Pin `ovms` (group ovms) is at 2026.4.1; upstream 2026.5.1 was published 2026-12-09T14:46:24Z (5d ago, limit 72 h). No autobump/ovms PR is open: the bumper is not moving it. Check the Freshness run's bump job for this group.
+Pin `ovms` (group ovms) is at 2026.4.1; upstream 2026.5.1 was published 2026-12-09T14:46:24Z (6d ago, limit 72 h). No autobump/ovms PR is open: the bumper is not moving it. Check the Freshness run's bump job for this group.
 
 ## `bot-pr-stuck`: bot PRs open over 72 h without green CI
 
