@@ -5,7 +5,7 @@ alarms.json, rendered here. A new alarm, or a new text, notifies @88plug by a co
 on main (again every 24 h while it stays open), and the `ci-alarm` commit status on main's newest
 commit is red while any alarm is open. `hack/ci_alarm ack <key>` marks one read.
 
-Updated 2026-12-16T21:40:33Z. 11 open.
+Updated 2026-12-16T21:41:16Z. 11 open.
 
 ## `blind-spot:cuda-test-image`: cuda-test-image is 7d behind upstream with no open PR
 
@@ -142,83 +142,83 @@ Re-dispatched `canary.yml` on main once after this run; a further re-dispatch ha
 
 ## `red:freshness.yml`: scheduled run failure
 
-Opened 2026-11-30T09:02:10Z, updated 2026-12-16T12:54:20Z.
+Opened 2026-11-30T09:02:10Z, updated 2026-12-16T21:41:16Z.
 
 The latest scheduled run of `freshness.yml` failed.
 
-Run: https://github.com/88plug/k3d-gpu/actions/runs/49755979014
-Conclusion: **failure**, created 2026-12-16T08:42:25Z, commit 4d2f2e7209f39de6fcb39e2883860d252f41ae06
-Failed jobs: Bump digests, Bump cuda-test, Bump dlstreamer, Bump images, Bump llama-cpp, Bump k3s, Bump npu-umd, Bump opt-in-manifests, Bump intel-plugins, Bump vllm-cpu, Bump vllm-xpu
+Run: https://github.com/88plug/k3d-gpu/actions/runs/49906529645
+Conclusion: **failure**, created 2026-12-16T21:14:38Z, commit 4d2f2e7209f39de6fcb39e2883860d252f41ae06
+Failed jobs: Bump cuda-test, Bump dlstreamer, Bump digests, Bump flake, Bump images, Bump llama-cpp, Bump intel-plugins, Bump opt-in-manifests, Bump npu-umd, Bump vllm-xpu, Bump vllm-cpu
 Hint: An upstream tag was re-pushed (the registry serves a new digest for a pinned tag): repin with scripts/images-lock repin, then update and check.
 
 <details><summary>Last 60 lines of the failed log</summary>
 
 ```text
-Bump vllm-xpu UNKNOWN STEP 2026-12-16T08:59:56.0787743Z   KUBECONFORM_VERSION: v0.8.0
-Bump vllm-xpu UNKNOWN STEP 2026-12-16T08:59:56.0788182Z   KUBECONFORM_SHA256: 9bc2bffbf71f261128533edaf912153948b7ff238f9a531ae6d34466ec287883
-Bump vllm-xpu UNKNOWN STEP 2026-12-16T08:59:56.0788927Z   KUBECONFORM_IMAGE: ghcr.io/yannh/kubeconform:v0.8.0@sha256:faffaf43f95aa6425306e1ab8d6fcad72acb9049158f38e574c085ea1ec0f64e
-Bump vllm-xpu UNKNOWN STEP 2026-12-16T08:59:56.0789494Z   CHROME_VERSION: 157.0.8103.78
-Bump vllm-xpu UNKNOWN STEP 2026-12-16T08:59:56.0789752Z   JSONSCHEMA_VERSION: 4.26.0
-Bump vllm-xpu UNKNOWN STEP 2026-12-16T08:59:56.0789996Z   HELM4_VERSION: v4.3.1
-Bump vllm-xpu UNKNOWN STEP 2026-12-16T08:59:56.0790230Z   SHELLCHECK_VERSION: v0.11.0
-Bump vllm-xpu UNKNOWN STEP 2026-12-16T08:59:56.0790482Z   PACKAGING_VERSION: 26.3
-Bump vllm-xpu UNKNOWN STEP 2026-12-16T08:59:56.0790731Z   PYYAML_VERSION: 6.0.3
-Bump vllm-xpu UNKNOWN STEP 2026-12-16T08:59:56.0790953Z ##[endgroup]
-Bump vllm-xpu UNKNOWN STEP 2026-12-16T08:59:58.9883552Z Collecting packaging==26.3
-Bump vllm-xpu UNKNOWN STEP 2026-12-16T08:59:59.0064141Z   Downloading packaging-26.3-py3-none-any.whl.metadata (3.5 kB)
-Bump vllm-xpu UNKNOWN STEP 2026-12-16T08:59:59.0484111Z Collecting PyYAML==6.0.3
-Bump vllm-xpu UNKNOWN STEP 2026-12-16T08:59:59.0520722Z   Downloading pyyaml-6.0.3-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.4 kB)
-Bump vllm-xpu UNKNOWN STEP 2026-12-16T08:59:59.0593073Z Downloading packaging-26.3-py3-none-any.whl (129 kB)
-Bump vllm-xpu UNKNOWN STEP 2026-12-16T08:59:59.0695110Z Downloading pyyaml-6.0.3-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (794 kB)
-Bump vllm-xpu UNKNOWN STEP 2026-12-16T08:59:59.0775856Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 794.2/794.2 kB 142.0 MB/s eta 0:00:00
-Bump vllm-xpu UNKNOWN STEP 2026-12-16T08:59:59.0865766Z Installing collected packages: PyYAML, packaging
-Bump vllm-xpu UNKNOWN STEP 2026-12-16T08:59:59.2131298Z 
-Bump vllm-xpu UNKNOWN STEP 2026-12-16T08:59:59.2142323Z Successfully installed PyYAML-6.0.3 packaging-26.3
-Bump vllm-xpu UNKNOWN STEP 2026-12-16T08:59:59.6907972Z v3.22.1+gd6c1a0e
-Bump vllm-xpu UNKNOWN STEP 2026-12-16T08:59:59.7133237Z ##[group]Run out="$RUNNER_TEMP/out"
-Bump vllm-xpu UNKNOWN STEP 2026-12-16T08:59:59.7133606Z ^[[36;1mout="$RUNNER_TEMP/out"^[[0m
-Bump vllm-xpu UNKNOWN STEP 2026-12-16T08:59:59.7133888Z ^[[36;1mmkdir -p "$out"^[[0m
-Bump vllm-xpu UNKNOWN STEP 2026-12-16T08:59:59.7134396Z ^[[36;1mcase "$REASON" in ''|known-issue:*) ;; *) echo "::error::reason must be empty or known-issue:<id>"; exit 2;; esac^[[0m
-Bump vllm-xpu UNKNOWN STEP 2026-12-16T08:59:59.7135079Z ^[[36;1m"$RUNNER_TEMP/venv/bin/python" hack/bump "$GROUP" ${REASON:+--reason "$REASON"} \^[[0m
-Bump vllm-xpu UNKNOWN STEP 2026-12-16T08:59:59.7135785Z ^[[36;1m  --summary "$out/summary.json" --body "$out/body.md"^[[0m
-Bump vllm-xpu UNKNOWN STEP 2026-12-16T08:59:59.7136126Z ^[[36;1mgit add -A^[[0m
-Bump vllm-xpu UNKNOWN STEP 2026-12-16T08:59:59.7136403Z ^[[36;1mgit diff --cached --binary > "$out/bump.patch"^[[0m
-Bump vllm-xpu UNKNOWN STEP 2026-12-16T08:59:59.7137092Z ^[[36;1mki=$(jq -r '.followup // empty' "$out/summary.json")^[[0m
-Bump vllm-xpu UNKNOWN STEP 2026-12-16T08:59:59.7137434Z ^[[36;1mif [ -n "$ki" ]; then^[[0m
-Bump vllm-xpu UNKNOWN STEP 2026-12-16T08:59:59.7137833Z ^[[36;1m  git -c user.name=freshness -c user.email=freshness@localhost commit -qm bump^[[0m
-Bump vllm-xpu UNKNOWN STEP 2026-12-16T08:59:59.7138496Z ^[[36;1m  "$RUNNER_TEMP/venv/bin/python" hack/bump --remove-workaround "$ki" --body "$out/followup.md"^[[0m
-Bump vllm-xpu UNKNOWN STEP 2026-12-16T08:59:59.7138975Z ^[[36;1m  git add -A^[[0m
-Bump vllm-xpu UNKNOWN STEP 2026-12-16T08:59:59.7139263Z ^[[36;1m  git diff --cached --binary > "$out/followup.patch"^[[0m
-Bump vllm-xpu UNKNOWN STEP 2026-12-16T08:59:59.7139585Z ^[[36;1mfi^[[0m
-Bump vllm-xpu UNKNOWN STEP 2026-12-16T08:59:59.7174405Z shell: /usr/bin/bash -e {0}
-Bump vllm-xpu UNKNOWN STEP 2026-12-16T08:59:59.7174676Z env:
-Bump vllm-xpu UNKNOWN STEP 2026-12-16T08:59:59.7174876Z   GROUP: vllm-xpu
-Bump vllm-xpu UNKNOWN STEP 2026-12-16T08:59:59.7175092Z   REASON: 
-Bump vllm-xpu UNKNOWN STEP 2026-12-16T08:59:59.7175312Z   PROMETHEUS_VERSION: 3.16.0
-Bump vllm-xpu UNKNOWN STEP 2026-12-16T08:59:59.7175709Z   PROMETHEUS_SHA256: 68727009472a2c02e1ff7f062fd5b3e637285bffc8fc2d340c76fb449d6e0f34
-Bump vllm-xpu UNKNOWN STEP 2026-12-16T08:59:59.7176158Z   KUBECONFORM_VERSION: v0.8.0
-Bump vllm-xpu UNKNOWN STEP 2026-12-16T08:59:59.7176736Z   KUBECONFORM_SHA256: 9bc2bffbf71f261128533edaf912153948b7ff238f9a531ae6d34466ec287883
-Bump vllm-xpu UNKNOWN STEP 2026-12-16T08:59:59.7177528Z   KUBECONFORM_IMAGE: ghcr.io/yannh/kubeconform:v0.8.0@sha256:faffaf43f95aa6425306e1ab8d6fcad72acb9049158f38e574c085ea1ec0f64e
-Bump vllm-xpu UNKNOWN STEP 2026-12-16T08:59:59.7178121Z   CHROME_VERSION: 157.0.8103.78
-Bump vllm-xpu UNKNOWN STEP 2026-12-16T08:59:59.7178386Z   JSONSCHEMA_VERSION: 4.26.0
-Bump vllm-xpu UNKNOWN STEP 2026-12-16T08:59:59.7178647Z   HELM4_VERSION: v4.3.1
-Bump vllm-xpu UNKNOWN STEP 2026-12-16T08:59:59.7178879Z   SHELLCHECK_VERSION: v0.11.0
-Bump vllm-xpu UNKNOWN STEP 2026-12-16T08:59:59.7179127Z   PACKAGING_VERSION: 26.3
-Bump vllm-xpu UNKNOWN STEP 2026-12-16T08:59:59.7179358Z   PYYAML_VERSION: 6.0.3
-Bump vllm-xpu UNKNOWN STEP 2026-12-16T08:59:59.7181978Z   GH_TOKEN: ***
-Bump vllm-xpu UNKNOWN STEP 2026-12-16T08:59:59.7182291Z   VLLM_RECIPES_PYTHON: /home/runner/work/_temp/venv/bin/python
-Bump vllm-xpu UNKNOWN STEP 2026-12-16T08:59:59.7182640Z ##[endgroup]
-Bump vllm-xpu UNKNOWN STEP 2026-12-16T09:00:12.0195331Z hack/bump: scripts/images-lock update --only: 6d4c090c83c2bd8c5b02423c63aa4dabd41837fe641fe3b
-Bump vllm-xpu UNKNOWN STEP 2026-12-16T09:00:12.0196526Z docker.io/langfuse/langfuse:3.173.0 sha256:dd9874fb6a29aa6b3070754760876b42d0e440bb34537d7196d51bc15abb0068
-Bump vllm-xpu UNKNOWN STEP 2026-12-16T09:00:12.0198052Z docker.io/langfuse/langfuse-worker:3.173.0 sha256:5e7a487540a61b2c419e869684915839b412fa46aaaf0fd43022f25f8875ba4f
-Bump vllm-xpu UNKNOWN STEP 2026-12-16T09:00:12.0199478Z docker.io/library/busybox:1.36 sha256:73aaf090f3d85aa34ee199857f03fa3a95c8ede2ffd4cc2cdb5b94e566b11662
-Bump vllm-xpu UNKNOWN STEP 2026-12-16T09:00:12.0201306Z images-lock: docker.io/library/busybox:1.38: the repo pins sha256:a46257e06c82ad85242d0d38077d0a52d9896389ca60a1a59d3463db586e5fa4 but the registry serves sha256:850f8d5ddea5167d5818f023fbbf809d9dcffc9d3c844e597e26b27b401ab7d5
-Bump vllm-xpu UNKNOWN STEP 2026-12-16T09:00:12.0382103Z ##[error]Process completed with exit code 1.
+Bump vllm-xpu Bump 2026-12-16T21:31:44.0007664Z   REASON: 
+Bump vllm-xpu Bump 2026-12-16T21:31:44.0007855Z   PROMETHEUS_VERSION: 3.16.0
+Bump vllm-xpu Bump 2026-12-16T21:31:44.0008179Z   PROMETHEUS_SHA256: 68727009472a2c02e1ff7f062fd5b3e637285bffc8fc2d340c76fb449d6e0f34
+Bump vllm-xpu Bump 2026-12-16T21:31:44.0008530Z   KUBECONFORM_VERSION: v0.8.0
+Bump vllm-xpu Bump 2026-12-16T21:31:44.0008859Z   KUBECONFORM_SHA256: 9bc2bffbf71f261128533edaf912153948b7ff238f9a531ae6d34466ec287883
+Bump vllm-xpu Bump 2026-12-16T21:31:44.0009422Z   KUBECONFORM_IMAGE: ghcr.io/yannh/kubeconform:v0.8.0@sha256:faffaf43f95aa6425306e1ab8d6fcad72acb9049158f38e574c085ea1ec0f64e
+Bump vllm-xpu Bump 2026-12-16T21:31:44.0009871Z   CHROME_VERSION: 157.0.8103.78
+Bump vllm-xpu Bump 2026-12-16T21:31:44.0010080Z   JSONSCHEMA_VERSION: 4.26.0
+Bump vllm-xpu Bump 2026-12-16T21:31:44.0010296Z   HELM4_VERSION: v4.3.1
+Bump vllm-xpu Bump 2026-12-16T21:31:44.0010491Z   SHELLCHECK_VERSION: v0.11.0
+Bump vllm-xpu Bump 2026-12-16T21:31:44.0010699Z   PACKAGING_VERSION: 26.3
+Bump vllm-xpu Bump 2026-12-16T21:31:44.0010894Z   PYYAML_VERSION: 6.0.3
+Bump vllm-xpu Bump 2026-12-16T21:31:44.0013160Z   GH_TOKEN: ***
+Bump vllm-xpu Bump 2026-12-16T21:31:44.0013426Z   VLLM_RECIPES_PYTHON: /home/runner/work/_temp/venv/bin/python
+Bump vllm-xpu Bump 2026-12-16T21:31:44.0013704Z ##[endgroup]
+Bump vllm-xpu Bump 2026-12-16T21:31:49.0421723Z hack/bump: scripts/images-lock update --only: 6d4c090c83c2bd8c5b02423c63aa4dabd41837fe641fe3b
+Bump vllm-xpu Bump 2026-12-16T21:31:49.0422470Z docker.io/langfuse/langfuse:3.173.0 sha256:dd9874fb6a29aa6b3070754760876b42d0e440bb34537d7196d51bc15abb0068
+Bump vllm-xpu Bump 2026-12-16T21:31:49.0423069Z docker.io/langfuse/langfuse-worker:3.173.0 sha256:5e7a487540a61b2c419e869684915839b412fa46aaaf0fd43022f25f8875ba4f
+Bump vllm-xpu Bump 2026-12-16T21:31:49.0423640Z docker.io/library/busybox:1.36 sha256:73aaf090f3d85aa34ee199857f03fa3a95c8ede2ffd4cc2cdb5b94e566b11662
+Bump vllm-xpu Bump 2026-12-16T21:31:49.0424512Z images-lock: docker.io/library/busybox:1.38: the repo pins sha256:a46257e06c82ad85242d0d38077d0a52d9896389ca60a1a59d3463db586e5fa4 but the registry serves sha256:850f8d5ddea5167d5818f023fbbf809d9dcffc9d3c844e597e26b27b401ab7d5
+Bump vllm-xpu Bump 2026-12-16T21:31:49.0589194Z ##[error]Process completed with exit code 1.
+Bump vllm-cpu Bump ﻿2026-12-16T21:31:02.7826620Z ##[group]Run out="$RUNNER_TEMP/out"
+Bump vllm-cpu Bump 2026-12-16T21:31:02.7826943Z ^[[36;1mout="$RUNNER_TEMP/out"^[[0m
+Bump vllm-cpu Bump 2026-12-16T21:31:02.7827228Z ^[[36;1mmkdir -p "$out"^[[0m
+Bump vllm-cpu Bump 2026-12-16T21:31:02.7827692Z ^[[36;1mcase "$REASON" in ''|known-issue:*) ;; *) echo "::error::reason must be empty or known-issue:<id>"; exit 2;; esac^[[0m
+Bump vllm-cpu Bump 2026-12-16T21:31:02.7828218Z ^[[36;1m"$RUNNER_TEMP/venv/bin/python" hack/bump "$GROUP" ${REASON:+--reason "$REASON"} \^[[0m
+Bump vllm-cpu Bump 2026-12-16T21:31:02.7829020Z ^[[36;1m  --summary "$out/summary.json" --body "$out/body.md"^[[0m
+Bump vllm-cpu Bump 2026-12-16T21:31:02.7829298Z ^[[36;1mgit add -A^[[0m
+Bump vllm-cpu Bump 2026-12-16T21:31:02.7829610Z ^[[36;1mgit diff --cached --binary > "$out/bump.patch"^[[0m
+Bump vllm-cpu Bump 2026-12-16T21:31:02.7829949Z ^[[36;1mki=$(jq -r '.followup // empty' "$out/summary.json")^[[0m
+Bump vllm-cpu Bump 2026-12-16T21:31:02.7830250Z ^[[36;1mif [ -n "$ki" ]; then^[[0m
+Bump vllm-cpu Bump 2026-12-16T21:31:02.7830621Z ^[[36;1m  git -c user.name=freshness -c user.email=freshness@localhost commit -qm bump^[[0m
+Bump vllm-cpu Bump 2026-12-16T21:31:02.7831090Z ^[[36;1m  "$RUNNER_TEMP/venv/bin/python" hack/bump --remove-workaround "$ki" --body "$out/followup.md"^[[0m
+Bump vllm-cpu Bump 2026-12-16T21:31:02.7831592Z ^[[36;1m  git add -A^[[0m
+Bump vllm-cpu Bump 2026-12-16T21:31:02.7831844Z ^[[36;1m  git diff --cached --binary > "$out/followup.patch"^[[0m
+Bump vllm-cpu Bump 2026-12-16T21:31:02.7832153Z ^[[36;1mfi^[[0m
+Bump vllm-cpu Bump 2026-12-16T21:31:02.7853341Z shell: /usr/bin/bash -e {0}
+Bump vllm-cpu Bump 2026-12-16T21:31:02.7853657Z env:
+Bump vllm-cpu Bump 2026-12-16T21:31:02.7853862Z   GROUP: vllm-cpu
+Bump vllm-cpu Bump 2026-12-16T21:31:02.7854103Z   REASON: 
+Bump vllm-cpu Bump 2026-12-16T21:31:02.7854338Z   PROMETHEUS_VERSION: 3.16.0
+Bump vllm-cpu Bump 2026-12-16T21:31:02.7854694Z   PROMETHEUS_SHA256: 68727009472a2c02e1ff7f062fd5b3e637285bffc8fc2d340c76fb449d6e0f34
+Bump vllm-cpu Bump 2026-12-16T21:31:02.7855123Z   KUBECONFORM_VERSION: v0.8.0
+Bump vllm-cpu Bump 2026-12-16T21:31:02.7855461Z   KUBECONFORM_SHA256: 9bc2bffbf71f261128533edaf912153948b7ff238f9a531ae6d34466ec287883
+Bump vllm-cpu Bump 2026-12-16T21:31:02.7856048Z   KUBECONFORM_IMAGE: ghcr.io/yannh/kubeconform:v0.8.0@sha256:faffaf43f95aa6425306e1ab8d6fcad72acb9049158f38e574c085ea1ec0f64e
+Bump vllm-cpu Bump 2026-12-16T21:31:02.7856491Z   CHROME_VERSION: 157.0.8103.78
+Bump vllm-cpu Bump 2026-12-16T21:31:02.7856732Z   JSONSCHEMA_VERSION: 4.26.0
+Bump vllm-cpu Bump 2026-12-16T21:31:02.7857038Z   HELM4_VERSION: v4.3.1
+Bump vllm-cpu Bump 2026-12-16T21:31:02.7857272Z   SHELLCHECK_VERSION: v0.11.0
+Bump vllm-cpu Bump 2026-12-16T21:31:02.7857517Z   PACKAGING_VERSION: 26.3
+Bump vllm-cpu Bump 2026-12-16T21:31:02.7857768Z   PYYAML_VERSION: 6.0.3
+Bump vllm-cpu Bump 2026-12-16T21:31:02.7859946Z   GH_TOKEN: ***
+Bump vllm-cpu Bump 2026-12-16T21:31:02.7860235Z   VLLM_RECIPES_PYTHON: /home/runner/work/_temp/venv/bin/python
+Bump vllm-cpu Bump 2026-12-16T21:31:02.7860531Z ##[endgroup]
+Bump vllm-cpu Bump 2026-12-16T21:31:06.2929172Z hack/bump: scripts/images-lock update --only: 6d4c090c83c2bd8c5b02423c63aa4dabd41837fe641fe3b
+Bump vllm-cpu Bump 2026-12-16T21:31:06.2929926Z docker.io/langfuse/langfuse:3.173.0 sha256:dd9874fb6a29aa6b3070754760876b42d0e440bb34537d7196d51bc15abb0068
+Bump vllm-cpu Bump 2026-12-16T21:31:06.2930743Z docker.io/langfuse/langfuse-worker:3.173.0 sha256:5e7a487540a61b2c419e869684915839b412fa46aaaf0fd43022f25f8875ba4f
+Bump vllm-cpu Bump 2026-12-16T21:31:06.2931484Z docker.io/library/busybox:1.36 sha256:73aaf090f3d85aa34ee199857f03fa3a95c8ede2ffd4cc2cdb5b94e566b11662
+Bump vllm-cpu Bump 2026-12-16T21:31:06.2932393Z images-lock: docker.io/library/busybox:1.38: the repo pins sha256:a46257e06c82ad85242d0d38077d0a52d9896389ca60a1a59d3463db586e5fa4 but the registry serves sha256:850f8d5ddea5167d5818f023fbbf809d9dcffc9d3c844e597e26b27b401ab7d5
+Bump vllm-cpu Bump 2026-12-16T21:31:06.3110688Z ##[error]Process completed with exit code 1.
 ```
 </details>
 
 Re-dispatched `freshness.yml` on main once after this run; a further re-dispatch happens only after a new failed scheduled run.
-<!-- watchdog:dispatched=49755979014 -->
+<!-- watchdog:dispatched=49906529645 -->
 
 ## `stale:canary.yml`: no successful scheduled run within 30 h
 
