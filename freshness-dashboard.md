@@ -1,13 +1,13 @@
 # Freshness dashboard
 
-Updated 2026-12-16 21:39 UTC by the Freshness workflow (`hack/pins report`). Every pin of class ours or eat-stock in `pins/registry.toml` against its upstream's newest stable release.
+Updated 2026-12-16 22:07 UTC by the Freshness workflow (`hack/pins report`). Every pin of class ours or eat-stock in `pins/registry.toml` against its upstream's newest stable release.
 
 ## Open alarms
 
 blind-spot:cuda-test-image
 blind-spot:dlstreamer
 blind-spot:k3s
-blind-spot:llama-cpp
+blind-spot:npu-umd
 blind-spot:ovms
 bot-pr-stuck
 ci-missing
@@ -15,6 +15,7 @@ red:canary.yml
 red:freshness.yml
 stale:canary.yml
 stale:freshness.yml
+stale:watchdog.yml
 
 ## Pins behind (55)
 
@@ -31,10 +32,10 @@ stale:freshness.yml
 | examples | `examples-crewai` | `1.15.40` | `1.15.52` | patch | 2026-12-11 | 5d |
 | examples | `examples-langchain-core` | `1.8.0` | `1.9.5` | minor | 2026-12-14 | 2d |
 | examples | `examples-langchain-openai` | `1.7.4` | `1.8.10` | minor | 2026-12-14 | 2d |
-| examples | `examples-langgraph` | `1.2.20` | `1.3.4` | minor | 2026-12-16 | 3h |
+| examples | `examples-langgraph` | `1.2.20` | `1.3.4` | minor | 2026-12-16 | 4h |
 | examples | `examples-llama-index-core` | `0.14.25` | `0.14.26` | patch | 2026-11-13 | 32d |
 | examples | `examples-llama-index-llms-openai-like` | `0.8.1` | `0.9.0` | minor | 2026-11-14 | 32d |
-| examples | `examples-openai` | `3.49.0` | `3.71.0` | minor | 2026-12-16 | 14h |
+| examples | `examples-openai` | `3.49.0` | `3.71.0` | minor | 2026-12-16 | 15h |
 | examples | `examples-openai-agents` | `0.24.0` | `0.27.0` | minor | 2026-12-09 | 7d |
 | examples | `image:examples:ghcr.io/berriai/litellm:v1.109.1` | `v1.109.1` | `v1.114.0` | minor | ? | ? |
 | examples | `image:examples:pgvector/pgvector:0.8.7-pg18-trixie` | `0.8.7-pg18-trixie` | `1.0.0-pg18-trixie` | major | 2026-12-08 | 8d |
@@ -50,9 +51,9 @@ stale:freshness.yml
 | host-intel | `linux-tools` | `7.3.4` | `7.3.9` | patch | ? | ? |
 | host-intel | `npu-driver` | `1.38.0` | `1.39.1` | minor | 2026-11-19 | 27d |
 | images | `image:images:ollama/ollama:0.40.16` | `0.40.16` | `0.40.22` | patch | 2026-12-11 | 5d |
-| images | `ubuntu-node-base` | `26.04` | `27.04` | line | 2026-12-16 | 14h |
+| images | `ubuntu-node-base` | `26.04` | `27.04` | line | 2026-12-16 | 15h |
 | intel-plugins | `intel-device-plugins` | `0.37.1` | `0.37.3` | patch | 2026-12-01 | 15d |
-| llama-cpp | `llama-cpp` | `v0.9.0` | `v1.2.0` | major | 2026-12-16 | 10h |
+| llama-cpp | `llama-cpp` | `v0.9.0` | `v1.2.0` | major | 2026-12-16 | 11h |
 | npu-umd | `npu-umd` | `2026.4.1` | `2026.5.1` | minor | 2026-12-09 | 7d |
 | nri | `nri-balloons` | `v0.15.1` | `v0.15.2` | patch | ? | ? |
 | nvctk | `nvctk` | `1.20.2-1` | `1.20.3-1` | patch | ? | ? |
@@ -67,7 +68,7 @@ stale:freshness.yml
 | telemetry | `prometheus` | `v3.16.0` | `v3.17.0` | minor | 2026-12-11 | 5d |
 | tools | `ci-chrome` | `157.0.8103.78` | `159.0.8154.107` | major | ? | ? |
 | tools | `ci-helm4` | `v4.3.1` | `v4.3.3` | patch | 2026-12-06 | 9d |
-| tools | `ci-packaging` | `26.3` | `26.4` | minor | 2026-11-23 | 22d |
+| tools | `ci-packaging` | `26.3` | `26.4` | minor | 2026-11-23 | 23d |
 | tools | `ci-pyyaml` | `6.0.3` | `6.0.5` | patch | 2026-12-15 | 1d |
 | tools | `ci-shellcheck` | `v0.11.0` | `v0.12.0` | minor | 2026-12-03 | 13d |
 | tools | `helm` | `v3.22.1` | `v3.22.2` | patch | 2026-12-06 | 9d |
