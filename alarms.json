@@ -94,13 +94,5 @@
     "updated_at": "2026-12-15T12:47:04Z",
     "notified_at": "2026-12-15T12:47:04Z",
     "acked": false
-  },
-  "stale:bot-sweep.yml": {
-    "title": "no successful scheduled run within 7 h",
-    "body": "`bot-sweep.yml` (cron `13 * * * *`, every 1 h) has no successful scheduled run within 7 h (period + 6 h).\n\nLast successful scheduled run: https://github.com/88plug/k3d-gpu/actions/runs/49542041196 at 2026-12-15T12:39:43Z\n\nA scheduled run that never starts leaves no red run: check the workflow is enabled and that its last runs were not skipped.",
-    "opened_at": "2026-12-15T23:43:44Z",
-    "updated_at": "2026-12-15T23:43:44Z",
-    "notified_at": "2026-12-15T23:43:44Z",
-    "acked": false
   }
 }
