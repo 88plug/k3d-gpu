@@ -86,5 +86,13 @@
     "updated_at": "2026-12-16T21:40:15Z",
     "notified_at": "2026-12-16T21:40:15Z",
     "acked": false
+  },
+  "blind-spot:npu-umd": {
+    "title": "npu-umd is 7d behind upstream with no open PR",
+    "body": "Pin `npu-umd` (group npu-umd) is at 2026.4.1; upstream 2026.5.1 was published 2026-12-09T14:46:24Z (7d ago, limit 7 days). No autobump/npu-umd PR is open: the bumper is not moving it. Check the Freshness run's bump job for this group.",
+    "opened_at": "2026-12-16T21:40:24Z",
+    "updated_at": "2026-12-16T21:40:24Z",
+    "notified_at": "2026-12-16T21:40:24Z",
+    "acked": false
   }
 }

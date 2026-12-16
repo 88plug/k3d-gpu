@@ -5,7 +5,7 @@ alarms.json, rendered here. A new alarm, or a new text, notifies @88plug by a co
 on main (again every 24 h while it stays open), and the `ci-alarm` commit status on main's newest
 commit is red while any alarm is open. `hack/ci_alarm ack <key>` marks one read.
 
-Updated 2026-12-16T21:40:20Z. 11 open.
+Updated 2026-12-16T21:40:24Z. 12 open.
 
 ## `blind-spot:cuda-test-image`: cuda-test-image is 7d behind upstream with no open PR
 
@@ -30,6 +30,12 @@ Pin `k3s` (group k3s) is at v1.37.2-k3s1; upstream v1.37.3-k3s1 was published 20
 Opened 2026-12-11T15:54:39Z, updated 2026-12-16T09:09:10Z.
 
 Pin `llama-cpp` (group llama-cpp) is at v0.9.0; upstream v1.1.1 was published 2026-12-04T08:21:49Z (12d ago, limit 7 days). No autobump/llama-cpp PR is open: the bumper is not moving it. Check the Freshness run's bump job for this group.
+
+## `blind-spot:npu-umd`: npu-umd is 7d behind upstream with no open PR
+
+Opened 2026-12-16T21:40:24Z, updated 2026-12-16T21:40:24Z.
+
+Pin `npu-umd` (group npu-umd) is at 2026.4.1; upstream 2026.5.1 was published 2026-12-09T14:46:24Z (7d ago, limit 7 days). No autobump/npu-umd PR is open: the bumper is not moving it. Check the Freshness run's bump job for this group.
 
 ## `blind-spot:ovms`: ovms is 6d behind upstream with no open PR
 
