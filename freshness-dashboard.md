@@ -1,6 +1,6 @@
 # Freshness dashboard
 
-Updated 2026-12-16 09:08 UTC by the Freshness workflow (`hack/pins report`). Every pin of class ours or eat-stock in `pins/registry.toml` against its upstream's newest stable release.
+Updated 2026-12-16 09:35 UTC by the Freshness workflow (`hack/pins report`). Every pin of class ours or eat-stock in `pins/registry.toml` against its upstream's newest stable release.
 
 ## Open alarms
 
@@ -15,6 +15,7 @@ red:canary.yml
 red:freshness.yml
 stale:canary.yml
 stale:freshness.yml
+stale:watchdog.yml
 
 ## Pins behind (56)
 
@@ -65,7 +66,7 @@ stale:freshness.yml
 | ppa | `ppa-media` | `26.4.1-1~ppa1` | `26.4.3-1~ppa1` | patch | ? | ? |
 | sglang | `sglang-xeon` | `v0.5.23` | `v1.0.0` | major | 2026-12-01 | 15d |
 | telemetry | `dcgm-exporter` | `4.7.0-4.9.0` | `4.8.0-4.10.0` | minor | ? | ? |
-| telemetry | `prometheus` | `v3.16.0` | `v3.17.0` | minor | 2026-12-11 | 4d |
+| telemetry | `prometheus` | `v3.16.0` | `v3.17.0` | minor | 2026-12-11 | 5d |
 | tools | `ci-chrome` | `157.0.8103.78` | `159.0.8154.107` | major | ? | ? |
 | tools | `ci-helm4` | `v4.3.1` | `v4.3.3` | patch | 2026-12-06 | 9d |
 | tools | `ci-packaging` | `26.3` | `26.4` | minor | 2026-11-23 | 22d |
@@ -74,7 +75,7 @@ stale:freshness.yml
 | tools | `helm` | `v3.22.1` | `v3.22.2` | patch | 2026-12-06 | 9d |
 | tools | `kubectl` | `v1.37.2` | `v1.37.4` | patch | ? | ? |
 | vllm-cpu | `vllm-cpu` | `v0.32.0` | `v0.35.0` | minor | 2026-12-08 | 7d |
-| vllm-recipes | `vllm-recipes` | `294a6d27809e3b6543554214a8d99116bd7d13dd` | `5302ce0ece549945b8ce1a5c72b1e612de5b9fec` | revision | ? | ? |
+| vllm-recipes | `vllm-recipes` | `294a6d27809e3b6543554214a8d99116bd7d13dd` | `7085bc2f670ed619337edb420d84384870520416` | revision | ? | ? |
 | vllm-xpu | `vllm-xpu` | `v0.33.0` | `v0.35.0` | minor | 2026-12-08 | 8d |
 
 ### Not resolved (4)
