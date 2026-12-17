@@ -1,6 +1,6 @@
 # Freshness dashboard
 
-Updated 2026-12-17 22:44 UTC by the Freshness workflow (`hack/pins report`). Every pin of class ours or eat-stock in `pins/registry.toml` against its upstream's newest stable release.
+Updated 2026-12-17 23:11 UTC by the Freshness workflow (`hack/pins report`). Every pin of class ours or eat-stock in `pins/registry.toml` against its upstream's newest stable release.
 
 ## Open alarms
 
@@ -47,7 +47,7 @@ stale:freshness.yml
 | gguf-convert-pip | `gguf-transformers` | `5.23.0` | `5.27.1` | minor | 2026-12-11 | 6d |
 | hf-console-fallback | `hf-gemma4-26b-int4-ov` | `7b3cbc98e24a9946e561f82c752ae26cd53fc660` | `839507750c8389163331802323ab0d7d5e8a3d27` | revision | 2026-12-14 | 3d |
 | host-intel | `compute-runtime` | `26.40.40196.8` | `26.44.40734.8` | minor | 2026-11-26 | 21d |
-| host-intel | `level-zero` | `1.35.0` | `1.37.0` | minor | 2026-12-07 | 9d |
+| host-intel | `level-zero` | `1.35.0` | `1.37.0` | minor | 2026-12-07 | 10d |
 | host-intel | `linux-tools` | `7.3.4` | `7.3.9` | patch | ? | ? |
 | host-intel | `npu-driver` | `1.38.0` | `1.39.1` | minor | 2026-11-19 | 28d |
 | images | `image:images:ollama/ollama:0.40.16` | `0.40.16` | `0.40.23` | patch | 2026-12-16 | 23h |
@@ -58,8 +58,8 @@ stale:freshness.yml
 | npu-umd | `npu-umd` | `2026.4.1` | `2026.5.1` | minor | 2026-12-09 | 8d |
 | nri | `nri-balloons` | `v0.15.1` | `v0.15.2` | patch | ? | ? |
 | nvctk | `nvctk` | `1.20.2-1` | `1.20.3-1` | patch | ? | ? |
-| opt-in-manifests | `agent-sandbox` | `v1.0.12` | `v1.0.15` | patch | 2026-12-17 | 2h |
-| opt-in-manifests | `open-webui` | `v0.13.4` | `v0.14.1` | minor | 2026-12-17 | 13h |
+| opt-in-manifests | `agent-sandbox` | `v1.0.12` | `v1.0.15` | patch | 2026-12-17 | 3h |
+| opt-in-manifests | `open-webui` | `v0.13.4` | `v0.14.1` | minor | 2026-12-17 | 14h |
 | packaging-images | `image:packaging-images:ghcr.io/homebrew/brew:7.0.13` | `7.0.13` | `7.0.21` | patch | ? | ? |
 | packaging-images | `image:packaging-images:goreleaser/nfpm:v2.49.0` | `v2.49.0` | `v2.49.2` | patch | 2026-12-12 | 5d |
 | packaging-images | `image:packaging-images:nixos/nix:2.35.6` | `2.35.6` | `2.36.1` | minor | 2026-12-13 | 4d |
@@ -73,10 +73,10 @@ stale:freshness.yml
 | tools | `ci-packaging` | `26.3` | `26.4` | minor | 2026-11-23 | 24d |
 | tools | `ci-pyyaml` | `6.0.3` | `6.0.5` | patch | 2026-12-15 | 2d |
 | tools | `ci-shellcheck` | `v0.11.0` | `v0.12.0` | minor | 2026-12-03 | 14d |
-| tools | `helm` | `v3.22.1` | `v3.22.2` | patch | 2026-12-06 | 10d |
+| tools | `helm` | `v3.22.1` | `v3.22.2` | patch | 2026-12-06 | 11d |
 | tools | `kubectl` | `v1.37.2` | `v1.38.0` | minor | ? | ? |
 | vllm-cpu | `vllm-cpu` | `v0.32.0` | `v0.35.0` | minor | 2026-12-08 | 9d |
-| vllm-recipes | `vllm-recipes` | `294a6d27809e3b6543554214a8d99116bd7d13dd` | `e02f7d43caff3ddae184ae3e9c38ec5067b43d00` | revision | ? | ? |
+| vllm-recipes | `vllm-recipes` | `294a6d27809e3b6543554214a8d99116bd7d13dd` | `6578b08e9763b0587297234f99765c63063c9c63` | revision | ? | ? |
 | vllm-xpu | `vllm-xpu` | `v0.33.0` | `v0.35.0` | minor | 2026-12-08 | 9d |
 
 ### Not resolved (4)
