@@ -1,6 +1,6 @@
 # Freshness dashboard
 
-Updated 2026-12-17 06:33 UTC by the Freshness workflow (`hack/pins report`). Every pin of class ours or eat-stock in `pins/registry.toml` against its upstream's newest stable release.
+Updated 2026-12-17 06:59 UTC by the Freshness workflow (`hack/pins report`). Every pin of class ours or eat-stock in `pins/registry.toml` against its upstream's newest stable release.
 
 ## Open alarms
 
@@ -31,7 +31,7 @@ stale:freshness.yml
 | examples | `examples-crewai` | `1.15.40` | `1.15.52` | patch | 2026-12-11 | 5d |
 | examples | `examples-langchain-core` | `1.8.0` | `1.9.5` | minor | 2026-12-14 | 2d |
 | examples | `examples-langchain-openai` | `1.7.4` | `1.8.10` | minor | 2026-12-14 | 2d |
-| examples | `examples-langgraph` | `1.2.20` | `1.3.4` | minor | 2026-12-16 | 12h |
+| examples | `examples-langgraph` | `1.2.20` | `1.3.4` | minor | 2026-12-16 | 13h |
 | examples | `examples-llama-index-core` | `0.14.25` | `0.14.26` | patch | 2026-11-13 | 33d |
 | examples | `examples-llama-index-llms-openai-like` | `0.8.1` | `0.9.0` | minor | 2026-11-14 | 33d |
 | examples | `examples-openai` | `3.49.0` | `3.72.0` | minor | 2026-12-16 | 8h |
@@ -52,7 +52,7 @@ stale:freshness.yml
 | images | `image:images:ollama/ollama:0.40.16` | `0.40.16` | `0.40.23` | patch | 2026-12-16 | 7h |
 | images | `ubuntu-node-base` | `26.04` | `27.04` | line | 2026-12-16 | 23h |
 | intel-plugins | `intel-device-plugins` | `0.37.1` | `0.37.3` | patch | 2026-12-01 | 15d |
-| llama-cpp | `llama-cpp` | `v0.9.0` | `v1.2.0` | major | 2026-12-16 | 19h |
+| llama-cpp | `llama-cpp` | `v0.9.0` | `v1.2.0` | major | 2026-12-16 | 20h |
 | npu-umd | `npu-umd` | `2026.4.1` | `2026.5.1` | minor | 2026-12-09 | 7d |
 | nri | `nri-balloons` | `v0.15.1` | `v0.15.2` | patch | ? | ? |
 | nvctk | `nvctk` | `1.20.2-1` | `1.20.3-1` | patch | ? | ? |
