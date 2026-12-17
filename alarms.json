@@ -56,11 +56,11 @@
     "acked": false
   },
   "blind-spot:ovms": {
-    "title": "ovms is 7d behind upstream with no open PR",
-    "body": "Pin `ovms` (group ovms) is at 2026.4.1; upstream 2026.5.1 was published 2026-12-09T14:46:24Z (7d ago, limit 72 h). No autobump/ovms PR is open: the bumper is not moving it. Check the Freshness run's bump job for this group.",
+    "title": "ovms is 8d behind upstream with no open PR",
+    "body": "Pin `ovms` (group ovms) is at 2026.4.1; upstream 2026.5.1 was published 2026-12-09T14:46:24Z (8d ago, limit 72 h). No autobump/ovms PR is open: the bumper is not moving it. Check the Freshness run's bump job for this group.",
     "opened_at": "2026-12-13T05:08:54Z",
-    "updated_at": "2026-12-16T21:40:28Z",
-    "notified_at": "2026-12-16T21:40:28Z",
+    "updated_at": "2026-12-17T22:44:29Z",
+    "notified_at": "2026-12-17T22:44:29Z",
     "acked": false
   },
   "blind-spot:dlstreamer": {
