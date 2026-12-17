@@ -47,14 +47,6 @@
     "notified_at": "2026-12-17T13:06:18Z",
     "acked": false
   },
-  "blind-spot:k3s": {
-    "title": "k3s is 14d behind upstream with no open PR",
-    "body": "Pin `k3s` (group k3s) is at v1.37.2-k3s1; upstream v1.37.3-k3s1 was published 2026-12-02T20:32:23Z (14d ago, limit 72 h). No autobump/k3s PR is open: the bumper is not moving it. Check the Freshness run's bump job for this group.",
-    "opened_at": "2026-12-05T21:10:12Z",
-    "updated_at": "2026-12-16T21:40:20Z",
-    "notified_at": "2026-12-16T21:40:20Z",
-    "acked": false
-  },
   "blind-spot:cuda-test-image": {
     "title": "cuda-test-image is 7d behind upstream with no open PR",
     "body": "Pin `cuda-test-image` (group cuda-test) is at 13.5.0; upstream 13.5.1 was published 2026-12-09T19:02:56.397518Z (7d ago, limit 72 h). No autobump/cuda-test PR is open: the bumper is not moving it. Check the Freshness run's bump job for this group.",
