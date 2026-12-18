@@ -5,13 +5,13 @@ alarms.json, rendered here. A new alarm, or a new text, notifies @88plug by a co
 on main (again every 24 h while it stays open), and the `ci-alarm` commit status on main's newest
 commit is red while any alarm is open. `hack/ci_alarm ack <key>` marks one read.
 
-Updated 2026-12-18T16:22:26Z. 10 open.
+Updated 2026-12-18T22:41:40Z. 10 open.
 
-## `blind-spot:cuda-test-image`: cuda-test-image is 8d behind upstream with no open PR
+## `blind-spot:cuda-test-image`: cuda-test-image is 9d behind upstream with no open PR
 
-Opened 2026-12-13T05:08:45Z, updated 2026-12-17T22:44:17Z.
+Opened 2026-12-13T05:08:45Z, updated 2026-12-18T22:41:40Z.
 
-Pin `cuda-test-image` (group cuda-test) is at 13.5.0; upstream 13.5.1 was published 2026-12-09T19:02:56.397518Z (8d ago, limit 72 h). No autobump/cuda-test PR is open: the bumper is not moving it. Check the Freshness run's bump job for this group.
+Pin `cuda-test-image` (group cuda-test) is at 13.5.0; upstream 13.5.1 was published 2026-12-09T19:02:56.397518Z (9d ago, limit 72 h). No autobump/cuda-test PR is open: the bumper is not moving it. Check the Freshness run's bump job for this group.
 
 ## `blind-spot:dlstreamer`: dlstreamer is 11d behind upstream with no open PR
 
