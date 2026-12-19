@@ -1,6 +1,6 @@
 # Freshness dashboard
 
-Updated 2026-12-19 05:55 UTC by the Freshness workflow (`hack/pins report`). Every pin of class ours or eat-stock in `pins/registry.toml` against its upstream's newest stable release.
+Updated 2026-12-19 06:24 UTC by the Freshness workflow (`hack/pins report`). Every pin of class ours or eat-stock in `pins/registry.toml` against its upstream's newest stable release.
 
 ## Open alarms
 
@@ -21,23 +21,23 @@ stale:freshness.yml
 |---|---|---|---|---|---|---|
 | convert-pins | `convert-pins` | `2.2.0` | `2.4.1` | minor | ? | ? |
 | cuda-test | `cuda-test-image` | `13.5.0` | `13.5.1` | patch | 2026-12-09 | 9d |
-| devcontainer | `dev-hadolint` | `2.15.1` | `2.17.0` | minor | 2026-12-18 | 13h |
+| devcontainer | `dev-hadolint` | `2.15.1` | `2.17.0` | minor | 2026-12-18 | 14h |
 | devcontainer | `dev-helm` | `4.3.2` | `4.3.3` | patch | 2026-12-06 | 12d |
 | devcontainer | `dev-shellcheck` | `0.11.0` | `0.12.0` | minor | 2026-12-03 | 16d |
 | dlstreamer | `dlstreamer` | `2026.2.0` | `2026.3.0` | minor | 2026-12-07 | 11d |
 | docs-build | `docs-mkdocs-material` | `9.8.2` | `9.8.3` | patch | 2026-12-17 | 1d |
 | docs-build | `docs-pymdown-extensions` | `13.1.2` | `14.0` | major | 2026-12-13 | 5d |
-| docs-build | `image:docs-build:python:3.15.2-slim` | `3.15.2-slim` | `3.15.3-slim` | patch | 2026-12-19 | 0h |
+| docs-build | `image:docs-build:python:3.15.2-slim` | `3.15.2-slim` | `3.15.3-slim` | patch | 2026-12-19 | 1h |
 | examples | `cert-manager` | `v1.21.3` | `v1.22.0` | minor | 2026-12-17 | 1d |
-| examples | `examples-crewai` | `1.15.40` | `1.15.54` | patch | 2026-12-19 | 4h |
+| examples | `examples-crewai` | `1.15.40` | `1.15.54` | patch | 2026-12-19 | 5h |
 | examples | `examples-langchain-core` | `1.8.0` | `1.9.5` | minor | 2026-12-14 | 4d |
 | examples | `examples-langchain-openai` | `1.7.4` | `1.8.11` | minor | 2026-12-17 | 1d |
-| examples | `examples-langgraph` | `1.2.20` | `1.3.5` | minor | 2026-12-18 | 13h |
+| examples | `examples-langgraph` | `1.2.20` | `1.3.5` | minor | 2026-12-18 | 14h |
 | examples | `examples-llama-index-core` | `0.14.25` | `0.14.26` | patch | 2026-11-13 | 35d |
 | examples | `examples-llama-index-llms-openai-like` | `0.8.1` | `0.9.0` | minor | 2026-11-14 | 35d |
 | examples | `examples-mcp` | `2.3.0` | `2.4.0` | minor | 2026-12-18 | 6h |
 | examples | `examples-openai` | `3.49.0` | `3.74.1` | minor | 2026-12-18 | 8h |
-| examples | `examples-openai-agents` | `0.24.0` | `0.28.0` | minor | 2026-12-18 | 12h |
+| examples | `examples-openai-agents` | `0.24.0` | `0.28.0` | minor | 2026-12-18 | 13h |
 | examples | `image:examples:ghcr.io/berriai/litellm:v1.109.1` | `v1.109.1` | `v1.114.2` | minor | ? | ? |
 | examples | `image:examples:pgvector/pgvector:0.8.7-pg18-trixie` | `0.8.7-pg18-trixie` | `1.0.0-pg18-trixie` | major | 2026-12-08 | 10d |
 | examples | `image:examples:redis:8.10.3` | `8.10.3` | `8.12.2` | minor | 2026-12-11 | 8d |
@@ -60,7 +60,7 @@ stale:freshness.yml
 | nri | `nri-balloons` | `v0.15.1` | `v0.15.2` | patch | ? | ? |
 | nvctk | `nvctk` | `1.20.2-1` | `1.20.3-1` | patch | ? | ? |
 | opt-in-manifests | `agent-sandbox` | `v1.0.12` | `v1.0.15` | patch | 2026-12-17 | 1d |
-| opt-in-manifests | `open-webui` | `v0.13.4` | `v0.14.3` | minor | 2026-12-18 | 12h |
+| opt-in-manifests | `open-webui` | `v0.13.4` | `v0.14.3` | minor | 2026-12-18 | 13h |
 | packaging-images | `image:packaging-images:ghcr.io/homebrew/brew:7.0.13` | `7.0.13` | `7.0.21` | patch | ? | ? |
 | packaging-images | `image:packaging-images:goreleaser/nfpm:v2.49.0` | `v2.49.0` | `v2.49.2` | patch | 2026-12-12 | 7d |
 | packaging-images | `image:packaging-images:nixos/nix:2.35.6` | `2.35.6` | `2.36.1` | minor | 2026-12-13 | 5d |
