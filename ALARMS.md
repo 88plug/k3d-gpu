@@ -5,7 +5,7 @@ alarms.json, rendered here. A new alarm, or a new text, notifies @88plug by a co
 on main (again every 24 h while it stays open), and the `ci-alarm` commit status on main's newest
 commit is red while any alarm is open. `hack/ci_alarm ack <key>` marks one read.
 
-Updated 2026-12-19T08:38:40Z. 10 open.
+Updated 2026-12-19T09:37:52Z. 10 open.
 
 ## `blind-spot:cuda-test-image`: cuda-test-image is 9d behind upstream with no open PR
 
@@ -57,83 +57,45 @@ A push made with GITHUB_TOKEN starts no workflow; the watchdog dispatched ci.yml
 
 ## `red:canary.yml`: scheduled run failure
 
-Opened 2026-11-30T14:20:27Z, updated 2026-12-18T13:30:19Z.
+Opened 2026-11-30T14:20:27Z, updated 2026-12-19T09:37:52Z.
 
 The latest scheduled run of `canary.yml` failed.
 
-Run: https://github.com/88plug/k3d-gpu/actions/runs/50271056186
-Conclusion: **failure**, created 2026-12-18T09:56:43Z, commit 4d2f2e7209f39de6fcb39e2883860d252f41ae06
+Run: https://github.com/88plug/k3d-gpu/actions/runs/50471221428
+Conclusion: **failure**, created 2026-12-19T09:32:34Z, commit 4d2f2e7209f39de6fcb39e2883860d252f41ae06
 Failed jobs: Surface (gaudi-vllm), Report
 Hint: no known signature matched
 
-<details><summary>Last 60 lines of the failed log</summary>
+<details><summary>Last 22 lines of the failed log</summary>
 
 ```text
-Report UNKNOWN STEP 2026-12-18T10:06:23.6186308Z ^[[36;1m  --out canary-result.json --summary "$GITHUB_STEP_SUMMARY" --github-output "$GITHUB_OUTPUT" || rc=$?^[[0m
-Report UNKNOWN STEP 2026-12-18T10:06:23.6187085Z ^[[36;1mecho "rc=$rc" >> "$GITHUB_OUTPUT"^[[0m
-Report UNKNOWN STEP 2026-12-18T10:06:23.6218886Z shell: /usr/bin/bash -e {0}
-Report UNKNOWN STEP 2026-12-18T10:06:23.6219446Z env:
-Report UNKNOWN STEP 2026-12-18T10:06:23.6228465Z   SELECTED: [{"id":"vllm-cpu","kind":"runtime","informational":false,"pinned_ref":"vllm/vllm-openai-cpu:v0.32.0@sha256:ffaba3989b9b96d95a576143c872a4110ce9800f5199b6a36eb27bdff1cbbe05"},{"id":"ovms-cpu","kind":"runtime","informational":false,"pinned_r
-Report UNKNOWN STEP 2026-12-18T10:06:23.6239224Z   SHA: 4d2f2e7209f39de6fcb39e2883860d252f41ae06
-Report UNKNOWN STEP 2026-12-18T10:06:23.6239922Z   REF: main
-Report UNKNOWN STEP 2026-12-18T10:06:23.6240448Z ##[endgroup]
-Report UNKNOWN STEP 2026-12-18T10:06:23.7169289Z ## Canary red: gaudi-vllm
-Report UNKNOWN STEP 2026-12-18T10:06:23.7169822Z 
-Report UNKNOWN STEP 2026-12-18T10:06:23.7170234Z | engine | kind | verdict | hard | exact | pinned | detail |
-Report UNKNOWN STEP 2026-12-18T10:06:23.7171042Z |---|---|---|---|---|---|---|
-Report UNKNOWN STEP 2026-12-18T10:06:23.7172734Z | vllm-cpu | runtime | pass | True | True | `vllm/vllm-openai-cpu:v0.32.0` | surface: 30 names checked (help); 54 tool and 38 reasoning parsers console/vllm-recipes.json lists for vLLM 0.32.0 checked; 4 chat templates in /vllm-workspace/examples; text
-Report UNKNOWN STEP 2026-12-18T10:06:23.7174542Z | ovms-cpu | runtime | pass | True | True | `openvino/model_server:2026.4.1-gpu` | text ' Paris. The capital of Italy is Rome'; ready after 4.1s, 10 stream chunks, version 2026.4.1 |
-Report UNKNOWN STEP 2026-12-18T10:06:23.7175934Z | llama-cpu | runtime | pass | True | True | `ghcr.io/ggml-org/llama.cpp:server-b12110` | surface: 29 names checked (help); text ' Paris. The capital of Italy is Rome'; ready after 2.0s, 9 stream chunks, version 12110 |
-Report UNKNOWN STEP 2026-12-18T10:06:23.7177844Z | eat-vllm-cpu (informational) | runtime | pass | True | True | `vllm/vllm-openai-cpu:v0.28.0` | surface: 8 names checked (help); 48 tool and 31 reasoning parsers console/vllm-recipes.json lists for vLLM 0.28.0 checked; 4 chat templates in /vllm-works
-Report UNKNOWN STEP 2026-12-18T10:06:23.7180509Z | node | node | pass | True | True | `rancher/k3s:v1.37.2-k3s1` | image built in 41s, cluster created in 10s, ready in 72s; 11 baked manifests, 11 DaemonSets, 8 pods up and steady for 20s |
-Report UNKNOWN STEP 2026-12-18T10:06:23.7182417Z | vllm-xpu | surface | pass | True | True | `vllm/vllm-openai-xpu:v0.33.0` | surface: 47 names checked (static), version 0.33.0+xpu; vllm serve --help=all did not run here (vllm serve --help=all exited 1: , kwargs), self_instance=s) File "/opt/venv/li
-Report UNKNOWN STEP 2026-12-18T10:06:23.7184822Z | llm-scaler | surface | pass | True | True | `intel/llm-scaler-vllm:1.5` | surface: 47 names checked (static), version 0.26.1.dev0+g568afb3a1.d20260907.xpu; vllm serve --help=all did not run here (vllm serve --help=all exited 1: , kwargs), self_insta
-Report UNKNOWN STEP 2026-12-18T10:06:23.7187512Z | gaudi-vllm | surface | fail | False | False | `vault.habana.ai/gaudi-docker/1.24.2/ubuntu24.04/habanalabs/vllm-0.30.0-ptupstream-2.13.0:1.24.2-481` | pull failed after 3 attempts: Error response from daemon: failed to resolve reference "vault.habana
-Report UNKNOWN STEP 2026-12-18T10:06:23.7189774Z | llama-sycl | surface | pass | True | True | `ghcr.io/ggml-org/llama.cpp:server-intel-b12110` | surface: 29 names checked (help), version 12110 |
-Report UNKNOWN STEP 2026-12-18T10:06:23.7191014Z | llama-vulkan | surface | pass | True | True | `ghcr.io/ggml-org/llama.cpp:server-vulkan-b12110` | surface: 29 names checked (help), version 12110 |
-Report UNKNOWN STEP 2026-12-18T10:06:23.7192065Z | llama-full | surface | pass | True | True | `ghcr.io/ggml-org/llama.cpp:full-b12110` | surface: 4 names checked (help), version 12110 |
-Report UNKNOWN STEP 2026-12-18T10:06:23.7193308Z | dlstreamer | surface | pass | True | True | `intel/dlstreamer:2026.2.0-ubuntu24` | surface: 22 names checked (gst-inspect), version 1.28.2; vapostproc registers only on a device: not checked |
-Report UNKNOWN STEP 2026-12-18T10:06:23.7194608Z | sglang-xeon | surface | pass | True | True | `lmsysorg/sglang:v0.5.23-xeon` | surface: 8 names checked (help), version 0.5.23; --tp is argparse's abbreviation of --tp-size |
-Report UNKNOWN STEP 2026-12-18T10:06:23.7195710Z | npu-umd | surface | pass | True | True | `openvino/model_server:2026.4.1-gpu` | surface: 34 names checked (help), version 2026.4.1 |
-Report UNKNOWN STEP 2026-12-18T10:06:23.7196724Z | ovms | surface | pass | True | True | `openvino/model_server:2026.4.1-gpu` | surface: 34 names checked (help), version 2026.4.1 |
-Report UNKNOWN STEP 2026-12-18T10:06:23.7197213Z 
-Report UNKNOWN STEP 2026-12-18T10:06:23.7197725Z Green means verdict pass with hard true. exact false (a golden mismatch) stays green but is not auto-merge evidence.
-Report UNKNOWN STEP 2026-12-18T10:06:23.7198247Z 
-Report UNKNOWN STEP 2026-12-18T10:06:23.7390152Z ##[group]Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
-Report UNKNOWN STEP 2026-12-18T10:06:23.7390892Z with:
-Report UNKNOWN STEP 2026-12-18T10:06:23.7391339Z   name: canary-result
-Report UNKNOWN STEP 2026-12-18T10:06:23.7391908Z   path: canary-result.json
-Report UNKNOWN STEP 2026-12-18T10:06:23.7392468Z   retention-days: 30
-Report UNKNOWN STEP 2026-12-18T10:06:23.7392948Z   if-no-files-found: warn
-Report UNKNOWN STEP 2026-12-18T10:06:23.7393484Z   compression-level: 6
-Report UNKNOWN STEP 2026-12-18T10:06:23.7394053Z   overwrite: false
-Report UNKNOWN STEP 2026-12-18T10:06:23.7394527Z   include-hidden-files: false
-Report UNKNOWN STEP 2026-12-18T10:06:23.7395072Z   archive: true
-Report UNKNOWN STEP 2026-12-18T10:06:23.7395568Z ##[endgroup]
-Report UNKNOWN STEP 2026-12-18T10:06:23.8822353Z With the provided path, there will be 1 file uploaded
-Report UNKNOWN STEP 2026-12-18T10:06:23.8841040Z Artifact name is valid!
-Report UNKNOWN STEP 2026-12-18T10:06:23.8842119Z Root directory input is valid!
-Report UNKNOWN STEP 2026-12-18T10:06:24.2768557Z Uploading artifact: canary-result.zip
-Report UNKNOWN STEP 2026-12-18T10:06:24.2805231Z Beginning upload of artifact content to blob storage
-Report UNKNOWN STEP 2026-12-18T10:06:24.6032809Z Uploaded bytes 2274
-Report UNKNOWN STEP 2026-12-18T10:06:24.6825515Z Finished uploading artifact content to blob storage!
-Report UNKNOWN STEP 2026-12-18T10:06:24.6826840Z SHA256 digest of uploaded artifact is 10a53e1958922dd26597e24e4776eb1da1e52ac1c8b4fd9b3d6ab1e8acfb1758
-Report UNKNOWN STEP 2026-12-18T10:06:24.6828069Z Finalizing artifact upload
-Report UNKNOWN STEP 2026-12-18T10:06:25.2267945Z Artifact canary-result successfully finalized. Artifact ID 17215698354
-Report UNKNOWN STEP 2026-12-18T10:06:25.2269326Z Artifact canary-result has been successfully uploaded! Final size is 2274 bytes. Artifact ID is 17215698354
-Report UNKNOWN STEP 2026-12-18T10:06:25.2271913Z Artifact download URL: https://github.com/88plug/k3d-gpu/actions/runs/50271056186/artifacts/17215698354
-Report UNKNOWN STEP 2026-12-18T10:06:25.2380309Z ##[group]Run exit "${RC:-1}"
-Report UNKNOWN STEP 2026-12-18T10:06:25.2380932Z ^[[36;1mexit "${RC:-1}"^[[0m
-Report UNKNOWN STEP 2026-12-18T10:06:25.2405327Z shell: /usr/bin/bash -e {0}
-Report UNKNOWN STEP 2026-12-18T10:06:25.2405936Z env:
-Report UNKNOWN STEP 2026-12-18T10:06:25.2406392Z   RC: 1
-Report UNKNOWN STEP 2026-12-18T10:06:25.2406895Z ##[endgroup]
-Report UNKNOWN STEP 2026-12-18T10:06:25.2467020Z ##[error]Process completed with exit code 1.
+Surface (gaudi-vllm) canary/run.sh --surface ﻿2026-12-19T09:33:13.3630609Z ##[group]Run canary/run.sh --surface "$ID"
+Surface (gaudi-vllm) canary/run.sh --surface 2026-12-19T09:33:13.3631191Z ^[[36;1mcanary/run.sh --surface "$ID"^[[0m
+Surface (gaudi-vllm) canary/run.sh --surface 2026-12-19T09:33:13.3657362Z shell: /usr/bin/bash -e {0}
+Surface (gaudi-vllm) canary/run.sh --surface 2026-12-19T09:33:13.3657792Z env:
+Surface (gaudi-vllm) canary/run.sh --surface 2026-12-19T09:33:13.3658106Z   ID: gaudi-vllm
+Surface (gaudi-vllm) canary/run.sh --surface 2026-12-19T09:33:13.3658468Z   CANARY_FREE_DISK: 1
+Surface (gaudi-vllm) canary/run.sh --surface 2026-12-19T09:33:13.3659075Z   CANARY_OUT_DIR: /home/runner/work/_temp/canary-out
+Surface (gaudi-vllm) canary/run.sh --surface 2026-12-19T09:33:13.3659474Z ##[endgroup]
+Surface (gaudi-vllm) canary/run.sh --surface 2026-12-19T09:33:13.6334217Z canary gaudi-vllm: surface vault.habana.ai/gaudi-docker/1.24.2/ubuntu24.04/habanalabs/vllm-0.30.0-ptupstream-2.13.0:1.24.2-481@sha256:5d064465d751a73a729e7ecdc32c0ba5de0df1d305debb60a3d9a85b4fd3a967; cpu: INTEL(R) XEON(R) PLAT
+Surface (gaudi-vllm) canary/run.sh --surface 2026-12-19T09:33:14.2684498Z canary gaudi-vllm: the image's size is unreadable (see the log); pulling anyway
+Surface (gaudi-vllm) canary/run.sh --surface 2026-12-19T09:33:14.7697702Z canary gaudi-vllm: pull attempt 1 failed: Error response from daemon: failed to resolve reference "vault.habana.ai/gaudi-docker/1.24.2/ubuntu24.04/habanalabs/vllm-0.30.0-ptupstream-2.13.0@sha256:5d064465d751a73a729e7ecdc32c0ba
+Surface (gaudi-vllm) canary/run.sh --surface 2026-12-19T09:33:35.0609043Z canary gaudi-vllm: pull attempt 2 failed: Error response from daemon: failed to resolve reference "vault.habana.ai/gaudi-docker/1.24.2/ubuntu24.04/habanalabs/vllm-0.30.0-ptupstream-2.13.0@sha256:5d064465d751a73a729e7ecdc32c0ba
+Surface (gaudi-vllm) canary/run.sh --surface 2026-12-19T09:34:15.3141420Z canary gaudi-vllm: pull attempt 3 failed: Error response from daemon: failed to resolve reference "vault.habana.ai/gaudi-docker/1.24.2/ubuntu24.04/habanalabs/vllm-0.30.0-ptupstream-2.13.0@sha256:5d064465d751a73a729e7ecdc32c0ba
+Surface (gaudi-vllm) canary/run.sh --surface 2026-12-19T09:34:15.3342276Z canary gaudi-vllm: fail (hard False, exact False): pull failed after 3 attempts: Error response from daemon: failed to resolve reference "vault.habana.ai/gaudi-docker/1.24.2/ubuntu24.04/habanalabs/vllm-0.30.0-ptupstream-2.13.0
+Surface (gaudi-vllm) canary/run.sh --surface 2026-12-19T09:34:15.3525416Z ##[error]Process completed with exit code 1.
+Report Green only when every selected engine passed ﻿2026-12-19T09:37:22.2632667Z ##[group]Run exit "${RC:-1}"
+Report Green only when every selected engine passed 2026-12-19T09:37:22.2632990Z ^[[36;1mexit "${RC:-1}"^[[0m
+Report Green only when every selected engine passed 2026-12-19T09:37:22.2667799Z shell: /usr/bin/bash -e {0}
+Report Green only when every selected engine passed 2026-12-19T09:37:22.2668098Z env:
+Report Green only when every selected engine passed 2026-12-19T09:37:22.2668337Z   RC: 1
+Report Green only when every selected engine passed 2026-12-19T09:37:22.2668576Z ##[endgroup]
+Report Green only when every selected engine passed 2026-12-19T09:37:22.2729703Z ##[error]Process completed with exit code 1.
 ```
 </details>
 
 Re-dispatched `canary.yml` on main once after this run; a further re-dispatch happens only after a new failed scheduled run.
-<!-- watchdog:dispatched=50271056186 -->
+<!-- watchdog:dispatched=50471221428 -->
 
 ## `red:freshness.yml`: scheduled run failure
 
