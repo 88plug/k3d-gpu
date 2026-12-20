@@ -1,6 +1,6 @@
 # Freshness dashboard
 
-Updated 2026-12-20 13:04 UTC by the Freshness workflow (`hack/pins report`). Every pin of class ours or eat-stock in `pins/registry.toml` against its upstream's newest stable release.
+Updated 2026-12-20 13:33 UTC by the Freshness workflow (`hack/pins report`). Every pin of class ours or eat-stock in `pins/registry.toml` against its upstream's newest stable release.
 
 ## Open alarms
 
@@ -25,7 +25,7 @@ stale:freshness.yml
 | devcontainer | `dev-hadolint` | `2.15.1` | `2.17.0` | minor | 2026-12-18 | 1d |
 | devcontainer | `dev-helm` | `4.3.2` | `4.3.3` | patch | 2026-12-06 | 13d |
 | devcontainer | `dev-shellcheck` | `0.11.0` | `0.12.0` | minor | 2026-12-03 | 17d |
-| dlstreamer | `dlstreamer` | `2026.2.0` | `2026.3.0` | minor | 2026-12-07 | 12d |
+| dlstreamer | `dlstreamer` | `2026.2.0` | `2026.3.0` | minor | 2026-12-07 | 13d |
 | docs-build | `docs-mkdocs-material` | `9.8.2` | `9.8.3` | patch | 2026-12-17 | 2d |
 | docs-build | `docs-pymdown-extensions` | `13.1.2` | `14.0.1` | major | 2026-12-19 | 15h |
 | docs-build | `image:docs-build:python:3.15.2-slim` | `3.15.2-slim` | `3.15.3-slim` | patch | 2026-12-19 | 1d |
@@ -52,7 +52,7 @@ stale:freshness.yml
 | host-intel | `level-zero` | `1.35.0` | `1.37.0` | minor | 2026-12-07 | 12d |
 | host-intel | `linux-tools` | `7.3.4` | `7.3.10` | patch | ? | ? |
 | host-intel | `npu-driver` | `1.38.0` | `1.39.1` | minor | 2026-11-19 | 30d |
-| images | `image:images:ollama/ollama:0.40.16` | `0.40.16` | `0.40.25` | patch | 2026-12-19 | 16h |
+| images | `image:images:ollama/ollama:0.40.16` | `0.40.16` | `0.40.25` | patch | 2026-12-19 | 17h |
 | images | `ubuntu-node-base` | `26.04` | `27.04` | line | 2026-12-16 | 4d |
 | intel-plugins | `intel-device-plugins` | `0.37.1` | `0.37.3` | patch | 2026-12-01 | 18d |
 | k3s | `k3s` | `v1.37.2-k3s1` | `v1.37.4-k3s1` | patch | 2026-12-16 | 3d |
@@ -295,7 +295,7 @@ GitHub Actions are pinned by commit SHA and only a human (or Dependabot) moves t
 ## Lag tripwire
 
 - blind-spot:cuda-test-image: cuda-test-image is 10d behind upstream with no open PR
-- blind-spot:dlstreamer: dlstreamer is 12d behind upstream with no open PR
+- blind-spot:dlstreamer: dlstreamer is 13d behind upstream with no open PR
 - blind-spot:k3s: k3s is 3d behind upstream with no open PR
 - blind-spot:npu-umd: npu-umd is 10d behind upstream with no open PR
 - blind-spot:ovms: ovms is 10d behind upstream with no open PR
