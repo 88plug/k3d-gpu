@@ -1,6 +1,6 @@
 # Freshness dashboard
 
-Updated 2026-12-20 22:14 UTC by the Freshness workflow (`hack/pins report`). Every pin of class ours or eat-stock in `pins/registry.toml` against its upstream's newest stable release.
+Updated 2026-12-20 22:42 UTC by the Freshness workflow (`hack/pins report`). Every pin of class ours or eat-stock in `pins/registry.toml` against its upstream's newest stable release.
 
 ## Open alarms
 
@@ -23,7 +23,7 @@ stale:freshness.yml
 | convert-pins | `convert-pins` | `2.2.0` | `2.4.1` | minor | ? | ? |
 | cuda-test | `cuda-test-image` | `13.5.0` | `13.5.1` | patch | 2026-12-09 | 11d |
 | devcontainer | `dev-hadolint` | `2.15.1` | `2.17.0` | minor | 2026-12-18 | 2d |
-| devcontainer | `dev-helm` | `4.3.2` | `4.3.3` | patch | 2026-12-06 | 13d |
+| devcontainer | `dev-helm` | `4.3.2` | `4.3.3` | patch | 2026-12-06 | 14d |
 | devcontainer | `dev-shellcheck` | `0.11.0` | `0.12.0` | minor | 2026-12-03 | 17d |
 | dlstreamer | `dlstreamer` | `2026.2.0` | `2026.3.0` | minor | 2026-12-07 | 13d |
 | docs-build | `docs-mkdocs-material` | `9.8.2` | `9.8.3` | patch | 2026-12-17 | 3d |
@@ -34,7 +34,7 @@ stale:freshness.yml
 | examples | `examples-langchain-core` | `1.8.0` | `1.9.5` | minor | 2026-12-14 | 6d |
 | examples | `examples-langchain-openai` | `1.7.4` | `1.8.11` | minor | 2026-12-17 | 2d |
 | examples | `examples-langgraph` | `1.2.20` | `1.3.5` | minor | 2026-12-18 | 2d |
-| examples | `examples-llama-index-core` | `0.14.25` | `0.14.26` | patch | 2026-11-13 | 36d |
+| examples | `examples-llama-index-core` | `0.14.25` | `0.14.26` | patch | 2026-11-13 | 37d |
 | examples | `examples-llama-index-llms-openai-like` | `0.8.1` | `0.9.0` | minor | 2026-11-14 | 36d |
 | examples | `examples-mcp` | `2.3.0` | `2.4.0` | minor | 2026-12-18 | 1d |
 | examples | `examples-openai` | `3.49.0` | `3.74.1` | minor | 2026-12-18 | 2d |
@@ -71,7 +71,7 @@ stale:freshness.yml
 | telemetry | `prometheus` | `v3.16.0` | `v3.17.0` | minor | 2026-12-11 | 9d |
 | telemetry | `xpumd` | `v2.4.0` | `v2.4.1` | patch | 2026-12-17 | 3d |
 | tools | `ci-chrome` | `157.0.8103.78` | `159.0.8154.112` | major | ? | ? |
-| tools | `ci-helm4` | `v4.3.1` | `v4.3.3` | patch | 2026-12-06 | 13d |
+| tools | `ci-helm4` | `v4.3.1` | `v4.3.3` | patch | 2026-12-06 | 14d |
 | tools | `ci-packaging` | `26.3` | `26.4` | minor | 2026-11-23 | 27d |
 | tools | `ci-pyyaml` | `6.0.3` | `6.0.5` | patch | 2026-12-15 | 5d |
 | tools | `ci-shellcheck` | `v0.11.0` | `v0.12.0` | minor | 2026-12-03 | 17d |
