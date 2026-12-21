@@ -1,6 +1,6 @@
 # Freshness dashboard
 
-Updated 2026-12-21 06:21 UTC by the Freshness workflow (`hack/pins report`). Every pin of class ours or eat-stock in `pins/registry.toml` against its upstream's newest stable release.
+Updated 2026-12-21 06:49 UTC by the Freshness workflow (`hack/pins report`). Every pin of class ours or eat-stock in `pins/registry.toml` against its upstream's newest stable release.
 
 ## Open alarms
 
@@ -42,7 +42,7 @@ stale:freshness.yml
 | examples | `image:examples:ghcr.io/berriai/litellm:v1.109.1` | `v1.109.1` | `v1.114.2` | minor | ? | ? |
 | examples | `image:examples:pgvector/pgvector:0.8.7-pg18-trixie` | `0.8.7-pg18-trixie` | `1.0.0-pg18-trixie` | major | 2026-12-08 | 12d |
 | examples | `image:examples:redis:8.10.3` | `8.10.3` | `8.12.2` | minor | 2026-12-19 | 1d |
-| flake | `nixpkgs` | `ac588ef1c914865dad517b337ea0eb9694a4021c` | `048a61b1bf7f1d58f3103da0f7f4b2da8e5c261c` | revision | 2026-12-18 | 2d |
+| flake | `nixpkgs` | `ac588ef1c914865dad517b337ea0eb9694a4021c` | `9412c2842aee838d1bcee360844529da829c1c21` | revision | 2026-12-20 | 14h |
 | gaudi-plugin | `gaudi-device-plugin` | `1.24.2-481` | `1.24.3-270` | patch | 2026-12-04 | 16d |
 | gguf-convert-pip | `gguf-huggingface-hub` | `2.4.0` | `2.8.0` | minor | 2026-12-17 | 3d |
 | gguf-convert-pip | `gguf-tokenizers` | `0.23.3` | `1.0.0` | major | 2026-12-15 | 5d |
