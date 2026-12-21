@@ -1,6 +1,6 @@
 # Freshness dashboard
 
-Updated 2026-12-21 16:16 UTC by the Freshness workflow (`hack/pins report`). Every pin of class ours or eat-stock in `pins/registry.toml` against its upstream's newest stable release.
+Updated 2026-12-21 16:45 UTC by the Freshness workflow (`hack/pins report`). Every pin of class ours or eat-stock in `pins/registry.toml` against its upstream's newest stable release.
 
 ## Open alarms
 
@@ -13,6 +13,7 @@ bot-pr-stuck
 ci-missing
 red:canary.yml
 red:freshness.yml
+stale:bot-sweep.yml
 stale:canary.yml
 stale:freshness.yml
 
@@ -29,9 +30,9 @@ stale:freshness.yml
 | docs-build | `docs-mkdocs-material` | `9.8.2` | `9.8.3` | patch | 2026-12-17 | 3d |
 | docs-build | `docs-pymdown-extensions` | `13.1.2` | `14.0.1` | major | 2026-12-19 | 1d |
 | docs-build | `image:docs-build:python:3.15.2-slim` | `3.15.2-slim` | `3.15.3-slim` | patch | 2026-12-19 | 2d |
-| examples | `cert-manager` | `v1.21.3` | `v1.22.0` | minor | 2026-12-17 | 3d |
+| examples | `cert-manager` | `v1.21.3` | `v1.22.0` | minor | 2026-12-17 | 4d |
 | examples | `examples-crewai` | `1.15.40` | `1.15.54` | patch | 2026-12-19 | 2d |
-| examples | `examples-langchain-core` | `1.8.0` | `1.9.6` | minor | 2026-12-21 | 9h |
+| examples | `examples-langchain-core` | `1.8.0` | `1.9.6` | minor | 2026-12-21 | 10h |
 | examples | `examples-langchain-openai` | `1.7.4` | `1.8.11` | minor | 2026-12-17 | 3d |
 | examples | `examples-langgraph` | `1.2.20` | `1.3.5` | minor | 2026-12-18 | 3d |
 | examples | `examples-llama-index-core` | `0.14.25` | `0.14.26` | patch | 2026-11-13 | 37d |
@@ -45,7 +46,7 @@ stale:freshness.yml
 | flake | `nixpkgs` | `ac588ef1c914865dad517b337ea0eb9694a4021c` | `9412c2842aee838d1bcee360844529da829c1c21` | revision | 2026-12-20 | 1d |
 | gaudi-plugin | `gaudi-device-plugin` | `1.24.2-481` | `1.24.3-270` | patch | 2026-12-04 | 17d |
 | gguf-convert-pip | `gguf-huggingface-hub` | `2.4.0` | `2.8.0` | minor | 2026-12-17 | 4d |
-| gguf-convert-pip | `gguf-tokenizers` | `0.23.3` | `1.0.0` | major | 2026-12-15 | 5d |
+| gguf-convert-pip | `gguf-tokenizers` | `0.23.3` | `1.0.0` | major | 2026-12-15 | 6d |
 | gguf-convert-pip | `gguf-transformers` | `5.23.0` | `5.27.1` | minor | 2026-12-11 | 10d |
 | hf-console-fallback | `hf-gemma4-26b-int4-ov` | `7b3cbc98e24a9946e561f82c752ae26cd53fc660` | `839507750c8389163331802323ab0d7d5e8a3d27` | revision | 2026-12-14 | 7d |
 | hf-console-fallback | `hf-qwen3.8-27b-int4-ov` | `d15f4d91eccd11dd44f615ffdb539c61bf1f1e6e` | `52254644d633bf2b9feb93d4468f59ecb615b466` | revision | 2026-12-21 | 5h |
