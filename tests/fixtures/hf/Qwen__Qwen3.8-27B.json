@@ -312,11 +312,15 @@
      "text": "OpenVINO GenAI currently supports this MTP path with greedy decoding and prefix caching disabled, as demonstrated in the [Qwen3.8 MTP notebook](https://openvinotoolkit.github.io/openvino_notebooks/?search=qwen3.8-mtp)."
     },
     {
-     "line": 154,
+     "line": 149,
+     "text": "The commands below enable [Multi-Token Prediction (MTP)](https://github.com/openvinotoolkit/model_server/tree/main/demos/continuous_batching/speculative_decoding#mtp-multi-token-prediction) with `--draft_model_path .`. This points OVMS to the prediction head bundled with the model. For regular decod"
+    },
+    {
+     "line": 157,
      "text": "ovms.exe --rest_port 8000 --source_model OpenVINO/Qwen3.8-27B-int4-ov --model_repository_path C:\\models --allowed_media_domains all --draft_model_path ."
     },
     {
-     "line": 160,
+     "line": 165,
      "text": "--rest_port 8000 --model_repository_path /models --source_model OpenVINO/Qwen3.8-27B-int4-ov --allowed_media_domains all --draft_model_path ."
     }
    ],
@@ -500,7 +504,7 @@
    },
    "params_total": null,
    "pipeline_tag": "image-text-to-text",
-   "sha": "d15f4d91eccd11dd44f615ffdb539c61bf1f1e6e",
+   "sha": "52254644d633bf2b9feb93d4468f59ecb615b466",
    "tags": [
     "base_model:Qwen/Qwen3.8-27B",
     "base_model:quantized:Qwen/Qwen3.8-27B",
@@ -512,7 +516,7 @@
     "region:us"
    ],
    "tokenizer_max_length": 131072,
-   "url": "https://huggingface.co/OpenVINO/Qwen3.8-27B-int4-ov/tree/d15f4d91eccd11dd44f615ffdb539c61bf1f1e6e"
+   "url": "https://huggingface.co/OpenVINO/Qwen3.8-27B-int4-ov/tree/52254644d633bf2b9feb93d4468f59ecb615b466"
   },
   "OpenVINO/Qwen3.8-27B-int8-ov": {
    "card": {
