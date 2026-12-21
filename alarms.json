@@ -64,11 +64,11 @@
     "acked": false
   },
   "blind-spot:dlstreamer": {
-    "title": "dlstreamer is 13d behind upstream with no open PR",
-    "body": "Pin `dlstreamer` (group dlstreamer) is at 2026.2.0; upstream 2026.3.0 was published 2026-12-07T13:20:25.343483Z (13d ago, limit 7 days). No autobump/dlstreamer PR is open: the bumper is not moving it. Check the Freshness run's bump job for this group.",
+    "title": "dlstreamer is 14d behind upstream with no open PR",
+    "body": "Pin `dlstreamer` (group dlstreamer) is at 2026.2.0; upstream 2026.3.0 was published 2026-12-07T13:20:25.343483Z (14d ago, limit 7 days). No autobump/dlstreamer PR is open: the bumper is not moving it. Check the Freshness run's bump job for this group.",
     "opened_at": "2026-12-14T15:04:48Z",
-    "updated_at": "2026-12-20T13:33:44Z",
-    "notified_at": "2026-12-20T13:33:44Z",
+    "updated_at": "2026-12-21T16:16:21Z",
+    "notified_at": "2026-12-21T16:16:21Z",
     "acked": false
   },
   "blind-spot:npu-umd": {
