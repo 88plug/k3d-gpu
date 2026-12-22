@@ -5,7 +5,7 @@ alarms.json, rendered here. A new alarm, or a new text, notifies @88plug by a co
 on main (again every 24 h while it stays open), and the `ci-alarm` commit status on main's newest
 commit is red while any alarm is open. `hack/ci_alarm ack <key>` marks one read.
 
-Updated 2026-12-22T01:16:16Z. 12 open.
+Updated 2026-12-22T01:16:21Z. 12 open.
 
 ## `blind-spot:cuda-test-image`: cuda-test-image is 12d behind upstream with no open PR
 
@@ -19,11 +19,11 @@ Opened 2026-12-14T15:04:48Z, updated 2026-12-21T16:16:21Z.
 
 Pin `dlstreamer` (group dlstreamer) is at 2026.2.0; upstream 2026.3.0 was published 2026-12-07T13:20:25.343483Z (14d ago, limit 7 days). No autobump/dlstreamer PR is open: the bumper is not moving it. Check the Freshness run's bump job for this group.
 
-## `blind-spot:k3s`: k3s is 4d behind upstream with no open PR
+## `blind-spot:k3s`: k3s is 5d behind upstream with no open PR
 
-Opened 2026-12-19T21:57:07Z, updated 2026-12-20T22:14:33Z.
+Opened 2026-12-19T21:57:07Z, updated 2026-12-22T01:16:21Z.
 
-Pin `k3s` (group k3s) is at v1.37.2-k3s1; upstream v1.37.4-k3s1 was published 2026-12-16T18:11:43Z (4d ago, limit 72 h). No autobump/k3s PR is open: the bumper is not moving it. Check the Freshness run's bump job for this group.
+Pin `k3s` (group k3s) is at v1.37.2-k3s1; upstream v1.37.4-k3s1 was published 2026-12-16T18:11:43Z (5d ago, limit 72 h). No autobump/k3s PR is open: the bumper is not moving it. Check the Freshness run's bump job for this group.
 
 ## `blind-spot:npu-umd`: npu-umd is 12d behind upstream with no open PR
 
