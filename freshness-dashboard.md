@@ -1,6 +1,6 @@
 # Freshness dashboard
 
-Updated 2026-12-22 01:16 UTC by the Freshness workflow (`hack/pins report`). Every pin of class ours or eat-stock in `pins/registry.toml` against its upstream's newest stable release.
+Updated 2026-12-22 01:44 UTC by the Freshness workflow (`hack/pins report`). Every pin of class ours or eat-stock in `pins/registry.toml` against its upstream's newest stable release.
 
 ## Open alarms
 
@@ -15,7 +15,6 @@ red:canary.yml
 red:freshness.yml
 stale:canary.yml
 stale:freshness.yml
-stale:watchdog.yml
 
 ## Pins behind (61)
 
@@ -39,7 +38,7 @@ stale:watchdog.yml
 | examples | `examples-llama-index-llms-openai-like` | `0.8.1` | `0.9.0` | minor | 2026-11-14 | 37d |
 | examples | `examples-mcp` | `2.3.0` | `2.4.0` | minor | 2026-12-18 | 3d |
 | examples | `examples-openai` | `3.49.0` | `3.74.1` | minor | 2026-12-18 | 3d |
-| examples | `examples-openai-agents` | `0.24.0` | `0.29.0` | minor | 2026-12-21 | 3h |
+| examples | `examples-openai-agents` | `0.24.0` | `0.29.0` | minor | 2026-12-21 | 4h |
 | examples | `image:examples:ghcr.io/berriai/litellm:v1.109.1` | `v1.109.1` | `v1.114.2` | minor | ? | ? |
 | examples | `image:examples:pgvector/pgvector:0.8.7-pg18-trixie` | `0.8.7-pg18-trixie` | `1.0.0-pg18-trixie` | major | 2026-12-08 | 13d |
 | examples | `image:examples:redis:8.10.3` | `8.10.3` | `8.12.2` | minor | 2026-12-19 | 2d |
