@@ -10,11 +10,11 @@
 # SOURCE_DATE_EPOCH (default: last commit time), and the *_IMAGE pins below.
 set -euo pipefail
 
-NFPM_IMAGE="${NFPM_IMAGE:-goreleaser/nfpm:v2.49.0@sha256:9ea46a59c4d055ef7071b22f3520b53e8dad98e18043b2f881b53bd7ffec634e}"
-DEBIAN_IMAGE="${DEBIAN_IMAGE:-debian:trixie-slim@sha256:a72b4433de1cf7d6bae0c4cee74d0547f58601a643b3375f070c51600d63b6b2}"
+NFPM_IMAGE="${NFPM_IMAGE:-goreleaser/nfpm:v2.49.2@sha256:e99e1949b642d2062086ad5d26e83259ff063ee5e05d7dfec2d031af6d3e9c61}"
+DEBIAN_IMAGE="${DEBIAN_IMAGE:-debian:trixie-slim@sha256:faa19aad47c2bab02ff384beff2e98af8a452d6a089015a639b502e123d48979}"
 FEDORA_IMAGE="${FEDORA_IMAGE:-fedora:45@sha256:a7d72ba2745b100a3351087472e5ee7b2450af7cf331e7673007e3817612839c}"
-BREW_IMAGE="${BREW_IMAGE:-ghcr.io/homebrew/brew:7.0.13@sha256:63be5353975c43bce2c885742370ab320b3c57541de72fd1458a26a8e35d7d8e}"
-NIX_IMAGE="${NIX_IMAGE:-nixos/nix:2.35.6@sha256:b49cb33f3a7e5cf3933ad8774529de0e3807ec5cf54987aa7ccdfb49f2fc55ed}"
+BREW_IMAGE="${BREW_IMAGE:-ghcr.io/homebrew/brew:7.0.22@sha256:6fb5080f2b2c3f335b32713c93db6a0824de6664f9145ef14350c34e61671920}"
+NIX_IMAGE="${NIX_IMAGE:-nixos/nix:2.36.1@sha256:c6d705b3a31501522d4492c4c136d785618a593ea0f30a6be1cbf3e5d8e0fc90}"
 
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 DIST="${K3D_GPU_DIST:-${ROOT}/dist}"
