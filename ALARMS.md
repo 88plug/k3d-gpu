@@ -5,7 +5,7 @@ alarms.json, rendered here. A new alarm, or a new text, notifies @88plug by a co
 on main (again every 24 h while it stays open), and the `ci-alarm` commit status on main's newest
 commit is red while any alarm is open. `hack/ci_alarm ack <key>` marks one read.
 
-Updated 2026-12-23T14:59:36Z. 12 open.
+Updated 2026-12-23T14:59:42Z. 12 open.
 
 ## `blind-spot:cuda-test-image`: cuda-test-image is 13d behind upstream with no open PR
 
@@ -37,11 +37,11 @@ Opened 2026-12-16T21:40:24Z, updated 2026-12-23T14:59:36Z.
 
 Pin `npu-umd` (group npu-umd) is at 2026.4.1; upstream 2026.5.1 was published 2026-12-09T14:46:24Z (14d ago, limit 7 days). No autobump/npu-umd PR is open: the bumper is not moving it. Check the Freshness run's bump job for this group.
 
-## `blind-spot:ovms`: ovms is 13d behind upstream with no open PR
+## `blind-spot:ovms`: ovms is 14d behind upstream with no open PR
 
-Opened 2026-12-13T05:08:54Z, updated 2026-12-22T14:50:29Z.
+Opened 2026-12-13T05:08:54Z, updated 2026-12-23T14:59:42Z.
 
-Pin `ovms` (group ovms) is at 2026.4.1; upstream 2026.5.1 was published 2026-12-09T14:46:24Z (13d ago, limit 72 h). No autobump/ovms PR is open: the bumper is not moving it. Check the Freshness run's bump job for this group.
+Pin `ovms` (group ovms) is at 2026.4.1; upstream 2026.5.1 was published 2026-12-09T14:46:24Z (14d ago, limit 72 h). No autobump/ovms PR is open: the bumper is not moving it. Check the Freshness run's bump job for this group.
 
 ## `bot-pr-stuck`: bot PRs open over 72 h without green CI
 
