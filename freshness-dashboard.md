@@ -1,12 +1,13 @@
 # Freshness dashboard
 
-Updated 2026-12-23 14:30 UTC by the Freshness workflow (`hack/pins report`). Every pin of class ours or eat-stock in `pins/registry.toml` against its upstream's newest stable release.
+Updated 2026-12-23 14:59 UTC by the Freshness workflow (`hack/pins report`). Every pin of class ours or eat-stock in `pins/registry.toml` against its upstream's newest stable release.
 
 ## Open alarms
 
 blind-spot:cuda-test-image
 blind-spot:dlstreamer
 blind-spot:k3s
+blind-spot:llama-cpp
 blind-spot:npu-umd
 blind-spot:ovms
 bot-pr-stuck
@@ -15,7 +16,6 @@ red:canary.yml
 red:freshness.yml
 stale:canary.yml
 stale:freshness.yml
-stale:watchdog.yml
 
 ## Pins behind (62)
 
@@ -29,15 +29,15 @@ stale:watchdog.yml
 | dlstreamer | `dlstreamer` | `2026.2.0` | `2026.3.0` | minor | 2026-12-07 | 16d |
 | docs-build | `docs-mkdocs-material` | `9.8.2` | `9.8.3` | patch | 2026-12-17 | 5d |
 | docs-build | `docs-pymdown-extensions` | `13.1.2` | `14.0.1` | major | 2026-12-19 | 3d |
-| docs-build | `image:docs-build:python:3.15.2-slim` | `3.15.2-slim` | `3.15.3-slim` | patch | 2026-12-19 | 4d |
+| docs-build | `image:docs-build:python:3.15.2-slim` | `3.15.2-slim` | `3.15.3-slim` | patch | 2026-12-23 | 0h |
 | examples | `cert-manager` | `v1.21.3` | `v1.22.0` | minor | 2026-12-17 | 5d |
 | examples | `examples-crewai` | `1.15.40` | `1.15.54` | patch | 2026-12-19 | 4d |
 | examples | `examples-langchain-core` | `1.8.0` | `1.9.6` | minor | 2026-12-21 | 2d |
 | examples | `examples-langchain-openai` | `1.7.4` | `1.8.11` | minor | 2026-12-17 | 5d |
-| examples | `examples-langgraph` | `1.2.20` | `1.3.6` | minor | 2026-12-22 | 19h |
+| examples | `examples-langgraph` | `1.2.20` | `1.3.6` | minor | 2026-12-22 | 20h |
 | examples | `examples-llama-index-core` | `0.14.25` | `0.14.26` | patch | 2026-11-13 | 39d |
 | examples | `examples-llama-index-llms-openai-like` | `0.8.1` | `0.9.0` | minor | 2026-11-14 | 39d |
-| examples | `examples-mcp` | `2.3.0` | `2.4.1` | minor | 2026-12-23 | 13h |
+| examples | `examples-mcp` | `2.3.0` | `2.4.1` | minor | 2026-12-23 | 14h |
 | examples | `examples-openai` | `3.49.0` | `3.76.1` | minor | 2026-12-23 | 11h |
 | examples | `examples-openai-agents` | `0.24.0` | `0.29.0` | minor | 2026-12-21 | 1d |
 | examples | `image:examples:ghcr.io/berriai/litellm:v1.109.1` | `v1.109.1` | `v1.115.0` | minor | ? | ? |
@@ -59,7 +59,7 @@ stale:watchdog.yml
 | intel-plugins | `intel-device-plugins` | `0.37.1` | `0.37.3` | patch | 2026-12-01 | 22d |
 | k3s | `k3s` | `v1.37.2-k3s1` | `v1.37.4-k3s1` | patch | 2026-12-16 | 6d |
 | llama-cpp | `llama-cpp` | `v0.9.0` | `v1.2.0` | major | 2026-12-16 | 7d |
-| npu-umd | `npu-umd` | `2026.4.1` | `2026.5.1` | minor | 2026-12-09 | 13d |
+| npu-umd | `npu-umd` | `2026.4.1` | `2026.5.1` | minor | 2026-12-09 | 14d |
 | nri | `nri-balloons` | `v0.15.1` | `v0.15.2` | patch | ? | ? |
 | nvctk | `nvctk` | `1.20.2-1` | `1.20.3-1` | patch | ? | ? |
 | opt-in-manifests | `agent-sandbox` | `v1.0.12` | `v1.0.15` | patch | 2026-12-17 | 5d |
@@ -81,7 +81,7 @@ stale:watchdog.yml
 | tools | `helm` | `v3.22.1` | `v3.22.2` | patch | 2026-12-06 | 16d |
 | tools | `kubectl` | `v1.37.2` | `v1.38.0` | minor | ? | ? |
 | vllm-cpu | `vllm-cpu` | `v0.32.0` | `v0.35.0` | minor | 2026-12-08 | 15d |
-| vllm-recipes | `vllm-recipes` | `294a6d27809e3b6543554214a8d99116bd7d13dd` | `f5afba974a208acacebe0b38d8512cf37e2a79e9` | revision | ? | ? |
+| vllm-recipes | `vllm-recipes` | `294a6d27809e3b6543554214a8d99116bd7d13dd` | `c3f5986db28ebfb0c4cb0ae45559d69f31dd58f1` | revision | ? | ? |
 | vllm-xpu | `vllm-xpu` | `v0.33.0` | `v0.35.0` | minor | 2026-12-08 | 15d |
 
 ### Not resolved (4)
@@ -301,5 +301,5 @@ GitHub Actions are pinned by commit SHA and only a human (or Dependabot) moves t
 - blind-spot:dlstreamer: dlstreamer is 16d behind upstream with no open PR
 - blind-spot:k3s: k3s is 6d behind upstream with no open PR
 - blind-spot:llama-cpp: llama-cpp is 7d behind upstream with no open PR
-- blind-spot:npu-umd: npu-umd is 13d behind upstream with no open PR
-- blind-spot:ovms: ovms is 13d behind upstream with no open PR
+- blind-spot:npu-umd: npu-umd is 14d behind upstream with no open PR
+- blind-spot:ovms: ovms is 14d behind upstream with no open PR
