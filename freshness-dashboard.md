@@ -1,6 +1,6 @@
 # Freshness dashboard
 
-Updated 2026-12-22 23:45 UTC by the Freshness workflow (`hack/pins report`). Every pin of class ours or eat-stock in `pins/registry.toml` against its upstream's newest stable release.
+Updated 2026-12-23 00:14 UTC by the Freshness workflow (`hack/pins report`). Every pin of class ours or eat-stock in `pins/registry.toml` against its upstream's newest stable release.
 
 ## Open alarms
 
@@ -32,8 +32,8 @@ stale:freshness.yml
 | examples | `cert-manager` | `v1.21.3` | `v1.22.0` | minor | 2026-12-17 | 5d |
 | examples | `examples-crewai` | `1.15.40` | `1.15.54` | patch | 2026-12-19 | 3d |
 | examples | `examples-langchain-core` | `1.8.0` | `1.9.6` | minor | 2026-12-21 | 1d |
-| examples | `examples-langchain-openai` | `1.7.4` | `1.8.11` | minor | 2026-12-17 | 4d |
-| examples | `examples-langgraph` | `1.2.20` | `1.3.6` | minor | 2026-12-22 | 4h |
+| examples | `examples-langchain-openai` | `1.7.4` | `1.8.11` | minor | 2026-12-17 | 5d |
+| examples | `examples-langgraph` | `1.2.20` | `1.3.6` | minor | 2026-12-22 | 5h |
 | examples | `examples-llama-index-core` | `0.14.25` | `0.14.26` | patch | 2026-11-13 | 39d |
 | examples | `examples-llama-index-llms-openai-like` | `0.8.1` | `0.9.0` | minor | 2026-11-14 | 38d |
 | examples | `examples-mcp` | `2.3.0` | `2.4.0` | minor | 2026-12-18 | 4d |
