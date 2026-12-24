@@ -1,6 +1,6 @@
 # Freshness dashboard
 
-Updated 2026-12-24 06:50 UTC by the Freshness workflow (`hack/pins report`). Every pin of class ours or eat-stock in `pins/registry.toml` against its upstream's newest stable release.
+Updated 2026-12-24 07:19 UTC by the Freshness workflow (`hack/pins report`). Every pin of class ours or eat-stock in `pins/registry.toml` against its upstream's newest stable release.
 
 ## Open alarms
 
@@ -29,7 +29,7 @@ stale:freshness.yml
 | dlstreamer | `dlstreamer` | `2026.2.0` | `2026.3.0` | minor | 2026-12-07 | 16d |
 | docs-build | `docs-mkdocs-material` | `9.8.2` | `9.8.3` | patch | 2026-12-17 | 6d |
 | docs-build | `docs-pymdown-extensions` | `13.1.2` | `14.0.1` | major | 2026-12-19 | 4d |
-| docs-build | `image:docs-build:python:3.15.2-slim` | `3.15.2-slim` | `3.15.3-slim` | patch | 2026-12-23 | 16h |
+| docs-build | `image:docs-build:python:3.15.2-slim` | `3.15.2-slim` | `3.15.3-slim` | patch | 2026-12-23 | 17h |
 | examples | `cert-manager` | `v1.21.3` | `v1.22.0` | minor | 2026-12-17 | 6d |
 | examples | `examples-crewai` | `1.15.40` | `1.15.54` | patch | 2026-12-19 | 5d |
 | examples | `examples-langchain-core` | `1.8.0` | `1.9.6` | minor | 2026-12-21 | 3d |
@@ -55,7 +55,7 @@ stale:freshness.yml
 | host-intel | `linux-tools` | `7.3.4` | `7.4` | minor | ? | ? |
 | host-intel | `npu-driver` | `1.38.0` | `1.39.1` | minor | 2026-11-19 | 34d |
 | images | `image:images:ollama/ollama:0.40.16` | `0.40.16` | `0.40.25` | patch | 2026-12-19 | 4d |
-| images | `ubuntu-node-base` | `26.04` | `27.04` | line | 2026-12-16 | 7d |
+| images | `ubuntu-node-base` | `26.04` | `27.04` | line | 2026-12-16 | 8d |
 | intel-plugins | `intel-device-plugins` | `0.37.1` | `0.37.3` | patch | 2026-12-01 | 22d |
 | k3s | `k3s` | `v1.37.2-k3s1` | `v1.37.4-k3s1` | patch | 2026-12-16 | 7d |
 | llama-cpp | `llama-cpp` | `v0.9.0` | `v1.2.0` | major | 2026-12-16 | 7d |
@@ -83,7 +83,7 @@ stale:freshness.yml
 | tools | `kubectl` | `v1.37.2` | `v1.38.0` | minor | ? | ? |
 | vllm-cpu | `vllm-cpu` | `v0.32.0` | `v0.35.0` | minor | 2026-12-08 | 15d |
 | vllm-recipes | `vllm-recipes` | `294a6d27809e3b6543554214a8d99116bd7d13dd` | `d1cfd498cc2fc8c82a85fea438bbae15472df154` | revision | ? | ? |
-| vllm-xpu | `vllm-xpu` | `v0.33.0` | `v0.35.0` | minor | 2026-12-08 | 15d |
+| vllm-xpu | `vllm-xpu` | `v0.33.0` | `v0.35.0` | minor | 2026-12-08 | 16d |
 
 ### Not resolved (4)
 
