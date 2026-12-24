@@ -1,6 +1,6 @@
 # Freshness dashboard
 
-Updated 2026-12-24 19:25 UTC by the Freshness workflow (`hack/pins report`). Every pin of class ours or eat-stock in `pins/registry.toml` against its upstream's newest stable release.
+Updated 2026-12-24 19:55 UTC by the Freshness workflow (`hack/pins report`). Every pin of class ours or eat-stock in `pins/registry.toml` against its upstream's newest stable release.
 
 ## Open alarms
 
@@ -39,14 +39,14 @@ stale:freshness.yml
 | examples | `examples-llama-index-llms-openai-like` | `0.8.1` | `0.9.0` | minor | 2026-11-14 | 40d |
 | examples | `examples-mcp` | `2.3.0` | `2.4.1` | minor | 2026-12-23 | 1d |
 | examples | `examples-openai` | `3.49.0` | `3.76.1` | minor | 2026-12-23 | 1d |
-| examples | `examples-openai-agents` | `0.24.0` | `0.30.0` | minor | 2026-12-24 | 10h |
+| examples | `examples-openai-agents` | `0.24.0` | `0.30.0` | minor | 2026-12-24 | 11h |
 | examples | `image:examples:ghcr.io/berriai/litellm:v1.109.1` | `v1.109.1` | `v1.115.0` | minor | ? | ? |
 | examples | `image:examples:pgvector/pgvector:0.8.7-pg18-trixie` | `0.8.7-pg18-trixie` | `1.0.0-pg18-trixie` | major | 2026-12-08 | 16d |
 | examples | `image:examples:redis:8.10.3` | `8.10.3` | `8.12.2` | minor | 2026-12-23 | 1d |
 | flake | `nixpkgs` | `ac588ef1c914865dad517b337ea0eb9694a4021c` | `d2459b10f99a84d4807eb2be29a0bb2ff2330323` | revision | 2026-12-21 | 2d |
 | gaudi-plugin | `gaudi-device-plugin` | `1.24.2-481` | `1.24.3-270` | patch | 2026-12-04 | 20d |
 | gguf-convert-pip | `gguf-huggingface-hub` | `2.4.0` | `2.8.0` | minor | 2026-12-17 | 7d |
-| gguf-convert-pip | `gguf-tokenizers` | `0.23.3` | `1.0.1` | major | 2026-12-24 | 4h |
+| gguf-convert-pip | `gguf-tokenizers` | `0.23.3` | `1.0.1` | major | 2026-12-24 | 5h |
 | gguf-convert-pip | `gguf-transformers` | `5.23.0` | `5.27.1` | minor | 2026-12-11 | 13d |
 | hf-console-fallback | `hf-gemma4-26b-int4-ov` | `7b3cbc98e24a9946e561f82c752ae26cd53fc660` | `839507750c8389163331802323ab0d7d5e8a3d27` | revision | 2026-12-14 | 10d |
 | hf-console-fallback | `hf-qwen3.8-27b-int4-ov` | `d15f4d91eccd11dd44f615ffdb539c61bf1f1e6e` | `52254644d633bf2b9feb93d4468f59ecb615b466` | revision | 2026-12-21 | 3d |
