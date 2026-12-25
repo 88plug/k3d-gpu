@@ -48,11 +48,11 @@
     "acked": false
   },
   "blind-spot:cuda-test-image": {
-    "title": "cuda-test-image is 15d behind upstream with no open PR",
-    "body": "Pin `cuda-test-image` (group cuda-test) is at 13.5.0; upstream 13.5.1 was published 2026-12-09T19:02:56.397518Z (15d ago, limit 72 h). No autobump/cuda-test PR is open: the bumper is not moving it. Check the Freshness run's bump job for this group.",
+    "title": "cuda-test-image is 16d behind upstream with no open PR",
+    "body": "Pin `cuda-test-image` (group cuda-test) is at 13.5.0; upstream 13.5.1 was published 2026-12-09T19:02:56.397518Z (16d ago, limit 72 h). No autobump/cuda-test PR is open: the bumper is not moving it. Check the Freshness run's bump job for this group.",
     "opened_at": "2026-12-13T05:08:45Z",
-    "updated_at": "2026-12-24T19:25:28Z",
-    "notified_at": "2026-12-24T19:25:28Z",
+    "updated_at": "2026-12-25T19:18:20Z",
+    "notified_at": "2026-12-25T19:18:20Z",
     "acked": false
   },
   "blind-spot:ovms": {
