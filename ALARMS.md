@@ -5,7 +5,7 @@ alarms.json, rendered here. A new alarm, or a new text, notifies @88plug by a co
 on main (again every 24 h while it stays open), and the `ci-alarm` commit status on main's newest
 commit is red while any alarm is open. `hack/ci_alarm ack <key>` marks one read.
 
-Updated 2026-12-25T19:20:11Z. 12 open.
+Updated 2026-12-25T19:58:00Z. 12 open.
 
 ## `blind-spot:cuda-test-image`: cuda-test-image is 16d behind upstream with no open PR
 
@@ -45,12 +45,12 @@ Pin `ovms` (group ovms) is at 2026.4.1; upstream 2026.5.1 was published 2026-12-
 
 ## `bot-pr-stuck`: bot PRs open over 72 h without green CI
 
-Opened 2026-11-22T21:49:57Z, updated 2026-12-25T19:20:11Z.
+Opened 2026-11-22T21:49:57Z, updated 2026-12-25T19:58:00Z.
 
 These autobump PRs are open over 72 h and their head SHA has no successful ci.yml run:
 
-- https://github.com/88plug/k3d-gpu/pull/440 chore(examples): cert-manager v1.22.0, examples-crewai 1.15.54, examples-langgraph 1.3.6 and 11 more (`autobump/examples`, open since 2026-11-19T21:11:34Z): ci.yml at fc15e0d7dccc: pull_request action_required, workflow_dispatch in_progress
-- https://github.com/88plug/k3d-gpu/pull/441 chore(flake): nixpkgs 90465a9eff07498f9617c2a97f2a048a421ea0e7 (`autobump/flake`, open since 2026-11-19T21:12:25Z): ci.yml at 31ea9e80312a: pull_request action_required
+- https://github.com/88plug/k3d-gpu/pull/440 chore(examples): cert-manager v1.22.0, examples-crewai 1.15.54, examples-langgraph 1.3.6 and 11 more (`autobump/examples`, open since 2026-11-19T21:11:34Z): ci.yml at fc15e0d7dccc: pull_request action_required, workflow_dispatch failure
+- https://github.com/88plug/k3d-gpu/pull/441 chore(flake): nixpkgs 90465a9eff07498f9617c2a97f2a048a421ea0e7 (`autobump/flake`, open since 2026-11-19T21:12:25Z): ci.yml at 31ea9e80312a: pull_request action_required, workflow_dispatch in_progress
 - https://github.com/88plug/k3d-gpu/pull/448 chore(tools): helm v3.22.2, ci-chrome 159.0.8154.112, ci-helm4 v4.3.3 and 4 more (`autobump/tools`, open since 2026-11-19T21:17:32Z): ci.yml at bc7ed897c54e: pull_request action_required, workflow_dispatch failure
 - https://github.com/88plug/k3d-gpu/pull/449 chore(vllm-cpu): vllm-cpu v0.34.0 (`autobump/vllm-cpu`, open since 2026-11-19T21:18:03Z): ci.yml at e57476f8f846: pull_request failure, workflow_dispatch failure
 - https://github.com/88plug/k3d-gpu/pull/450 chore(vllm-recipes): vllm-recipes 24c55fedd65ab4f842a9ba2ee5b9c9211933c98e (`autobump/vllm-recipes`, open since 2026-11-19T21:18:51Z): ci.yml at 333609c26d3f: pull_request action_required
