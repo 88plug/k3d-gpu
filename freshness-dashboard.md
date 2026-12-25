@@ -1,6 +1,6 @@
 # Freshness dashboard
 
-Updated 2026-12-25 19:18 UTC by the Freshness workflow (`hack/pins report`). Every pin of class ours or eat-stock in `pins/registry.toml` against its upstream's newest stable release.
+Updated 2026-12-25 19:46 UTC by the Freshness workflow (`hack/pins report`). Every pin of class ours or eat-stock in `pins/registry.toml` against its upstream's newest stable release.
 
 ## Open alarms
 
@@ -81,7 +81,7 @@ stale:freshness.yml
 | tools | `ci-shellcheck` | `v0.11.0` | `v0.12.0` | minor | 2026-12-03 | 22d |
 | tools | `helm` | `v3.22.1` | `v3.22.2` | patch | 2026-12-06 | 18d |
 | tools | `kubectl` | `v1.37.2` | `v1.38.0` | minor | ? | ? |
-| vllm-cpu | `vllm-cpu` | `v0.32.0` | `v0.36.0` | minor | 2026-12-25 | 8h |
+| vllm-cpu | `vllm-cpu` | `v0.32.0` | `v0.36.0` | minor | 2026-12-25 | 9h |
 | vllm-recipes | `vllm-recipes` | `294a6d27809e3b6543554214a8d99116bd7d13dd` | `24c55fedd65ab4f842a9ba2ee5b9c9211933c98e` | revision | ? | ? |
 | vllm-xpu | `vllm-xpu` | `v0.33.0` | `v0.36.0` | minor | 2026-12-25 | 10h |
 
