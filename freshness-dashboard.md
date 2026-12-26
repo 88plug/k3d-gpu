@@ -1,6 +1,6 @@
 # Freshness dashboard
 
-Updated 2026-12-26 22:32 UTC by the Freshness workflow (`hack/pins report`). Every pin of class ours or eat-stock in `pins/registry.toml` against its upstream's newest stable release.
+Updated 2026-12-26 23:01 UTC by the Freshness workflow (`hack/pins report`). Every pin of class ours or eat-stock in `pins/registry.toml` against its upstream's newest stable release.
 
 ## Open alarms
 
@@ -26,7 +26,7 @@ stale:freshness.yml
 | convert-pins | `convert-pins` | `2.2.0` | `2.4.1` | minor | ? | ? |
 | cuda-test | `cuda-test-image` | `13.5.0` | `13.5.1` | patch | 2026-12-09 | 17d |
 | devcontainer | `dev-hadolint` | `2.15.1` | `2.17.0` | minor | 2026-12-18 | 8d |
-| devcontainer | `dev-helm` | `4.3.2` | `4.3.3` | patch | 2026-12-06 | 19d |
+| devcontainer | `dev-helm` | `4.3.2` | `4.3.3` | patch | 2026-12-06 | 20d |
 | devcontainer | `dev-shellcheck` | `0.11.0` | `0.12.0` | minor | 2026-12-03 | 23d |
 | dlstreamer | `dlstreamer` | `2026.2.0` | `2026.3.0` | minor | 2026-12-07 | 19d |
 | docs-build | `docs-mkdocs-material` | `9.8.2` | `9.8.3` | patch | 2026-12-17 | 9d |
@@ -37,7 +37,7 @@ stale:freshness.yml
 | examples | `examples-langchain-core` | `1.8.0` | `1.9.6` | minor | 2026-12-21 | 5d |
 | examples | `examples-langchain-openai` | `1.7.4` | `1.8.11` | minor | 2026-12-17 | 8d |
 | examples | `examples-langgraph` | `1.2.20` | `1.3.6` | minor | 2026-12-22 | 4d |
-| examples | `examples-llama-index-core` | `0.14.25` | `0.14.26` | patch | 2026-11-13 | 42d |
+| examples | `examples-llama-index-core` | `0.14.25` | `0.14.26` | patch | 2026-11-13 | 43d |
 | examples | `examples-llama-index-llms-openai-like` | `0.8.1` | `0.9.0` | minor | 2026-11-14 | 42d |
 | examples | `examples-mcp` | `2.3.0` | `2.4.1` | minor | 2026-12-23 | 3d |
 | examples | `examples-openai` | `3.49.0` | `3.76.1` | minor | 2026-12-23 | 3d |
@@ -53,7 +53,7 @@ stale:freshness.yml
 | hf-console-fallback | `hf-gemma4-26b-int4-ov` | `7b3cbc98e24a9946e561f82c752ae26cd53fc660` | `839507750c8389163331802323ab0d7d5e8a3d27` | revision | 2026-12-14 | 12d |
 | hf-console-fallback | `hf-qwen3.8-27b-int4-ov` | `d15f4d91eccd11dd44f615ffdb539c61bf1f1e6e` | `52254644d633bf2b9feb93d4468f59ecb615b466` | revision | 2026-12-21 | 5d |
 | host-intel | `compute-runtime` | `26.40.40196.8` | `26.44.40734.8` | minor | 2026-11-26 | 30d |
-| host-intel | `level-zero` | `1.35.0` | `1.37.0` | minor | 2026-12-07 | 18d |
+| host-intel | `level-zero` | `1.35.0` | `1.37.0` | minor | 2026-12-07 | 19d |
 | host-intel | `linux-tools` | `7.3.4` | `7.4` | minor | ? | ? |
 | host-intel | `npu-driver` | `1.38.0` | `1.39.1` | minor | 2026-11-19 | 37d |
 | images | `image:images:ollama/ollama:0.40.16` | `0.40.16` | `0.40.26` | patch | 2026-12-24 | 2d |
@@ -77,11 +77,11 @@ stale:freshness.yml
 | telemetry | `prometheus` | `v3.16.0` | `v3.17.0` | minor | 2026-12-11 | 15d |
 | telemetry | `xpumd` | `v2.4.0` | `v2.4.1` | patch | 2026-12-17 | 9d |
 | tools | `ci-chrome` | `157.0.8103.78` | `159.0.8154.112` | major | ? | ? |
-| tools | `ci-helm4` | `v4.3.1` | `v4.3.3` | patch | 2026-12-06 | 19d |
+| tools | `ci-helm4` | `v4.3.1` | `v4.3.3` | patch | 2026-12-06 | 20d |
 | tools | `ci-packaging` | `26.3` | `26.4` | minor | 2026-11-23 | 33d |
 | tools | `ci-pyyaml` | `6.0.3` | `6.0.5` | patch | 2026-12-15 | 11d |
 | tools | `ci-shellcheck` | `v0.11.0` | `v0.12.0` | minor | 2026-12-03 | 23d |
-| tools | `helm` | `v3.22.1` | `v3.22.2` | patch | 2026-12-06 | 19d |
+| tools | `helm` | `v3.22.1` | `v3.22.2` | patch | 2026-12-06 | 20d |
 | tools | `kubectl` | `v1.37.2` | `v1.38.0` | minor | ? | ? |
 | vllm-cpu | `vllm-cpu` | `v0.32.0` | `v0.36.0` | minor | 2026-12-25 | 1d |
 | vllm-recipes | `vllm-recipes` | `294a6d27809e3b6543554214a8d99116bd7d13dd` | `03585da390ee7c6610abfe189fe4601d7f5d1e8e` | revision | ? | ? |
