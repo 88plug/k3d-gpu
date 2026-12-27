@@ -1,6 +1,6 @@
 # Freshness dashboard
 
-Updated 2026-12-27 22:55 UTC by the Freshness workflow (`hack/pins report`). Every pin of class ours or eat-stock in `pins/registry.toml` against its upstream's newest stable release.
+Updated 2026-12-27 23:24 UTC by the Freshness workflow (`hack/pins report`). Every pin of class ours or eat-stock in `pins/registry.toml` against its upstream's newest stable release.
 
 ## Open alarms
 
@@ -33,7 +33,7 @@ stale:freshness.yml
 | docs-build | `docs-pymdown-extensions` | `13.1.2` | `14.0.1` | major | 2026-12-19 | 8d |
 | docs-build | `image:docs-build:python:3.15.2-slim` | `3.15.2-slim` | `3.15.3-slim` | patch | 2026-12-23 | 4d |
 | examples | `cert-manager` | `v1.21.3` | `v1.22.0` | minor | 2026-12-17 | 10d |
-| examples | `examples-crewai` | `1.15.40` | `1.15.56` | patch | 2026-12-27 | 0h |
+| examples | `examples-crewai` | `1.15.40` | `1.15.56` | patch | 2026-12-27 | 1h |
 | examples | `examples-langchain-core` | `1.8.0` | `1.9.7` | minor | 2026-12-26 | 1d |
 | examples | `examples-langchain-openai` | `1.7.4` | `1.8.11` | minor | 2026-12-17 | 9d |
 | examples | `examples-langgraph` | `1.2.20` | `1.3.6` | minor | 2026-12-22 | 5d |
@@ -45,7 +45,7 @@ stale:freshness.yml
 | examples | `image:examples:ghcr.io/berriai/litellm:v1.109.1` | `v1.109.1` | `v1.115.1` | minor | ? | ? |
 | examples | `image:examples:pgvector/pgvector:0.8.7-pg18-trixie` | `0.8.7-pg18-trixie` | `1.0.0-pg18-trixie` | major | 2026-12-08 | 19d |
 | examples | `image:examples:redis:8.10.3` | `8.10.3` | `8.12.2` | minor | 2026-12-23 | 4d |
-| flake | `nixpkgs` | `ac588ef1c914865dad517b337ea0eb9694a4021c` | `90465a9eff07498f9617c2a97f2a048a421ea0e7` | revision | 2026-12-23 | 3d |
+| flake | `nixpkgs` | `ac588ef1c914865dad517b337ea0eb9694a4021c` | `90465a9eff07498f9617c2a97f2a048a421ea0e7` | revision | 2026-12-23 | 4d |
 | gaudi-plugin | `gaudi-device-plugin` | `1.24.2-481` | `1.24.3-270` | patch | 2026-12-04 | 23d |
 | gguf-convert-pip | `gguf-huggingface-hub` | `2.4.0` | `2.8.0` | minor | 2026-12-17 | 10d |
 | gguf-convert-pip | `gguf-tokenizers` | `0.23.3` | `1.0.1` | major | 2026-12-24 | 3d |
