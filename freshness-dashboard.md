@@ -1,6 +1,6 @@
 # Freshness dashboard
 
-Updated 2026-12-27 06:28 UTC by the Freshness workflow (`hack/pins report`). Every pin of class ours or eat-stock in `pins/registry.toml` against its upstream's newest stable release.
+Updated 2026-12-27 06:55 UTC by the Freshness workflow (`hack/pins report`). Every pin of class ours or eat-stock in `pins/registry.toml` against its upstream's newest stable release.
 
 ## Open alarms
 
@@ -34,7 +34,7 @@ stale:freshness.yml
 | docs-build | `image:docs-build:python:3.15.2-slim` | `3.15.2-slim` | `3.15.3-slim` | patch | 2026-12-23 | 3d |
 | examples | `cert-manager` | `v1.21.3` | `v1.22.0` | minor | 2026-12-17 | 9d |
 | examples | `examples-crewai` | `1.15.40` | `1.15.55` | patch | 2026-12-26 | 8h |
-| examples | `examples-langchain-core` | `1.8.0` | `1.9.7` | minor | 2026-12-26 | 7h |
+| examples | `examples-langchain-core` | `1.8.0` | `1.9.7` | minor | 2026-12-26 | 8h |
 | examples | `examples-langchain-openai` | `1.7.4` | `1.8.11` | minor | 2026-12-17 | 9d |
 | examples | `examples-langgraph` | `1.2.20` | `1.3.6` | minor | 2026-12-22 | 4d |
 | examples | `examples-llama-index-core` | `0.14.25` | `0.14.26` | patch | 2026-11-13 | 43d |
