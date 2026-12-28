@@ -5,7 +5,7 @@ alarms.json, rendered here. A new alarm, or a new text, notifies @88plug by a co
 on main (again every 24 h while it stays open), and the `ci-alarm` commit status on main's newest
 commit is red while any alarm is open. `hack/ci_alarm ack <key>` marks one read.
 
-Updated 2026-12-28T12:30:37Z. 15 open.
+Updated 2026-12-28T12:30:51Z. 15 open.
 
 ## `blind-spot:cuda-test-image`: cuda-test-image is 18d behind upstream with no open PR
 
@@ -302,11 +302,11 @@ A scheduled run that never starts leaves no red run: check the workflow is enabl
 
 ## `stale:watchdog.yml`: no successful scheduled run within 7 h
 
-Opened 2026-12-28T12:14:45Z, updated 2026-12-28T12:14:45Z.
+Opened 2026-12-28T12:14:45Z, updated 2026-12-28T12:30:51Z.
 
 `watchdog.yml` (cron `47 * * * *`, every 1 h) has no successful scheduled run within 7 h (period + 6 h).
 
-Last successful scheduled run: https://github.com/88plug/k3d-gpu/actions/runs/52216105235 at 2026-12-28T03:20:20Z
+Last successful scheduled run: https://github.com/88plug/k3d-gpu/actions/runs/51889900593 at 2026-12-26T03:23:07Z
 
 A scheduled run that never starts leaves no red run: check the workflow is enabled and that its last runs were not skipped.
 
