@@ -1,6 +1,6 @@
 # Freshness dashboard
 
-Updated 2026-12-28 23:11 UTC by the Freshness workflow (`hack/pins report`). Every pin of class ours or eat-stock in `pins/registry.toml` against its upstream's newest stable release.
+Updated 2026-12-28 23:39 UTC by the Freshness workflow (`hack/pins report`). Every pin of class ours or eat-stock in `pins/registry.toml` against its upstream's newest stable release.
 
 ## Open alarms
 
@@ -18,7 +18,6 @@ red:freshness.yml
 stale:bot-sweep.yml
 stale:canary.yml
 stale:freshness.yml
-stale:watchdog.yml
 
 ## Pins behind (63)
 
@@ -26,12 +25,12 @@ stale:watchdog.yml
 |---|---|---|---|---|---|---|
 | convert-pins | `convert-pins` | `2.2.0` | `2.4.1` | minor | ? | ? |
 | cuda-test | `cuda-test-image` | `13.5.0` | `13.5.1` | patch | 2026-12-09 | 19d |
-| devcontainer | `dev-hadolint` | `2.15.1` | `2.18.0` | minor | 2026-12-28 | 20h |
+| devcontainer | `dev-hadolint` | `2.15.1` | `2.18.0` | minor | 2026-12-28 | 21h |
 | devcontainer | `dev-helm` | `4.3.2` | `4.3.3` | patch | 2026-12-06 | 22d |
 | devcontainer | `dev-shellcheck` | `0.11.0` | `0.12.0` | minor | 2026-12-03 | 25d |
 | dlstreamer | `dlstreamer` | `2026.2.0` | `2026.3.0` | minor | 2026-12-07 | 21d |
 | docs-build | `docs-mkdocs-material` | `9.8.2` | `9.8.3` | patch | 2026-12-17 | 11d |
-| docs-build | `docs-pymdown-extensions` | `13.1.2` | `14.1` | major | 2026-12-28 | 7h |
+| docs-build | `docs-pymdown-extensions` | `13.1.2` | `14.1` | major | 2026-12-28 | 8h |
 | docs-build | `image:docs-build:python:3.15.2-slim` | `3.15.2-slim` | `3.15.3-slim` | patch | 2026-12-23 | 5d |
 | examples | `cert-manager` | `v1.21.3` | `v1.22.0` | minor | 2026-12-17 | 11d |
 | examples | `examples-crewai` | `1.15.40` | `1.15.56` | patch | 2026-12-27 | 1d |
