@@ -1,6 +1,6 @@
 # Freshness dashboard
 
-Updated 2026-12-29 20:37 UTC by the Freshness workflow (`hack/pins report`). Every pin of class ours or eat-stock in `pins/registry.toml` against its upstream's newest stable release.
+Updated 2026-12-29 21:07 UTC by the Freshness workflow (`hack/pins report`). Every pin of class ours or eat-stock in `pins/registry.toml` against its upstream's newest stable release.
 
 ## Open alarms
 
@@ -34,7 +34,7 @@ stale:freshness.yml
 | docs-build | `image:docs-build:python:3.15.2-slim` | `3.15.2-slim` | `3.15.3-slim` | patch | 2026-12-23 | 6d |
 | examples | `cert-manager` | `v1.21.3` | `v1.22.0` | minor | 2026-12-17 | 12d |
 | examples | `examples-crewai` | `1.15.40` | `1.15.56` | patch | 2026-12-27 | 1d |
-| examples | `examples-langchain-core` | `1.8.0` | `1.9.8` | minor | 2026-12-29 | 18h |
+| examples | `examples-langchain-core` | `1.8.0` | `1.9.8` | minor | 2026-12-29 | 19h |
 | examples | `examples-langchain-openai` | `1.7.4` | `1.8.11` | minor | 2026-12-17 | 11d |
 | examples | `examples-langgraph` | `1.2.20` | `1.3.6` | minor | 2026-12-22 | 7d |
 | examples | `examples-llama-index-core` | `0.14.25` | `0.14.26` | patch | 2026-11-13 | 45d |
@@ -69,7 +69,7 @@ stale:freshness.yml
 | opt-in-manifests | `open-webui` | `v0.13.4` | `v0.14.3` | minor | 2026-12-18 | 11d |
 | packaging-images | `image:packaging-images:ghcr.io/homebrew/brew:7.0.13` | `7.0.13` | `7.0.24` | patch | ? | ? |
 | packaging-images | `image:packaging-images:goreleaser/nfpm:v2.49.0` | `v2.49.0` | `v2.49.2` | patch | 2026-12-12 | 17d |
-| packaging-images | `image:packaging-images:nixos/nix:2.35.6` | `2.35.6` | `2.36.1` | minor | 2026-12-13 | 15d |
+| packaging-images | `image:packaging-images:nixos/nix:2.35.6` | `2.35.6` | `2.36.1` | minor | 2026-12-13 | 16d |
 | ppa | `ppa-media` | `26.4.1-1~ppa1` | `26.4.3-1~ppa1` | patch | ? | ? |
 | sglang | `sglang-xeon` | `v0.5.23` | `v1.0.0` | major | 2026-12-01 | 28d |
 | telemetry | `dcgm-exporter` | `4.7.0-4.9.0` | `4.8.0-4.10.0` | minor | ? | ? |
