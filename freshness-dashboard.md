@@ -1,6 +1,6 @@
 # Freshness dashboard
 
-Updated 2027-01-01 20:29 UTC by the Freshness workflow (`hack/pins report`). Every pin of class ours or eat-stock in `pins/registry.toml` against its upstream's newest stable release.
+Updated 2027-01-01 20:54 UTC by the Freshness workflow (`hack/pins report`). Every pin of class ours or eat-stock in `pins/registry.toml` against its upstream's newest stable release.
 
 ## Open alarms
 
@@ -17,7 +17,6 @@ red:freshness.yml
 stale:bot-sweep.yml
 stale:canary.yml
 stale:freshness.yml
-stale:watchdog.yml
 
 ## Pins behind (62)
 
@@ -40,7 +39,7 @@ stale:watchdog.yml
 | examples | `examples-llama-index-core` | `0.14.25` | `0.14.26` | patch | 2026-11-13 | 48d |
 | examples | `examples-llama-index-llms-openai-like` | `0.8.1` | `0.9.0` | minor | 2026-11-14 | 48d |
 | examples | `examples-mcp` | `2.3.0` | `2.4.1` | minor | 2026-12-23 | 9d |
-| examples | `examples-openai` | `3.49.0` | `3.77.0` | minor | 2026-12-30 | 1d |
+| examples | `examples-openai` | `3.49.0` | `3.77.0` | minor | 2026-12-30 | 2d |
 | examples | `examples-openai-agents` | `0.24.0` | `0.30.0` | minor | 2026-12-24 | 8d |
 | examples | `image:examples:ghcr.io/berriai/litellm:v1.109.1` | `v1.109.1` | `v1.116.0` | minor | ? | ? |
 | examples | `image:examples:pgvector/pgvector:0.8.7-pg18-trixie` | `0.8.7-pg18-trixie` | `1.0.0-pg18-trixie` | major | 2026-12-08 | 24d |
@@ -68,7 +67,7 @@ stale:watchdog.yml
 | opt-in-manifests | `open-webui` | `v0.13.4` | `v0.14.3` | minor | 2026-12-18 | 14d |
 | packaging-images | `image:packaging-images:ghcr.io/homebrew/brew:7.0.13` | `7.0.13` | `7.0.25` | patch | ? | ? |
 | packaging-images | `image:packaging-images:goreleaser/nfpm:v2.49.0` | `v2.49.0` | `v2.49.2` | patch | 2026-12-12 | 20d |
-| packaging-images | `image:packaging-images:nixos/nix:2.35.6` | `2.35.6` | `2.36.1` | minor | 2026-12-13 | 18d |
+| packaging-images | `image:packaging-images:nixos/nix:2.35.6` | `2.35.6` | `2.36.1` | minor | 2026-12-13 | 19d |
 | ppa | `ppa-media` | `26.4.1-1~ppa1` | `26.4.3-1~ppa1` | patch | ? | ? |
 | sglang | `sglang-xeon` | `v0.5.23` | `v1.0.0` | major | 2026-12-01 | 31d |
 | telemetry | `dcgm-exporter` | `4.7.0-4.9.0` | `4.8.0-4.10.0` | minor | ? | ? |
