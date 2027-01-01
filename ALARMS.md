@@ -5,7 +5,7 @@ alarms.json, rendered here. A new alarm, or a new text, notifies @88plug by a co
 on main (again every 24 h while it stays open), and the `ci-alarm` commit status on main's newest
 commit is red while any alarm is open. `hack/ci_alarm ack <key>` marks one read.
 
-Updated 2027-01-01T08:30:16Z. 13 open.
+Updated 2027-01-01T10:15:38Z. 13 open.
 
 ## `blind-spot:cuda-test-image`: cuda-test-image is 22d behind upstream with no open PR
 
@@ -64,7 +64,7 @@ A push made with GITHUB_TOKEN starts no workflow; the watchdog dispatched ci.yml
 
 ## `red:bot-sweep.yml`: scheduled run failure
 
-Opened 2026-12-26T00:06:47Z, updated 2027-01-01T08:29:29Z.
+Opened 2026-12-26T00:06:47Z, updated 2027-01-01T10:15:38Z.
 
 The latest scheduled run of `bot-sweep.yml` failed.
 
@@ -73,39 +73,69 @@ Conclusion: **failure**, created 2027-01-01T08:15:29Z, commit 4d2f2e7209f39de6fc
 Failed jobs: CI on bot PRs
 Hint: no known signature matched
 
-<details><summary>Last 30 lines of the failed log</summary>
+<details><summary>Last 60 lines of the failed log</summary>
 
 ```text
-CI on bot PRs Dispatch the canary on bot PRs whose policy maps canary engines ﻿2027-01-01T08:21:59.0844703Z ##[group]Run hack/bot-ci-dispatch --workflow canary.yml
-CI on bot PRs Dispatch the canary on bot PRs whose policy maps canary engines 2027-01-01T08:21:59.0845225Z ^[[36;1mhack/bot-ci-dispatch --workflow canary.yml^[[0m
-CI on bot PRs Dispatch the canary on bot PRs whose policy maps canary engines 2027-01-01T08:21:59.0875162Z shell: /usr/bin/bash -e {0}
-CI on bot PRs Dispatch the canary on bot PRs whose policy maps canary engines 2027-01-01T08:21:59.0875670Z env:
-CI on bot PRs Dispatch the canary on bot PRs whose policy maps canary engines 2027-01-01T08:21:59.0878482Z   GH_TOKEN: ***
-CI on bot PRs Dispatch the canary on bot PRs whose policy maps canary engines 2027-01-01T08:21:59.0878823Z ##[endgroup]
-CI on bot PRs Dispatch the canary on bot PRs whose policy maps canary engines 2027-01-01T08:22:03.9721135Z #438 autobump/digests 78e089b: canary.yml run 46125831631 at the head is completed/success; nothing to do
-CI on bot PRs Dispatch the canary on bot PRs whose policy maps canary engines 2027-01-01T08:22:15.2246284Z #440 autobump/examples b75f07e: the policy maps no canary engine; no canary
-CI on bot PRs Dispatch the canary on bot PRs whose policy maps canary engines 2027-01-01T08:22:26.3217024Z #441 autobump/flake 07243ab: the policy maps no canary engine; no canary
-CI on bot PRs Dispatch the canary on bot PRs whose policy maps canary engines 2027-01-01T08:22:27.0027689Z #443 autobump/host-intel c35de65: canary.yml run 50842975579 is failure (attempt 2); left for review
-CI on bot PRs Dispatch the canary on bot PRs whose policy maps canary engines 2027-01-01T08:22:38.1767246Z #446 autobump/packaging-images ef458c5: the policy maps no canary engine; no canary
-CI on bot PRs Dispatch the canary on bot PRs whose policy maps canary engines 2027-01-01T08:22:49.2685712Z #448 autobump/tools bc7ed89: the policy maps no canary engine; no canary
-CI on bot PRs Dispatch the canary on bot PRs whose policy maps canary engines 2027-01-01T08:22:49.9555504Z #449 autobump/vllm-cpu e57476f: canary.yml run 44882137491 is failure (attempt 2); left for review
-CI on bot PRs Dispatch the canary on bot PRs whose policy maps canary engines 2027-01-01T08:23:01.2760926Z #450 autobump/vllm-recipes d2937d6: the policy maps no canary engine; no canary
-CI on bot PRs Dispatch the canary on bot PRs whose policy maps canary engines 2027-01-01T08:23:02.0228876Z #451 autobump/vllm-xpu 969edfe: canary.yml run 44883802049 at the head is completed/success; nothing to do
-CI on bot PRs Dispatch the canary on bot PRs whose policy maps canary engines 2027-01-01T08:23:13.2663192Z #453 autobump/images 8074bc5: the policy maps no canary engine; no canary
-CI on bot PRs Dispatch the canary on bot PRs whose policy maps canary engines 2027-01-01T08:23:24.5011446Z #454 autobump/gguf-convert-pip 08fc9e2: the policy maps no canary engine; no canary
-CI on bot PRs Dispatch the canary on bot PRs whose policy maps canary engines 2027-01-01T08:23:25.1292798Z #455 autobump/nri 118230e: canary.yml run 51652059390 is failure (attempt 2); left for review
-CI on bot PRs Dispatch the canary on bot PRs whose policy maps canary engines 2027-01-01T08:23:26.4263636Z #456 autobump/opt-in-manifests 5538acc: error: re-running run 45710455941 failed: run 45710455941 cannot be rerun; Unable to retry this workflow run because it was created over a month ago 
-CI on bot PRs Dispatch the canary on bot PRs whose policy maps canary engines 2027-01-01T08:23:27.1364104Z #457 autobump/intel-plugins 415f86d: canary.yml run 46240994642 is failure (attempt 2); left for review
-CI on bot PRs Dispatch the canary on bot PRs whose policy maps canary engines 2027-01-01T08:23:38.3306915Z #458 autobump/convert-pins b758c7e: the policy maps no canary engine; no canary
-CI on bot PRs Dispatch the canary on bot PRs whose policy maps canary engines 2027-01-01T08:23:38.8125601Z #459 autobump/sglang 1c04039: canary.yml run 52268766040 is failure (attempt 1); left for review
-CI on bot PRs Dispatch the canary on bot PRs whose policy maps canary engines 2027-01-01T08:23:49.8495783Z #460 autobump/telemetry 1b68f9c: the policy maps no canary engine; no canary
-CI on bot PRs Dispatch the canary on bot PRs whose policy maps canary engines 2027-01-01T08:24:01.0506731Z #461 autobump/devcontainer 766511f: the policy maps no canary engine; no canary
-CI on bot PRs Dispatch the canary on bot PRs whose policy maps canary engines 2027-01-01T08:24:01.6385225Z #462 autobump/gaudi-plugin bfd356e: canary.yml run 53107818017 is failure (attempt 2); left for review
-CI on bot PRs Dispatch the canary on bot PRs whose policy maps canary engines 2027-01-01T08:24:12.6235431Z #463 autobump/docs-build f5d1f6f: the policy maps no canary engine; no canary
-CI on bot PRs Dispatch the canary on bot PRs whose policy maps canary engines 2027-01-01T08:24:24.0462851Z #464 autobump/hf-console-fallback 04f589d: the policy maps no canary engine; no canary
-CI on bot PRs Dispatch the canary on bot PRs whose policy maps canary engines 2027-01-01T08:24:24.5475855Z #465 autobump/nvctk d129cb7: canary.yml run 49571545091 is failure (attempt 2); left for review
-CI on bot PRs Dispatch the canary on bot PRs whose policy maps canary engines 2027-01-01T08:24:35.4791480Z #466 autobump/ppa ddc9461: the policy maps no canary engine; no canary
-CI on bot PRs Dispatch the canary on bot PRs whose policy maps canary engines 2027-01-01T08:24:35.4821325Z ##[error]Process completed with exit code 1.
+CI on bot PRs UNKNOWN STEP 2027-01-01T08:21:40.9250367Z ##[endgroup]
+CI on bot PRs UNKNOWN STEP 2027-01-01T08:21:40.9374771Z ##[group]Run hack/bot-ci-dispatch
+CI on bot PRs UNKNOWN STEP 2027-01-01T08:21:40.9375165Z ^[[36;1mhack/bot-ci-dispatch^[[0m
+CI on bot PRs UNKNOWN STEP 2027-01-01T08:21:40.9403872Z shell: /usr/bin/bash -e {0}
+CI on bot PRs UNKNOWN STEP 2027-01-01T08:21:40.9404214Z env:
+CI on bot PRs UNKNOWN STEP 2027-01-01T08:21:40.9407070Z   GH_TOKEN: ***
+CI on bot PRs UNKNOWN STEP 2027-01-01T08:21:40.9407369Z ##[endgroup]
+CI on bot PRs UNKNOWN STEP 2027-01-01T08:21:44.2901438Z #438 autobump/digests 78e089b: ci.yml run 46125807932 at the head is completed/success; nothing to do
+CI on bot PRs UNKNOWN STEP 2027-01-01T08:21:44.9554551Z #440 autobump/examples b75f07e: ci.yml run 53032092313 is failure (attempt 2); left for review
+CI on bot PRs UNKNOWN STEP 2027-01-01T08:21:45.6601934Z #441 autobump/flake 07243ab: ci.yml run 52927848865 at the head is completed/success; nothing to do
+CI on bot PRs UNKNOWN STEP 2027-01-01T08:21:46.2610731Z #443 autobump/host-intel c35de65: ci.yml run 50852441301 at the head is completed/success; nothing to do
+CI on bot PRs UNKNOWN STEP 2027-01-01T08:21:46.9690463Z #446 autobump/packaging-images ef458c5: ci.yml run 53035424439 at the head is completed/success; nothing to do
+CI on bot PRs UNKNOWN STEP 2027-01-01T08:21:47.6691085Z #448 autobump/tools bc7ed89: ci.yml run 50182748017 is failure (attempt 2); left for review
+CI on bot PRs UNKNOWN STEP 2027-01-01T08:21:48.3531641Z #449 autobump/vllm-cpu e57476f: ci.yml run 44890248118 is failure (attempt 2); left for review
+CI on bot PRs UNKNOWN STEP 2027-01-01T08:21:48.9741661Z #450 autobump/vllm-recipes d2937d6: ci.yml run 53109790253 at the head is completed/success; nothing to do
+CI on bot PRs UNKNOWN STEP 2027-01-01T08:21:49.6842480Z #451 autobump/vllm-xpu 969edfe: ci.yml run 44894308830 is failure (attempt 2); left for review
+CI on bot PRs UNKNOWN STEP 2027-01-01T08:21:50.2899210Z #453 autobump/images 8074bc5: ci.yml run 46078352101 at the head is completed/success; nothing to do
+CI on bot PRs UNKNOWN STEP 2027-01-01T08:21:50.9844003Z #454 autobump/gguf-convert-pip 08fc9e2: ci.yml run 52837217281 at the head is completed/success; nothing to do
+CI on bot PRs UNKNOWN STEP 2027-01-01T08:21:51.6972565Z #455 autobump/nri 118230e: ci.yml run 51659099536 is failure (attempt 2); left for review
+CI on bot PRs UNKNOWN STEP 2027-01-01T08:21:52.3915936Z #456 autobump/opt-in-manifests 5538acc: ci.yml run 45718158557 at the head is completed/success; nothing to do
+CI on bot PRs UNKNOWN STEP 2027-01-01T08:21:53.0810805Z #457 autobump/intel-plugins 415f86d: ci.yml run 46242284534 is failure (attempt 2); left for review
+CI on bot PRs UNKNOWN STEP 2027-01-01T08:21:53.7773292Z #458 autobump/convert-pins b758c7e: ci.yml run 53107634484 at the head is in_progress/-; nothing to do
+CI on bot PRs UNKNOWN STEP 2027-01-01T08:21:54.4153505Z #459 autobump/sglang 1c04039: ci.yml run 46576461778 at the head is completed/success; nothing to do
+CI on bot PRs UNKNOWN STEP 2027-01-01T08:21:55.1032946Z #460 autobump/telemetry 1b68f9c: ci.yml run 51086856184 at the head is completed/success; nothing to do
+CI on bot PRs UNKNOWN STEP 2027-01-01T08:21:55.7892730Z #461 autobump/devcontainer 766511f: ci.yml run 52935364489 at the head is completed/success; nothing to do
+CI on bot PRs UNKNOWN STEP 2027-01-01T08:21:56.4215149Z #462 autobump/gaudi-plugin bfd356e: only held ci.yml runs at the head: deferred, 1 bot ci.yml run(s) in flight (cap 1)
+CI on bot PRs UNKNOWN STEP 2027-01-01T08:21:57.0173060Z #463 autobump/docs-build f5d1f6f: ci.yml run 52368529973 at the head is completed/success; nothing to do
+CI on bot PRs UNKNOWN STEP 2027-01-01T08:21:57.7454064Z #464 autobump/hf-console-fallback 04f589d: ci.yml run 50848796105 at the head is completed/success; nothing to do
+CI on bot PRs UNKNOWN STEP 2027-01-01T08:21:58.3297052Z #465 autobump/nvctk d129cb7: ci.yml run 49600991146 at the head is completed/success; nothing to do
+CI on bot PRs UNKNOWN STEP 2027-01-01T08:21:59.0282421Z #466 autobump/ppa ddc9461: ci.yml run 49784680511 at the head is completed/success; nothing to do
+CI on bot PRs UNKNOWN STEP 2027-01-01T08:21:59.0844724Z ##[group]Run hack/bot-ci-dispatch --workflow canary.yml
+CI on bot PRs UNKNOWN STEP 2027-01-01T08:21:59.0845228Z ^[[36;1mhack/bot-ci-dispatch --workflow canary.yml^[[0m
+CI on bot PRs UNKNOWN STEP 2027-01-01T08:21:59.0875174Z shell: /usr/bin/bash -e {0}
+CI on bot PRs UNKNOWN STEP 2027-01-01T08:21:59.0875674Z env:
+CI on bot PRs UNKNOWN STEP 2027-01-01T08:21:59.0878488Z   GH_TOKEN: ***
+CI on bot PRs UNKNOWN STEP 2027-01-01T08:21:59.0878827Z ##[endgroup]
+CI on bot PRs UNKNOWN STEP 2027-01-01T08:22:03.9721219Z #438 autobump/digests 78e089b: canary.yml run 46125831631 at the head is completed/success; nothing to do
+CI on bot PRs UNKNOWN STEP 2027-01-01T08:22:15.2246340Z #440 autobump/examples b75f07e: the policy maps no canary engine; no canary
+CI on bot PRs UNKNOWN STEP 2027-01-01T08:22:26.3217076Z #441 autobump/flake 07243ab: the policy maps no canary engine; no canary
+CI on bot PRs UNKNOWN STEP 2027-01-01T08:22:27.0027742Z #443 autobump/host-intel c35de65: canary.yml run 50842975579 is failure (attempt 2); left for review
+CI on bot PRs UNKNOWN STEP 2027-01-01T08:22:38.1767311Z #446 autobump/packaging-images ef458c5: the policy maps no canary engine; no canary
+CI on bot PRs UNKNOWN STEP 2027-01-01T08:22:49.2685936Z #448 autobump/tools bc7ed89: the policy maps no canary engine; no canary
+CI on bot PRs UNKNOWN STEP 2027-01-01T08:22:49.9555606Z #449 autobump/vllm-cpu e57476f: canary.yml run 44882137491 is failure (attempt 2); left for review
+CI on bot PRs UNKNOWN STEP 2027-01-01T08:23:01.2760967Z #450 autobump/vllm-recipes d2937d6: the policy maps no canary engine; no canary
+CI on bot PRs UNKNOWN STEP 2027-01-01T08:23:02.0228929Z #451 autobump/vllm-xpu 969edfe: canary.yml run 44883802049 at the head is completed/success; nothing to do
+CI on bot PRs UNKNOWN STEP 2027-01-01T08:23:13.2663239Z #453 autobump/images 8074bc5: the policy maps no canary engine; no canary
+CI on bot PRs UNKNOWN STEP 2027-01-01T08:23:24.5011514Z #454 autobump/gguf-convert-pip 08fc9e2: the policy maps no canary engine; no canary
+CI on bot PRs UNKNOWN STEP 2027-01-01T08:23:25.1292921Z #455 autobump/nri 118230e: canary.yml run 51652059390 is failure (attempt 2); left for review
+CI on bot PRs UNKNOWN STEP 2027-01-01T08:23:26.4263687Z #456 autobump/opt-in-manifests 5538acc: error: re-running run 45710455941 failed: run 45710455941 cannot be rerun; Unable to retry this workflow run because it was created over a month ago 
+CI on bot PRs UNKNOWN STEP 2027-01-01T08:23:27.1364232Z #457 autobump/intel-plugins 415f86d: canary.yml run 46240994642 is failure (attempt 2); left for review
+CI on bot PRs UNKNOWN STEP 2027-01-01T08:23:38.3306956Z #458 autobump/convert-pins b758c7e: the policy maps no canary engine; no canary
+CI on bot PRs UNKNOWN STEP 2027-01-01T08:23:38.8125664Z #459 autobump/sglang 1c04039: canary.yml run 52268766040 is failure (attempt 1); left for review
+CI on bot PRs UNKNOWN STEP 2027-01-01T08:23:49.8495825Z #460 autobump/telemetry 1b68f9c: the policy maps no canary engine; no canary
+CI on bot PRs UNKNOWN STEP 2027-01-01T08:24:01.0506770Z #461 autobump/devcontainer 766511f: the policy maps no canary engine; no canary
+CI on bot PRs UNKNOWN STEP 2027-01-01T08:24:01.6385292Z #462 autobump/gaudi-plugin bfd356e: canary.yml run 53107818017 is failure (attempt 2); left for review
+CI on bot PRs UNKNOWN STEP 2027-01-01T08:24:12.6235473Z #463 autobump/docs-build f5d1f6f: the policy maps no canary engine; no canary
+CI on bot PRs UNKNOWN STEP 2027-01-01T08:24:24.0462920Z #464 autobump/hf-console-fallback 04f589d: the policy maps no canary engine; no canary
+CI on bot PRs UNKNOWN STEP 2027-01-01T08:24:24.5475905Z #465 autobump/nvctk d129cb7: canary.yml run 49571545091 is failure (attempt 2); left for review
+CI on bot PRs UNKNOWN STEP 2027-01-01T08:24:35.4791549Z #466 autobump/ppa ddc9461: the policy maps no canary engine; no canary
+CI on bot PRs UNKNOWN STEP 2027-01-01T08:24:35.4821349Z ##[error]Process completed with exit code 1.
 ```
 </details>
 
