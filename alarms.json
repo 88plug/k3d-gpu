@@ -80,11 +80,11 @@
     "acked": false
   },
   "blind-spot:k3s": {
-    "title": "k3s is 15d behind upstream with no open PR",
-    "body": "Pin `k3s` (group k3s) is at v1.37.2-k3s1; upstream v1.37.4-k3s1 was published 2026-12-16T18:11:43Z (15d ago, limit 72 h). No autobump/k3s PR is open: the bumper is not moving it. Check the Freshness run's bump job for this group.",
+    "title": "k3s is 16d behind upstream with no open PR",
+    "body": "Pin `k3s` (group k3s) is at v1.37.2-k3s1; upstream v1.37.4-k3s1 was published 2026-12-16T18:11:43Z (16d ago, limit 72 h). No autobump/k3s PR is open: the bumper is not moving it. Check the Freshness run's bump job for this group.",
     "opened_at": "2026-12-19T21:57:07Z",
-    "updated_at": "2026-12-31T20:24:22Z",
-    "notified_at": "2026-12-31T20:24:22Z",
+    "updated_at": "2027-01-01T20:29:48Z",
+    "notified_at": "2027-01-01T20:29:48Z",
     "acked": false
   },
   "red:bot-sweep.yml": {
